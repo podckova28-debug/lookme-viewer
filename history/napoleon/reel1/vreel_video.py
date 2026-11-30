@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__))
 FR = os.path.join(HERE, "..", "frames", "jpg")
 FONT = "/home/user/lookme-viewer/history/fonts/PatrickHand-Regular.ttf"   # same hand as the arrow notes in the frames
-VO = "health_out/napr_p0"; WORK = "health_out/napr_video"; os.makedirs(WORK, exist_ok=True)
+VO = "health_out/napr_fast"; WORK = "health_out/napr_video"; os.makedirs(WORK, exist_ok=True)   # narration sped up x1.08 (shorts pace)
 W, H = 1080, 1920
 PH, MAXPAN, YC = 1080, 2.3, 0.62     # picture height, max picture width (x canvas width), picture centre (x canvas height)
 FPS, GAP = 30, 0.05
@@ -14,7 +14,9 @@ FPS, GAP = 30, 0.05
 SHOTS = [([i], i + 1) for i in range(12)]   # vframes/vN.jpg, native 9:16
 LINES = [l.strip() for l in open(os.path.join(HERE, "vo", "p0.txt")) if l.strip()]
 # shorter on-screen text where the spoken line is too long for 3 caption rows
-CAPS = {}
+CAPS = {1: "He was about 1.69 m.", 5: "His 5 ft 2|in France|was 5 ft 6|in England.",
+        11: "200 years later, we still believe a British joke."}   # numbers read faster than words
+HOLD = {10: 0.5}   # extra pause after the punchline "Little Boney" so the title on the print can be read
 PICK = {}
 if os.path.exists(os.path.join(HERE, "picks.txt")):
     for l in open(os.path.join(HERE, "picks.txt")):
@@ -39,15 +41,17 @@ def picture(frame):
     return can
 
 def chunks(text, dur):
-    """Split a spoken line into 1-3 word captions timed by character length (speech fills the clip)."""
-    words = text.split()
-    groups, cur = [], []
-    for w in words:
-        cur.append(w.rstrip(","))
-        n = len(" ".join(cur))
-        if len(cur) == 3 or n >= 13 or w.endswith((".", "?", "!", ",")):
-            groups.append(" ".join(cur)); cur = []
-    if cur: groups.append(" ".join(cur))
+    """Split a spoken line into 1-3 word captions timed by character length (speech fills the clip); '|' forces breaks."""
+    if "|" in text:
+        groups = [g.strip() for g in text.split("|")]
+    else:
+        groups, cur = [], []
+        for w in text.split():
+            cur.append(w.rstrip(","))
+            n = len(" ".join(cur))
+            if len(cur) == 3 or n >= 13 or w.endswith((".", "?", "!", ",")):
+                groups.append(" ".join(cur)); cur = []
+        if cur: groups.append(" ".join(cur))
     total = sum(len(g) + 2 for g in groups); t, out = 0.0, []
     for g in groups:
         d = dur * (len(g) + 2) / total; out.append((t, t + d, g.rstrip("."))); t += d
@@ -74,8 +78,8 @@ SR = 24000; audio, t, starts, speechlen = [], 0.0, [], []
 for i in range(len(LINES)):
     fn = f"{VO}/l{i:02d}_s{PICK.get(i, 0)}.wav"
     w, sr = sf.read(fn, dtype="float32"); assert sr == SR
-    starts.append(t); speechlen.append(len(w) / SR); audio += [w, np.zeros(int(GAP * SR), np.float32)]; t += len(w) / SR + GAP
-total = t + 0.6; audio.append(np.zeros(int(0.6 * SR), np.float32))
+    starts.append(t); speechlen.append(len(w) / SR); g = GAP + HOLD.get(i, 0); audio += [w, np.zeros(int(g * SR), np.float32)]; t += len(w) / SR + g
+total = t + 0.3; audio.append(np.zeros(int(0.3 * SR), np.float32))
 nar = np.concatenate(audio)
 SFX = "/home/user/lookme-viewer/drinks/music/sfx"
 def sfx(name, at, gain):
