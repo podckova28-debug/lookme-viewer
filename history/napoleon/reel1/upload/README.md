@@ -1,6 +1,6 @@
 # Napoleon short — "Napoleon wasn't short"
 
-File: `napoleon_short_not_short.mp4` — 1080x1920, 29 s, −15 LUFS, 14 MB. Narration ×1.08 (shorts pace), numbers in captions (1.69 m, 5 ft 2 → 5 ft 6), a beat after "Little Boney". Built like the ketchup reel: vertical frames, a cut every ~2.5 s,
+File: `napoleon_short_not_short.mp4` — 1080x1920, 29 s, −15 LUFS, 13 MB. Narration ×1.08 (shorts pace), numbers in captions (1.69 m, 5 ft 2 → 5 ft 6), a beat after "Little Boney". Built like the ketchup reel: vertical frames, a cut every ~2.5 s,
 handwritten word captions with a red underline, music bed, no SFX. Hook stamp "NOT SHORT" in the first second; ends on Napoleon glaring
 at the baby cartoon (loops back to the stamp).
 Cover: `cover_short.jpg` (1080x1920, text inside the 3:4 grid crop).
