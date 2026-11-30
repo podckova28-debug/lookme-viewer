@@ -13,8 +13,7 @@ FPS, GAP = 30, 0.05
 SHOTS = [([i], i) for i in range(13)]   # vframes/sNN.png, native 9:16
 LINES = [l.strip().split("|", 2)[2] for l in open("/home/user/lookme-viewer/voices/smallpox_short1/lines.txt") if l.strip()]
 # shorter on-screen text where the spoken line is too long for 3 caption rows
-CAPS = {1: "Smallpox killed 300 million people in the 20th century alone.", 5: "In 1796, a doctor named Edward Jenner tried something crazy.",
-        11: "By 1980, smallpox was gone. Thanks, Blossom."}   # numbers as digits on screen
+CAPS = {1: "Smallpox killed 300 million people. In one century.", 5: "So in 1796, Doctor Edward Jenner had an idea. A terrible, brilliant idea."}   # numbers as digits on screen
 PICK = {}
 if os.path.exists(os.path.join(HERE, "picks.txt")):
     for l in open(os.path.join(HERE, "picks.txt")):
@@ -68,8 +67,7 @@ def caption(text, seed):
     return ov
 
 # narration
-SR = 24000;  # chatterbox output rate
- audio, t, starts, speechlen = [], 0.0, [], []
+SR = 24000; audio, t, starts, speechlen = [], 0.0, [], []
 for i in range(len(LINES)):
     fn = f"{VO}/s{i:02d}.wav"
     if PICK.get(i): fn = fn.replace(".wav", f"_s{PICK[i]}.wav")
