@@ -25,7 +25,7 @@ L = [
  ('a02',N,"It doesn't go away. Weeks. Then months.", "a stack of 1850 wall calendar pages, the month names replaced by small drawings of a coughing face; objects only", '', ''),
  ('a03',N,"You get thinner. Your skin goes pale. And two bright pink spots appear on your cheeks.", YOU+"looking into a small oval mirror, his round face pale with two bright pink spots on the cheeks, worried", 'pink spots', 'his cheeks'),
  ('a04',N,"At night you wake up soaked in sweat.", YOU+"sitting up in a narrow iron bed at night in a long white nightshirt, sweat drops flying off him, the sheet soaked", '', ''),
- ('a05',N,"And here's the strange part. People start telling you that you look beautiful.", "two elegant 1850s ladies in crinoline dresses whispering behind lace fans and pointing admiringly, little hearts above them", 'so pale!', 'the ladies'),
+ ('a05',N,"And here's the strange part. People start telling you that you look beautiful.", "two elegant 1850s ladies in crinoline dresses whispering behind lace fans and pointing admiringly at a pale thin stick figure in a small black top hat standing beside them, little hearts above them", 'so pale!', 'the ladies'),
  ('a06',N,"Then one morning, you cough into your handkerchief, and there's blood.", "a white lace handkerchief with a few small red spots on it, lying on a wooden table; objects only, not gory", '', ''),
  ('a07',L_,"Hello, darling. Don't worry. I'll make you very, very interesting.", LADY+"leaning over a velvet armchair and smiling sweetly at the viewer, one bony hand raised in a little wave", 'Tuberculosis', 'her'),
  ('a08',N,"Consumption. In the eighteen hundreds, it caused about one in every four deaths in Europe.", "four small identical wooden coffins in a row, the last one tinted dark grey and slightly bigger; objects only", '1 in 4', 'the grey coffin'),
@@ -34,7 +34,7 @@ L = [
 
  # ---- b: what it is ----
  ('b01',N,"So what is it? It's a bacterium. Mycobacterium tuberculosis.", "a big brass Victorian microscope with a glowing round lens; objects only", '', ''),
- ('b02',N,"It spreads through the air. Someone sick coughs, and tiny droplets float around the room for hours.", "a cartoon puff of a cough cloud full of tiny floating dots drifting across an empty room with a window; no people", 'hours', 'the floating dots'),
+ ('b02',N,"It spreads through the air. Someone sick coughs, and tiny droplets float around the room for hours.", "one simple stick figure in a small black top hat coughing on the left, a big cartoon puff of cough cloud full of tiny floating dots drifting from his mouth across the white space to the right", 'hours', 'the floating dots'),
  ('b03',N,"You breathe them in. And the bacteria settle deep in your lungs.", LUNGS+"with a few tiny pink rod shapes settling in the lower parts; objects only", 'here', 'the rods'),
  ('b04',N,"Your immune system attacks. But this germ has a trick.", "a small army of round white blood cells with tiny helmets and spears charging forward; objects only", '', ''),
  ('b05',N,"Its outer wall is made of wax. Thick, greasy wax. Most weapons just slide off.", ROD+"standing proudly while tiny arrows and spears bounce off his yellow waxy raincoat", 'wax coat', 'the raincoat'),
@@ -49,15 +49,15 @@ L = [
 
  # ---- c: ancient ----
  ('c01',N,"Tuberculosis is old. Very old.", "a dusty old skull and a few bones half buried in sand with a small archaeologist's brush; objects only", '', ''),
- ('c02',N,"It's been found in skeletons nine thousand years old, from a village now under the sea off the coast of Israel.", "an underwater stone ruin on the sea floor with fish swimming past, a small skeleton lying in a stone grave", '9,000 years', 'the skeleton'),
+ ('c02',N,"It's been found in skeletons nine thousand years old, from a village now under the sea off the coast of Israel.", "a few low round prehistoric stone hut foundations and a simple stone-lined grave on a sandy sea floor, fish swimming past, a small skeleton lying in the grave, no columns, no arches", '9,000 years', 'the skeleton'),
  ('c03',N,"Egyptian mummies have it too. It can attack the spine, and some mummies have a hunched back from it.", "an Egyptian mummy in a painted sarcophagus, its wrapped body slightly hunched, a small dotted circle around the spine", 'spine', 'the dotted circle'),
  ('c04',N,"The ancient Greeks called it phthisis. Hippocrates said it was the most common disease of his time.", PEOPLE+"an ancient Greek doctor with a white beard in a white toga writing on a wax tablet under an olive tree", 'Hippocrates', 'him'),
- ('c05',N,"He also told doctors not to visit late-stage patients. Their deaths would hurt the doctor's reputation.", "the same ancient Greek doctor in a toga quickly tiptoeing away from a house, looking guilty", 'nope', 'the doctor'),
+ ('c05',N,"He also told doctors not to visit late-stage patients. Their deaths would hurt the doctor's reputation.", "an ancient Greek doctor, bald with a long white beard, in a white toga, quickly tiptoeing away from a simple whitewashed ancient Greek house with an open doorway, looking guilty", 'nope', 'the doctor'),
  ('c06',N,"In the Middle Ages, in England and France, people believed a king's touch could cure a related form, scrofula.", PEOPLE+"a medieval king in a crown and red robe gently touching the neck of a kneeling peasant, a small queue of peasants waiting", "the king's touch", 'the king'),
  ('c07',N,"Spoiler. It didn't.", YOU+"standing beside a medieval throne, shaking his head with a flat unimpressed face", '', ''),
 
  # ---- d: the romantic disease ----
- ('d01',N,"By the eighteen hundreds, cities were crowded, dark and damp. Perfect for a germ that travels by cough.", "a foggy crowded Victorian London street with tall dark brick houses, chimneys and laundry lines, lots of tiny people", '', ''),
+ ('d01',N,"By the eighteen hundreds, cities were crowded, dark and damp. Perfect for a germ that travels by cough.", "a foggy crowded Victorian London street with tall dark brick houses, chimneys and laundry lines, seen from a distance, small figures in coats and top hats far away, no faces close up", '', ''),
  ('d02',N,"Factory workers, maids, clerks, families of ten in one room.", "a tiny damp one-room Victorian home with a family of many stick figures squeezed inside, one small window", '', ''),
  ('d03',N,"But it killed the rich and famous too. And that changed how people saw it.", "a gilded Victorian picture frame on a wall, empty inside, with a small black mourning ribbon on the corner; objects only", '', ''),
  ('d04',N,"The poet John Keats trained as a doctor. He coughed up blood, looked at the colour, and said, that's my death warrant.", PEOPLE+"a young English Romantic poet with curly auburn hair and an open white shirt collar, looking calmly at a small red spot on a white handkerchief", 'Keats', 'him'),
@@ -73,7 +73,7 @@ L = [
  # ---- e: the vampire panic ----
  ('e01',N,"But in the countryside of New England, people had a darker explanation.", "a lonely New England farmhouse on a snowy hill at dusk with bare trees and a small family graveyard behind it", '', ''),
  ('e02',N,"Tuberculosis spreads inside families. So one by one, a whole family would waste away.", "a row of five empty wooden chairs at a kitchen table, one chair still with a shawl on it; objects only", '', ''),
- ('e03',N,"And people wondered. What if the first one who died is coming back at night, and draining the others?", "a pale ghostly silhouette floating over a sleeping family's cottage at night, a crescent moon; not scary, a bit eerie", '?', 'the silhouette'),
+ ('e03',N,"And people wondered. What if the first one who died is coming back at night, and draining the others?", "a pale ghostly woman's silhouette in a long flowing nightgown with no feet visible, floating over a sleeping family's small cottage, a crescent moon; not scary, a bit eerie", '?', 'the silhouette'),
  ('e04',N,"Rhode Island, eighteen ninety two. George Brown has lost his wife and his daughter Mary Olive.", PEOPLE+"a tired 1890s New England farmer in a worn coat and wide hat standing alone by two small graves in the snow", 'Rhode Island, 1892', 'the farmer'),
  ('e05',N,"His second daughter, Mercy, dies too. Now his son Edwin is sick.", PEOPLE+"a thin young 1890s man in a coat and scarf sitting by a fire, coughing into a handkerchief", 'Edwin', 'him'),
  ('e06',N,"So the villagers dig up the family graves.", "two shovels stuck in fresh snowy earth next to an old wooden coffin in a small village graveyard at dawn; no people", '', ''),
@@ -98,10 +98,10 @@ L = [
  ('g01',N,"So without a cure, doctors tried the next best thing. Fresh air.", "a sunny alpine meadow with snowy mountains and a clear blue sky; no people", '', ''),
  ('g02',N,"Sanatoriums. Big hospitals in the mountains, by the sea, or in pine forests.", "a large elegant white sanatorium building with long wooden balconies, nestled among pine trees below snowy mountains", 'sanatorium', 'the building'),
  ('g03',N,"Patients lay outside on balconies all day, wrapped in blankets. Even in winter. Even in the snow.", "a long row of patients lying in wooden reclining chairs on a snowy balcony, wrapped up to their chins in thick blankets, only their faces and woolly hats showing", '', ''),
- ('g04',N,"Rest, fresh air, lots of food. Some sanatoriums made patients eat huge amounts. Several litres of milk a day.", YOU+"wrapped in a blanket in a deck chair, looking in horror at a tall tower of milk jugs and a mountain of food next to him", '', ''),
+ ('g04',N,"Rest, fresh air, lots of food. Some sanatoriums made patients eat huge amounts. Several litres of milk a day.", YOU+"wrapped in a blanket in a wooden deck chair, looking in horror at a tall tower of old-fashioned tin milk churns and glass milk bottles and a pile of bread loaves, boiled eggs and porridge bowls next to him", '', ''),
  ('g05',N,"When that didn't work, surgeons collapsed the sick lung on purpose, to let it rest.", LUNGS+"one lung pink and normal, the other one flat and deflated like an empty balloon with a little bandage; objects only", '', ''),
  ('g06',N,"Did it cure people? Some got better. Many didn't.", ROD+"lying back in a tiny deck chair on a balcony with a tiny blanket, sipping a tiny drink, enjoying the mountain air", 'thriving', 'Rod'),
- ('g07',N,"But sanatoriums did one important thing. They took sick people out of crowded homes. And that slowed the spread.", "a small horse-drawn carriage driving away from a crowded city towards green hills; no faces visible", '', ''),
+ ('g07',N,"But sanatoriums did one important thing. They took sick people out of crowded homes. And that slowed the spread.", "a small horse-drawn carriage driving away from a crowded smoky 1900 industrial city with brick factories and chimneys, towards green hills; no faces visible", '', ''),
 
  # ---- h: the cure ----
  ('h01',N,"The real weapon came from the dirt.", "a handful of rich dark soil with a small sprouting seedling; objects only", '', ''),
