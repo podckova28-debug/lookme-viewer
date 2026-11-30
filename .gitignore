@@ -41,3 +41,10 @@ voices/smallpox_short1/*.log
 channel/diseases/smallpox_ketchup/short1/vframes/*.png
 channel/diseases/smallpox_ketchup/short1/upload/*.mp4
 channel/diseases/smallpox_ketchup/short1/vframes_v1/*.png
+channel/diseases/tb_ketchup/raw/
+channel/diseases/tb_ketchup/raw_old/
+channel/diseases/tb_ketchup/review/
+channel/diseases/tb_ketchup/upload/*.mp4
+voices/tb_ketchup/wavs/
+voices/tb_ketchup/fast/
+voices/tb_ketchup/*.log

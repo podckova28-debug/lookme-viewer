@@ -1,0 +1,94 @@
+a01|NARRATOR|It's eighteen fifty. You're twenty years old, a clerk in London. And you have a little cough.
+a02|NARRATOR|It doesn't go away. Weeks. Then months.
+a03|NARRATOR|You get thinner. Your skin goes pale. And two bright pink spots appear on your cheeks.
+a04|NARRATOR|At night you wake up soaked in sweat.
+a05|NARRATOR|And here's the strange part. People start telling you that you look beautiful.
+a06|NARRATOR|Then one morning, you cough into your handkerchief, and there's blood.
+a07|LADY|Hello, darling. Don't worry. I'll make you very, very interesting.
+a08|NARRATOR|Consumption. In the eighteen hundreds, it caused about one in every four deaths in Europe.
+a09|NARRATOR|Poets wrote about it. Doctors argued about it. And in America, people dug up their dead relatives because of it.
+a10|NARRATOR|And it's not over. Today, tuberculosis still kills more people than any other infection.
+b01|NARRATOR|So what is it? It's a bacterium. Mycobacterium tuberculosis.
+b02|NARRATOR|It spreads through the air. Someone sick coughs, and tiny droplets float around the room for hours.
+b03|NARRATOR|You breathe them in. And the bacteria settle deep in your lungs.
+b04|NARRATOR|Your immune system attacks. But this germ has a trick.
+b05|NARRATOR|Its outer wall is made of wax. Thick, greasy wax. Most weapons just slide off.
+b06|NARRATOR|So your body does the next best thing. It builds a wall around it, and locks it up.
+b07|NARRATOR|And most of the time, that's the end of it. The germ just sits there, asleep. For years. Sometimes forever.
+b08|NARRATOR|About one in four people on Earth today carry it like this. Sleeping. Harmless. For now.
+b09|NARRATOR|But if your body gets weak, from hunger, another illness, or old age, the guards fall asleep.
+b10|NARRATOR|And the bacteria break out. They eat away your lung tissue, and leave holes behind.
+b11|NARRATOR|Fever. Night sweats. Coughing up blood. And you lose weight, week after week.
+b12|NARRATOR|Your body is being eaten from the inside. That's why they called it consumption.
+b13|LADY|I'm not in a hurry. I can take years. I like to savour things.
+c01|NARRATOR|Tuberculosis is old. Very old.
+c02|NARRATOR|It's been found in skeletons nine thousand years old, from a village now under the sea off the coast of Israel.
+c03|NARRATOR|Egyptian mummies have it too. It can attack the spine, and some mummies have a hunched back from it.
+c04|NARRATOR|The ancient Greeks called it phthisis. Hippocrates said it was the most common disease of his time.
+c05|NARRATOR|He also told doctors not to visit late-stage patients. Their deaths would hurt the doctor's reputation.
+c06|NARRATOR|In the Middle Ages, in England and France, people believed a king's touch could cure a related form, scrofula.
+c07|NARRATOR|Spoiler. It didn't.
+d01|NARRATOR|By the eighteen hundreds, cities were crowded, dark and damp. Perfect for a germ that travels by cough.
+d02|NARRATOR|Factory workers, maids, clerks, families of ten in one room.
+d03|NARRATOR|But it killed the rich and famous too. And that changed how people saw it.
+d04|NARRATOR|The poet John Keats trained as a doctor. He coughed up blood, looked at the colour, and said, that's my death warrant.
+d05|NARRATOR|He died in Rome at twenty five.
+d06|NARRATOR|Chopin had it. The Bronte sisters had it. Two of them died of it within six months.
+d07|NARRATOR|And somehow, people decided it was romantic.
+d08|NARRATOR|It was the disease of sensitive, artistic souls. Pale skin, thin body, bright eyes, flushed cheeks.
+d09|NARRATOR|Lord Byron supposedly said he'd like to die of consumption, so the ladies would say, how interesting he looks.
+d10|NARRATOR|Women used pale powder and rouge to look a little bit consumptive. It was fashionable.
+d11|NARRATOR|Imagine a fashion trend based on a deadly lung disease.
+d12|LADY|I made pale fashionable. You're welcome.
+e01|NARRATOR|But in the countryside of New England, people had a darker explanation.
+e02|NARRATOR|Tuberculosis spreads inside families. So one by one, a whole family would waste away.
+e03|NARRATOR|And people wondered. What if the first one who died is coming back at night, and draining the others?
+e04|NARRATOR|Rhode Island, eighteen ninety two. George Brown has lost his wife and his daughter Mary Olive.
+e05|NARRATOR|His second daughter, Mercy, dies too. Now his son Edwin is sick.
+e06|NARRATOR|So the villagers dig up the family graves.
+e07|NARRATOR|Mercy has been dead for two months. But it's winter, the body is frozen, and it looks too fresh.
+e08|NARRATOR|So they take out her heart, burn it on a rock, mix the ashes with water, and give it to Edwin to drink.
+e09|NARRATOR|Edwin died two months later.
+e10|LADY|Vampires. They thought it was vampires. I was flattered, honestly.
+e11|NARRATOR|Mercy Brown is sometimes called the last American vampire. Some say she inspired a scene in Bram Stoker's Dracula.
+f01|NARRATOR|For thousands of years, nobody knew what caused it. Bad air? Bad blood? Being too sensitive?
+f02|NARRATOR|Many doctors were sure it was inherited, because it ran in families.
+f03|NARRATOR|Then, on the twenty fourth of March, eighteen eighty two, in Berlin, a German doctor named Robert Koch stood up and showed the world the germ.
+f04|NARRATOR|He had to invent a new way to stain it, because that waxy coat wouldn't take the dye.
+f05|NARRATOR|March twenty fourth is still World Tuberculosis Day.
+f06|NARRATOR|Koch got a Nobel Prize. But knowing the enemy is not the same as beating it.
+f07|NARRATOR|In eighteen ninety, Koch announced a cure. Tuberculin. Thousands of patients rushed to Berlin.
+f08|NARRATOR|It didn't work.
+f09|NARRATOR|But tuberculin turned out to be useful for something else. It became the skin test for TB, still used today.
+g01|NARRATOR|So without a cure, doctors tried the next best thing. Fresh air.
+g02|NARRATOR|Sanatoriums. Big hospitals in the mountains, by the sea, or in pine forests.
+g03|NARRATOR|Patients lay outside on balconies all day, wrapped in blankets. Even in winter. Even in the snow.
+g04|NARRATOR|Rest, fresh air, lots of food. Some sanatoriums made patients eat huge amounts. Several litres of milk a day.
+g05|NARRATOR|When that didn't work, surgeons collapsed the sick lung on purpose, to let it rest.
+g06|NARRATOR|Did it cure people? Some got better. Many didn't.
+g07|NARRATOR|But sanatoriums did one important thing. They took sick people out of crowded homes. And that slowed the spread.
+h01|NARRATOR|The real weapon came from the dirt.
+h02|NARRATOR|In nineteen forty three, in New Jersey, a young student named Albert Schatz was searching soil for bacteria that kill other bacteria.
+h03|NARRATOR|He found one. Streptomycin. And for the first time, the waxy coat wasn't enough.
+h04|NARRATOR|In nineteen forty four, the first patient was treated. She got better.
+h05|NARRATOR|His boss, Selman Waksman, got the Nobel Prize. Schatz had to go to court just to be credited as co-discoverer.
+h06|LADY|Wait. That's not fair. I was winning.
+h07|NARRATOR|But the bacteria fought back. With just one drug, some of them survived and became resistant.
+h08|NARRATOR|So doctors started using several drugs at once. In nineteen fifty two came isoniazid. Then more.
+h09|NARRATOR|Three or four drugs together. For six months. And finally, tuberculosis could be cured.
+h10|NARRATOR|There's also a vaccine, BCG, from nineteen twenty one. Two French scientists grew a cow tuberculosis germ on potato slices for thirteen years, until it got weak.
+h11|NARRATOR|Yes, another cow helped. Check our smallpox video.
+h12|NARRATOR|In rich countries, TB cases fell and fell. Sanatoriums closed down. Some became hotels.
+i01|NARRATOR|So, problem solved? Not quite.
+i02|NARRATOR|In twenty twenty three, more than ten million people got sick with tuberculosis. About one and a quarter million died.
+i03|NARRATOR|That's more than any other infectious disease. More than HIV. More than malaria.
+i04|NARRATOR|Most cases are in poorer countries. Crowded homes, hunger, and HIV, which knocks out the immune guards.
+i05|NARRATOR|The treatment works, but it's six months of pills every day. Many people stop early when they feel better.
+i06|NARRATOR|And that's how drug resistant tuberculosis grows. Some strains now shrug off almost every drug we have.
+i07|LADY|Eighteen fifty or today, darling. I'm still here.
+j01|NARRATOR|So, back to you. London, eighteen fifty. A clerk with a little cough.
+j02|NARRATOR|In eighteen fifty, nobody could help you. No germ theory, no test, no drug.
+j03|NARRATOR|Today, you'd get a chest X-ray, a sputum test, and six months of pills.
+j04|NARRATOR|And you'd almost certainly survive.
+j05|NARRATOR|The difference between those two worlds is one germ, one microscope, and a handful of dirt.
+j06|NARRATOR|Would you have trusted the sanatorium, or stayed home? Tell me in the comments.
