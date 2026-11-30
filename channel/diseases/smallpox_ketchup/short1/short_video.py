@@ -10,7 +10,7 @@ W, H = 1080, 1920
 PH, MAXPAN, YC = 1080, 2.3, 0.62     # picture height, max picture width (x canvas width), picture centre (x canvas height)
 FPS, GAP = 30, 0.05
 # shots: (list of line indexes, frame or [top, bottom] frames)
-SHOTS = [([i], i) for i in range(12)]   # vframes/sNN.png, native 9:16
+SHOTS = [([i], i) for i in range(13)]   # vframes/sNN.png, native 9:16
 LINES = [l.strip().split("|", 2)[2] for l in open("/home/user/lookme-viewer/voices/smallpox_short1/lines.txt") if l.strip()]
 # shorter on-screen text where the spoken line is too long for 3 caption rows
 CAPS = {1: "Smallpox killed 300 million people in the 20th century alone.", 5: "In 1796, a doctor named Edward Jenner tried something crazy.",
@@ -31,7 +31,7 @@ def picture(frame):
     im = Image.open(os.path.join(HERE, "vframes", f"s{frame:02d}.png")).convert("RGB")
     cw, ch = W * 2, H * 2
     can = Image.new("RGB", (cw, ch), "white")
-    th = int(ch * 0.94); tw = int(im.width * th / im.height)
+    th = int(ch * 0.84); tw = int(im.width * th / im.height)   # 0.84 (ketchup reel: 0.94) keeps wigs/hats clear of the captions
     if tw > cw * 0.94: tw = int(cw * 0.94); th = int(im.height * tw / im.width)
     can.paste(im.resize((tw, th), Image.LANCZOS), ((cw - tw) // 2, ch - th - int(ch * 0.02)))
     return can

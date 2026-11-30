@@ -1,12 +1,13 @@
-s00|NARRATOR|A cow helped us kill the deadliest disease in history.
-s01|NARRATOR|Smallpox killed three hundred million people in the twentieth century alone.
-s02|NARRATOR|But English milkmaids had a strange secret.
-s03|NARRATOR|They caught cowpox from their cows. Just a few blisters on the hands.
-s04|NARRATOR|And after that, smallpox never touched them.
-s05|NARRATOR|In seventeen ninety six, a doctor named Edward Jenner tried something crazy.
-s06|NARRATOR|He took a little pus from a milkmaid's blister, and scratched it into a boy's arm.
-s07|NARRATOR|Then he gave the boy real smallpox.
+s00|NARRATOR|A cow helped us beat the deadliest disease in history.
+s01|NARRATOR|Smallpox killed three hundred million people. In one century.
+s02|NARRATOR|But English milkmaids had a weird superpower.
+s03|NARRATOR|They caught cowpox from their cows. A few blisters. That's it.
+s04|NARRATOR|Smallpox? Couldn't touch them.
+s05|NARRATOR|So in seventeen ninety six, Doctor Edward Jenner had an idea. A terrible, brilliant idea.
+s06|NARRATOR|Take goo from a milkmaid's blister, and scratch it into a kid.
+s07|NARRATOR|Then give that kid real smallpox. Just to check.
 s08|NARRATOR|Nothing happened.
-s09|NARRATOR|The cow was called Blossom. Her hide still hangs in a London medical school.
-s10|NARRATOR|And the word vaccine comes from vacca. Latin for cow.
-s11|NARRATOR|By nineteen eighty, smallpox was gone. Thanks, Blossom.
+s09|NARRATOR|Please don't try this at home.
+s10|NARRATOR|The cow was called Blossom. Her hide still hangs in a London medical school.
+s11|NARRATOR|And vaccine comes from vacca, Latin for cow. So every jab you get is a little bit cow.
+s12|NARRATOR|Thanks, Blossom.

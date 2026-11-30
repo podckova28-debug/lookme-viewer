@@ -40,3 +40,4 @@ voices/smallpox_short1/fast/
 voices/smallpox_short1/*.log
 channel/diseases/smallpox_ketchup/short1/vframes/*.png
 channel/diseases/smallpox_ketchup/short1/upload/*.mp4
+channel/diseases/smallpox_ketchup/short1/vframes_v1/*.png
