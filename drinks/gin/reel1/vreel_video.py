@@ -11,7 +11,7 @@ W, H = 1080, 1920
 PH, MAXPAN, YC = 1080, 2.3, 0.62     # picture height, max picture width (x canvas width), picture centre (x canvas height)
 FPS, GAP = 30, 0.05
 # shots: (list of line indexes, frame or [top, bottom] frames)
-SHOTS = [([i], i + 1) for i in range(14)]   # vframes/vN.jpg, native 9:16
+SHOTS = [([i], i + 1) for i in range(9)] + [([9], 15)] + [([i], i) for i in range(10, 15)]   # vframes/vN.jpg, native 9:16
 LINES = [l.strip() for l in open(os.path.join(HERE, "vo.txt")) if l.strip()]
 # shorter on-screen text where the spoken line is too long for 3 caption rows
 CAPS = {}
