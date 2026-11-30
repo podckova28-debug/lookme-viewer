@@ -27,13 +27,15 @@ def trimmed(path):
 
 ZOOM = 0.05   # content is 94% of the canvas, so a 5% push-in never crops the drawing
 def picture(frame):
-    # native vertical frame: content scaled to 94% of a 2x canvas, so the slow push-in never crops it
-    im = Image.open(os.path.join(HERE, "vframes", f"v{frame}.jpg")).convert("RGB")
+    # drawing trimmed to its content and fitted below the caption band (top 24% stays white), so hats never touch the text;
+    # 94% of the canvas width at most, so the slow push-in never crops it
+    im = trimmed(os.path.join(HERE, "vframes", f"v{frame}.jpg"))
     cw, ch = W * 2, H * 2
     can = Image.new("RGB", (cw, ch), "white")
-    th = int(ch * 0.94); tw = int(im.width * th / im.height)
-    if tw > cw * 0.94: tw = int(cw * 0.94); th = int(im.height * tw / im.width)
-    can.paste(im.resize((tw, th), Image.LANCZOS), ((cw - tw) // 2, ch - th - int(ch * 0.02)))
+    top, bottom = int(ch * 0.24), int(ch * 0.97)
+    sc = min(cw * 0.94 / im.width, (bottom - top) / im.height)
+    tw, th = int(im.width * sc), int(im.height * sc)
+    can.paste(im.resize((tw, th), Image.LANCZOS), ((cw - tw) // 2, bottom - th))
     return can
 
 def chunks(text, dur):
