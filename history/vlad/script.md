@@ -58,7 +58,7 @@ The son of the Dragon.
 That's it.
 No bats.
 No coffins.
-Just a dad who really loved his knight club.
+Just a dad who really loved his club of knights.
 The family rules Wo-lay-kia, a small country stuck between two giants.
 The Ottoman Empire in the south.
 And Hungary in the north.
