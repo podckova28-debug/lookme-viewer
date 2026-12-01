@@ -14,7 +14,7 @@ FPS, GAP = 30, 0.12
 SHOTS = [([0], 1), ([1], 2), ([2, 3], 3), ([4, 5], 4), ([6], 5), ([7], 6), ([8], 7), ([9], 8), ([10], 9), ([11], 10), ([12, 13], 11)]   # vframes/vN.jpg, native 9:16
 LINES = [l.strip() for l in open(os.path.join(HERE, "vo.txt")) if l.strip()]
 # shorter on-screen text where the spoken line is too long for 3 caption rows
-CAPS = {1: "1805: Nelson wins Trafalgar and dies", 9: "Daily rum ration: 165 more years", 10: "Last day: 31 July 1970", 12: "Every 31 July, old sailors raise a glass"}
+CAPS = {}   # captions always show the spoken words
 PICK = {}
 if os.path.exists(os.path.join(HERE, "picks.txt")):
     for l in open(os.path.join(HERE, "picks.txt")):
@@ -36,19 +36,41 @@ def picture(frame):
     can.paste(im.resize((tw, th), Image.LANCZOS), ((cw - tw) // 2, ch - th - int(ch * 0.02)))
     return can
 
-def chunks(text, dur):
-    """Split a spoken line into 1-3 word captions timed by character length (speech fills the clip)."""
-    words = text.replace(",", "").split()
+_WM = None
+def chunks(text, dur, wav=None):
+    """Split a spoken line into 1-3 word captions, each shown from the moment its first word is actually spoken
+    (faster-whisper word timestamps on the line's own wav)."""
+    global _WM
+    words = text.split()
     groups, cur = [], []
-    for w in words:
-        cur.append(w)
-        n = len(" ".join(cur))
-        if len(cur) == 3 or n >= 13 or w.endswith((".", "?", "!")):
-            groups.append(" ".join(cur)); cur = []
-    if cur: groups.append(" ".join(cur))
-    total = sum(len(g) + 2 for g in groups); t, out = 0.0, []
-    for g in groups:
-        d = dur * (len(g) + 2) / total; out.append((t, t + d, g.rstrip("."))); t += d
+    for i, w in enumerate(words):
+        cur.append(i)
+        n = len(" ".join(words[j].rstrip(",") for j in cur))
+        if len(cur) == 3 or n >= 13 or w.endswith((".", "?", "!", ",")):
+            groups.append(cur); cur = []
+    if cur: groups.append(cur)
+    starts = None
+    if wav:
+        import librosa
+        from faster_whisper import WhisperModel
+        if _WM is None: _WM = WhisperModel("base.en", device="cpu", compute_type="int8")
+        a, _ = librosa.load(wav, sr=16000)
+        segs, _ = _WM.transcribe(a, beam_size=1, word_timestamps=True)
+        ws = [w.start for sg in segs for w in sg.words]
+        if ws:
+            m, n = len(ws), len(words)
+            starts = [ws[min(m - 1, round(i * m / n))] for i in range(n)]
+    if starts is None:
+        total = sum(len(" ".join(words[j] for j in g)) + 2 for g in groups); t, starts = 0.0, [0.0] * len(words)
+        for g in groups:
+            starts[g[0]] = t; t += dur * (len(" ".join(words[j] for j in g)) + 2) / total
+    out = []
+    for k, g in enumerate(groups):
+        t0 = 0.0 if k == 0 else max(0.0, starts[g[0]] - 0.05)
+        t1 = dur if k == len(groups) - 1 else max(t0 + 0.2, starts[groups[k + 1][0]] - 0.05)
+        out.append((t0, t1, " ".join(words[j].rstrip(",") for j in g).rstrip(".")))
+    for k in range(1, len(out)):
+        out[k] = (out[k - 1][1], out[k][1], out[k][2])
     return out
 
 def caption(text, seed):
@@ -68,12 +90,12 @@ def caption(text, seed):
     return ov
 
 # narration
-SR = 24000; audio, t, starts, speechlen = [], 0.0, [], []
+SR = 24000; audio, t, starts, speechlen, WAVS = [], 0.0, [], [], []
 for i in range(len(LINES)):
     fn = f"{VO}/l{i:03d}.wav"
     if PICK.get(i): fn = fn.replace(".wav", f"_s{PICK[i]}.wav")
     w, sr = sf.read(fn, dtype="float32"); assert sr == SR
-    starts.append(t); speechlen.append(len(w) / SR); audio += [w, np.zeros(int(GAP * SR), np.float32)]; t += len(w) / SR + GAP
+    starts.append(t); speechlen.append(len(w) / SR); WAVS.append(fn); audio += [w, np.zeros(int(GAP * SR), np.float32)]; t += len(w) / SR + GAP
 total = t + 0.6; audio.append(np.zeros(int(0.6 * SR), np.float32))
 sf.write(f"{WORK}/narration.wav", np.concatenate(audio), SR)
 ends = starts[1:] + [total]
@@ -84,7 +106,7 @@ for k, (lines, frame) in enumerate(SHOTS):
     s0, s1 = starts[lines[0]], ends[lines[-1]]
     for li in lines:
         a, b = starts[li], ends[li]
-        parts = chunks(CAPS.get(li, LINES[li]), speechlen[li])
+        parts = chunks(CAPS.get(li, LINES[li]), speechlen[li], WAVS[li])
         parts[-1] = (parts[-1][0], b - a, parts[-1][2])
         for ci, (c0, c1, txt) in enumerate(parts):
             ta, tb = a + c0, a + c1; n = max(1, round((tb - ta) * FPS))
