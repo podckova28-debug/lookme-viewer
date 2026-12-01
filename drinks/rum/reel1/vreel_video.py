@@ -43,8 +43,15 @@ def chunks(text, dur, wav=None):
     global _WM
     words = text.split()
     groups, cur = [], []
+    lw = [w.lower() for w in words]
+    keep = set()
+    for ph in ("eighteen oh five,", "hundred and sixty five", "thirty first of July,", "nineteen seventy,", "nineteen seventy"):
+        p = ph.lower().split()
+        for i in range(len(lw) - len(p) + 1):
+            if lw[i:i + len(p)] == p: keep.update(range(i, i + len(p) - 1))
     for i, w in enumerate(words):
         cur.append(i)
+        if i in keep: continue
         n = len(" ".join(words[j].rstrip(",") for j in cur))
         if len(cur) == 3 or n >= 13 or w.endswith((".", "?", "!", ",")):
             groups.append(cur); cur = []
@@ -65,10 +72,20 @@ def chunks(text, dur, wav=None):
         for g in groups:
             starts[g[0]] = t; t += dur * (len(" ".join(words[j] for j in g)) + 2) / total
     out = []
+    disp = list(words)
+    # numbers are spoken as words (TTS) but shown as digits on screen
+    NUM = [("eighteen oh five,", "1805,"), ("hundred and sixty five", "165"), ("thirty first of July,", "31 July,"),
+           ("nineteen seventy,", "1970,"), ("nineteen seventy", "1970")]
+    for ph, dg in NUM:
+        p = ph.split()
+        for i in range(len(disp) - len(p) + 1):
+            if [x.lower() for x in disp[i:i + len(p)]] == [x.lower() for x in p]:
+                disp[i] = dg
+                for j in range(i + 1, i + len(p)): disp[j] = ""
     for k, g in enumerate(groups):
         t0 = 0.0 if k == 0 else max(0.0, starts[g[0]] - 0.05)
         t1 = dur if k == len(groups) - 1 else max(t0 + 0.2, starts[groups[k + 1][0]] - 0.05)
-        out.append((t0, t1, " ".join(words[j].rstrip(",") for j in g).rstrip(".")))
+        out.append((t0, t1, " ".join(disp[j].rstrip(",") for j in g if disp[j]).rstrip(".")))
     for k in range(1, len(out)):
         out[k] = (out[k - 1][1], out[k][1], out[k][2])
     return out
