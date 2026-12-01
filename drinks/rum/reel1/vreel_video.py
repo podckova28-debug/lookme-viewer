@@ -11,10 +11,10 @@ W, H = 1080, 1920
 PH, MAXPAN, YC = 1080, 2.3, 0.62     # picture height, max picture width (x canvas width), picture centre (x canvas height)
 FPS, GAP = 30, 0.12
 # shots: (list of line indexes, frame or [top, bottom] frames)
-SHOTS = [([0], 1), ([1], 2), ([2, 3], 3), ([4, 5], 4), ([6], 5), ([7], 6), ([8], 7), ([9], 8), ([10], 9), ([11], 10)]   # vframes/vN.jpg, native 9:16
+SHOTS = [([0], 1), ([1], 2), ([2, 3], 3), ([4, 5], 4), ([6], 5), ([7], 6), ([8], 7), ([9], 8), ([10], 9), ([11], 10), ([12, 13], 11)]   # vframes/vN.jpg, native 9:16
 LINES = [l.strip() for l in open(os.path.join(HERE, "vo.txt")) if l.strip()]
 # shorter on-screen text where the spoken line is too long for 3 caption rows
-CAPS = {1: "1805: Nelson wins Trafalgar and dies", 9: "Daily rum ration: 165 more years", 10: "Last day: 31 July 1970"}
+CAPS = {1: "1805: Nelson wins Trafalgar and dies", 9: "Daily rum ration: 165 more years", 10: "Last day: 31 July 1970", 12: "Every 31 July, old sailors raise a glass"}
 PICK = {}
 if os.path.exists(os.path.join(HERE, "picks.txt")):
     for l in open(os.path.join(HERE, "picks.txt")):

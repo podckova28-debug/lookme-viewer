@@ -24,8 +24,8 @@ SHOTS = [
  (0,10,"an open old storybook whose title page reads 'THE STORY OF FRENCH FRIES', paper cones of fries drawn on its pages, no people",""),
  (0,11,"the open old storybook titled 'THE STORY OF FRENCH FRIES' with a big red rubber stamp 'WRONG' across its pages, no people","nope"),
  (0,12,"a gigantic mountain of golden fries towering over a tiny city skyline, no people","every day"),
- (0,13,"a proud French chef with a big curled moustache and a tall white hat, arms firmly folded, nodding next to a giant cone of fries","France"),
- (0,14,"a furious Belgian fry-shop man in an apron, red-faced with steam coming out of his ears, arms firmly folded, a cone of fries with mayonnaise beside him","Belgium"),
+ (0,13,"a proud French chef with a big curled moustache and a tall white hat, both hands resting on his hips, nodding next to a giant cone of fries","France"),
+ (0,14,"a furious Belgian fry-shop man in an apron, red-faced with steam coming out of his ears, both fists resting on his hips, a cone of fries with mayonnaise beside him","Belgium"),
  (0,15,SCORE(0,0),"who's right?"),
  (0,16,"an antique globe with a dotted arrow flying from Europe across the Atlantic to South America, no people","way back"),
  # p1 — the Andes
