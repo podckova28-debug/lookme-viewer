@@ -1,0 +1,13 @@
+s00|NARRATOR|This lemon could have saved two million lives.
+s01|NARRATOR|For three hundred years, sailors died of scurvy.
+s02|NARRATOR|Your gums turn purple. Your teeth fall out.
+s03|NARRATOR|And a scar from ten years ago opens up again.
+s04|NARRATOR|The cure? A few lemons. That's it.
+s05|NARRATOR|In seventeen forty seven, a Scottish doctor, James Lind, tested it on twelve sick sailors.
+s06|NARRATOR|Two got oranges and lemons. Within a week, one was back at work.
+s07|NARRATOR|The others got vinegar, seawater, and sulphuric acid.
+s08|NARRATOR|Yes. Acid.
+s09|NARRATOR|Lind published the result. And the Navy ignored it for almost fifty years.
+s10|NARRATOR|Later they switched to limes. Cheaper. And with much less vitamin C.
+s11|NARRATOR|So scurvy came back.
+s12|NARRATOR|The lemon was right all along.

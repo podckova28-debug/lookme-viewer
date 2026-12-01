@@ -49,3 +49,9 @@ voices/tb_ketchup/wavs/
 voices/tb_ketchup/fast/
 voices/tb_ketchup/*.log
 channel/diseases/tb_ketchup/thumbs/*.png
+voices/scurvy_short1/wavs/
+voices/scurvy_short1/fast/
+voices/scurvy_short1/*.log
+channel/diseases/scurvy_ketchup/short1/vframes/*.png
+channel/diseases/scurvy_ketchup/short1/vframes_v1/*.png
+channel/diseases/scurvy_ketchup/short1/upload/*.mp4
