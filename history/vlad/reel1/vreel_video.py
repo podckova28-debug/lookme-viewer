@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 HERE = os.path.dirname(os.path.abspath(__file__))
 FR = os.path.join(HERE, "..", "frames", "jpg")
 FONT = "/home/user/lookme-viewer/history/fonts/PatrickHand-Regular.ttf"   # same hand as the arrow notes in the frames
-VO = "health_out/vlr_fast"; WORK = "health_out/vlr_video"; os.makedirs(WORK, exist_ok=True)   # narration sped up x1.08 (shorts pace)
+VO = "health_out/vlr_fast"; WORK = "health_out/vlr_video"; os.makedirs(WORK, exist_ok=True)   # narration sped up x1.15 (shorts pace)
 W, H = 1080, 1920
 PH, MAXPAN, YC = 1080, 2.3, 0.62     # picture height, max picture width (x canvas width), picture centre (x canvas height)
 FPS, GAP = 30, 0.05
