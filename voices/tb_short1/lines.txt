@@ -1,0 +1,13 @@
+s00|NARRATOR|In eighteen ninety two, an American town dug up a dead girl. To stop a vampire.
+s01|NARRATOR|Rhode Island. The Brown family is dying, one by one.
+s02|NARRATOR|First the mother. Then the daughters. Now the son, Edwin, is coughing blood.
+s03|NARRATOR|The neighbours have a theory. One of the dead is coming back at night, and feeding on the living.
+s04|NARRATOR|So they dig up the graves.
+s05|NARRATOR|Mercy Brown has been dead for two months. But her body looks too fresh.
+s06|NARRATOR|It's winter. She was kept frozen, in a stone crypt.
+s07|NARRATOR|They cut out her heart, burn it on a rock, and mix the ashes with water.
+s08|NARRATOR|Edwin drinks it.
+s09|NARRATOR|He dies two months later.
+s10|NARRATOR|The real killer? Tuberculosis. A germ that spreads through coughs, inside the same house.
+s11|NARRATOR|Ten years earlier, Robert Koch had already found it under a microscope.
+s12|NARRATOR|Nobody told Rhode Island.
