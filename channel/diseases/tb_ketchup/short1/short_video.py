@@ -13,7 +13,7 @@ FPS, GAP = 30, 0.05
 SHOTS = [([i], i) for i in range(13)]   # vframes/sNN.png, native 9:16
 LINES = [l.strip().split("|", 2)[2] for l in open("/home/user/lookme-viewer/voices/tb_short1/lines.txt") if l.strip()]
 # shorter on-screen text where the spoken line is too long for 3 caption rows
-CAPS = {0: "In 1892, an American town dug up a dead girl. To stop a vampire.", 11: "10 years earlier, Robert Koch had already found it under a microscope."}   # numbers as digits on screen
+CAPS = {0: "In 1892, an American town dug up a dead girl. To stop a vampire.", 11: "10 years earlier, Robert Koch had already spotted it under a microscope."}   # numbers as digits on screen
 PICK = {}
 if os.path.exists(os.path.join(HERE, "picks.txt")):
     for l in open(os.path.join(HERE, "picks.txt")):

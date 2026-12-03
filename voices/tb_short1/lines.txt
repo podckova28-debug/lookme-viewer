@@ -9,5 +9,5 @@ s07|NARRATOR|They cut out her heart, burn it on a rock, and mix the ashes with w
 s08|NARRATOR|Edwin drinks it.
 s09|NARRATOR|He dies two months later.
 s10|NARRATOR|The real killer? Tuberculosis. A germ that spreads through coughs, inside the same house.
-s11|NARRATOR|Ten years earlier, Robert Koch had already found it under a microscope.
+s11|NARRATOR|Ten years earlier, Robert Koch had already spotted it, under a microscope.
 s12|NARRATOR|Nobody told Rhode Island.
