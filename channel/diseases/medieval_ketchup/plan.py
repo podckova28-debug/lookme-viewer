@@ -11,7 +11,7 @@ PEOPLE = ("Anatomy: every person has exactly one head, two arms attached at the 
 YOU = ("one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, "
        "simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, ")
 DOC = "a medieval physician in a long dark red robe and a round red cap, a grey beard, "
-def RANK(n, name): return (f"a big old parchment card with a hand-drawn wax seal, on it in big bold black brush-pen letters the rank '#{n}' and below it the word '{name}'; "
+def RANK(n, name): return (f"a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#{n}' and below it the word '{name}'; "
                            "objects only. No other text.")
 def NOTE(n, tgt): return (f" Big bold black brush-pen handwritten note on the white space: '{n}', with a thick hand-drawn arrow from the note to {tgt}. No other text."
                           if n else " No text anywhere.")
@@ -123,7 +123,7 @@ L = [
  # ---- l: outro ----
  ('l01',N,"So, that's ten ways to die in the Middle Ages.", YOU+"standing at the bottom of the ten-rung wooden ladder, looking up at it, overwhelmed", '', ''),
  ('l02',N,"Almost all of them are curable today. Clean water, antibiotics, vaccines, and decent bread.", "a glass of clean water, a pill bottle, a vaccine vial and a white loaf of bread in a neat row; objects only, no letters", '', ''),
- ('l03',N,"Except one. Malaria, the gentle number ten, still kills about six hundred thousand people a year.", "the cartoon mosquito with a tiny crown, now standing on top of a modern globe, smug; objects only", 'still here', 'the mosquito'),
+ ('l03',N,"Except one. Malaria, the gentle number ten, still kills about six hundred thousand people a year.", "a cartoon mosquito with exactly six thin legs, two wings and a long thin nose, wearing a tiny crown, standing with all six legs on top of a modern globe, smug; objects only", 'still here', 'the mosquito'),
  ('l04',N,"And one thing never changed. Bloodletting was used for over two thousand years.", PEOPLE+DOC+"proudly holding up his knife and bowl again, beaming", '', ''),
  ('l05',N,"So, which one would you pick? Tell me in the comments. Personally, I'd take the spider in the nutshell.", YOU+"holding up a walnut shell, the little spider waving from it, both smiling at the viewer", '', ''),
 ]
