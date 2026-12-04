@@ -9,6 +9,10 @@ BON = ("BONNIE PARKER (as in reference image): very petite young woman, strawber
        "fitted knee-length dark red dress with a belt, short grey cardigan")
 CLY = ("CLYDE BARROW (as in reference image): short skinny young man, dark slicked-back hair, narrow face, cocky grin, grey fedora, "
        "dark pinstriped three-piece suit slightly too big for him")
+CLYP = ("CLYDE BARROW (as in reference image, same face and hair only; ignore the clothes in the reference): short skinny young man, dark slicked-back hair, "
+        "narrow face, in a plain loose white cotton prison uniform (white shirt and white trousers), no jacket, no tie, no hat")
+IN = (" with CLYDE BARROW (as in reference image) at the steering wheel and BONNIE PARKER (as in reference image) in the front passenger seat, "
+      "both clearly visible inside through the windscreen")
 FORD = "a black 1932 Ford V8 sedan (as in reference image)"
 HAM = "FRANK HAMER (as in reference image): big broad retired Texas Ranger, stern weathered face, wide light Stetson hat, long brown coat, badge"
 REP = "the NEWSPAPER REPORTER (as in reference image): skinny excited man with round glasses, fedora with a PRESS card, braces, notepad"
@@ -20,7 +24,7 @@ P = {}
 P[0] = [
  (f"{YOU} standing proudly next to an old red 1930s gas pump at a small roadside station","you"),
  ("a dusty little roadside gas station with an old pump and a handwritten sign; empty dusty road, no people","1932"),
- (f"{FORD} pulling up to an old red gas pump in a cloud of dust; no people visible","a black Ford"),
+ (f"{FORD} pulling up to an old red gas pump in a cloud of dust"+IN,"a black Ford"),
  (f"{CLY} grinning and pointing a revolver at {YOU}, who raises both hands in shock","hands up"),
  (f"{CLY} scooping a few bills and coins out of an old cash register","the till"),
  ("a few crumpled dollar bills and coins on a wooden counter" + OBJ,"$28"),
@@ -63,22 +67,22 @@ P[2] = [
  (f"{CLY} being led away by two 1930s policemen in caps","arrested"),
 ]
 P[3] = [
- (f"{CLY} behind the bars of an old jail cell, gripping the bars","Waco"),
+ (f"{CLYP}, behind the bars of an old jail cell, gripping the bars","Waco"),
  (f"{BON} visiting a jail with an innocent smile, a small pistol peeking out of her coat pocket","smuggled"),
- (f"{CLY} climbing out of a jail window at night","escape"),
+ (f"{CLYP}, climbing out of a barred jail window at night","escape"),
  (f"{CLY} caught again, two policemen holding him by the arms","a week later"),
  ("a bleak prison farm with cotton fields, a wooden watchtower and a barbed wire fence under a harsh sun; no people close up","Eastham"),
  ("a stern prison guard on horseback with a shotgun watching rows of prisoners in white uniforms working in a field, all small and distant","brutal"),
- (f"{CLY} in a white prison uniform, scared and angry, backed against a wall","attacked"),
- (f"{CLY} in a white prison uniform, exhausted, hoeing a cotton field under a burning sun","the fields"),
+ (f"{CLYP}, scared and angry, backed against a wall","attacked"),
+ (f"{CLYP}, exhausted, hoeing a cotton field under a burning sun","the fields"),
  ("a woodcutter's axe stuck in a stump next to a single worn prison boot" + OBJ,"two toes"),
  ("a parole paper with a big stamp reading exactly 'PAROLED'" + OBJ,"parole"),
- (f"{CLY} in a cheap suit walking out of a prison gate on wooden crutches","crutches"),
+ (f"{CLYP}, limping out of a prison gate on two wooden crutches, one crutch under each arm","crutches"),
  (f"{CLY} looking back at the prison with a hard, determined face","never again"),
 ]
 P[4] = [
  (f"{CLY} leaning on {FORD}, smirking","1932"),
- (f"{BON} jumping into {FORD}, laughing","Bonnie"),
+ (f"{BON} standing next to {FORD}, a closed four-door sedan, one hand on the open front passenger door, laughing, about to get in; the car body, doors and wheels are drawn correctly","Bonnie"),
  (f"{BUCK} and {BLAN} standing next to each other, smiling","Buck & Blanche"),
  ("a big target board with a dart in it" + OBJ,"their target"),
  ("a big bank building with columns and a big red X over it" + OBJ,"not banks"),
@@ -94,7 +98,7 @@ P[4] = [
 P[5] = [
  (f"{REP} leaning forward with a big question mark above his head","stars?"),
  ("a small brick apartment over a garage in Joplin, Missouri, at dusk; no people","Joplin 1933"),
- (f"{FORD} speeding away from a garage apartment, dust flying, seen from behind","escape"),
+ (f"{FORD} speeding away from a garage apartment, dust flying, seen from behind, the backs of two heads (a man in a grey fedora driving and a woman in a dark beret beside him) visible through the rear window","escape"),
  ("an abandoned messy apartment room: an open suitcase, clothes, papers on the floor" + OBJ,"left behind"),
  ("an open suitcase spilling clothes, a few handwritten poem pages and an old revolver" + OBJ,"poems"),
  ("an old 1930s box camera on a table with a big spotlight on it" + OBJ,"a camera"),
@@ -110,9 +114,9 @@ P[5] = [
  (f"{BON} angrily tearing a newspaper in half","furious"),
 ]
 P[6] = [
- (f"{BON} and {CLY} looking tired and dusty, sitting in a parked car","not glamorous"),
+ (f"{FORD}, a closed four-door sedan with a roof, parked, its front door windows rolled down; inside, CLYDE BARROW (as in reference image) at the steering wheel and BONNIE PARKER (as in reference image) in the front passenger seat, both looking tired and dusty, eating cold beans from cans","not glamorous"),
  (f"{BON} and {CLY} eating cold beans from tin cans by the roadside","cold cans"),
- (f"{FORD} racing along a long dusty road across flat Texas plains; no people visible","hundreds of km"),
+ (f"{FORD} racing along a long dusty road across flat Texas plains"+IN,"hundreds of km"),
  ("a handwritten letter on paper beginning exactly 'Dear Mr. Ford'" + OBJ,"the letter"),
  ("the same letter with a big red question mark over it" + OBJ,"real?"),
  ("a broken wooden bridge over a dry riverbed with a small detour sign at night; no people","June 1933"),
@@ -138,7 +142,7 @@ P[7] = [
 P[8] = [
  ("a quiet country road through pine trees in early morning mist, Louisiana; no people","23 May 1934"),
  ("an old farm truck parked on the side of a country road with a jacked-up wheel; no people","flat tyre"),
- (f"{FORD} slowing down on a country road next to a parked old truck; no people visible","slowing"),
+ (f"{FORD} slowing down on a country road next to a parked old truck"+IN,"slowing"),
  ("dense green bushes by a country road with the brims of several hats barely visible in them; no faces","ambush"),
  ("a tall roadside pine tree with many small bullet holes in its bark, a few spent shell casings on the ground" + OBJ,"~130 shots"),
  (f"a small framed portrait of {BON} with a black ribbon across the corner" + OBJ.replace("no people, no faces, no hands","no other people"),"23"),
@@ -176,7 +180,8 @@ def prompt(i):
         note += " Stick figure = simple white round-headed stick figure with dot eyes, exactly two arms and two legs; it is the only stick figure."
     else: note += " No stick figures."
     extra = " Only what is described: do not add extra people or objects."
-    if refs(i): extra += " Reference images show the named people and the car: draw each with exactly that face, hair, clothes and shape."
+    if refs(i): extra += (" Reference images show the named people: use only their face and hair; he wears the white prison uniform described, not the suit from the reference."
+                          if "ignore the clothes" in d else " Reference images show the named people and the car: draw each with exactly that face, hair, clothes and shape.")
     return STYLE + d + "." + note + extra + ("" if "objects only" in d else NEG)
 def request(i):
     m = [{"role": "image_references", "value": CHAR[r]} for r in refs(i) if r in CHAR]
