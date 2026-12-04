@@ -5,3 +5,5 @@
 # rejected: 8, 17 (note/arrow disappears)
 up 1 155bb4e3-ae3c-4ce7-809a-508b48236e41
 up 120 fb63c66d-f004-4e2a-b1f9-84a57398fbdd
+1 7a0a0430-962d-443c-b14a-1092d086a7c5 (from fixed still)
+up 1 63967a80-6806-47ba-9c81-913abbedfbc8 (fixed still)
