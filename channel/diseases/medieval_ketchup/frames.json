@@ -55,9 +55,19 @@
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a hand-drawn medieval calendar wheel with every third day marked with a little shivering face; objects only, no letters. No text anywhere."
  },
  {
+  "id": "b05b",
+  "line": "Inside you, a tiny parasite is bursting your red blood cells. Millions of them, all at the same moment. That's the shaking.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple anatomy-book drawing of a few round red blood cells, one of them bursting open with tiny dots spilling out; objects only, not gory. No text anywhere."
+ },
+ {
+  "id": "b05c",
+  "line": "After months of this, you're pale and weak. And your spleen swells up, like a sponge full of water.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, looking pale and tired, holding his slightly swollen left side with one mitten hand. Big bold black brush-pen handwritten note on the white space: 'spleen', with a thick hand-drawn arrow from the note to his side. No other text."
+ },
+ {
   "id": "b06",
   "line": "It was malaria. And yes, England had malaria, until the nineteenth century.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a cartoon mosquito wearing a tiny medieval crown, sitting on a reed; objects only. Big bold black brush-pen handwritten note on the white space: 'malaria', with a thick hand-drawn arrow from the note to the mosquito. No other text."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a cartoon mosquito with exactly six thin legs, all six attached to the middle of its body, one pair of wings, a long thin nose, wearing a tiny medieval crown, standing on a reed; objects only. Big bold black brush-pen handwritten note on the white space: 'malaria', with a thick hand-drawn arrow from the note to the mosquito. No other text."
  },
  {
   "id": "b07",
@@ -88,6 +98,11 @@
   "id": "c04",
   "line": "It was dysentery. Bacteria from dirty water and dirty hands.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a medieval village well right next to a pigsty and a dung heap, flies buzzing; no people. Big bold black brush-pen handwritten note on the white space: 'the problem', with a thick hand-drawn arrow from the note to the well. No other text."
+ },
+ {
+  "id": "c04b",
+  "line": "They eat into the lining of your gut, and leave it full of sores. That's where the blood comes from.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple anatomy-book drawing of a short section of intestine cut open, with a few small red sores on its inner wall; objects only, not gory. Big bold black brush-pen handwritten note on the white space: 'sores', with a thick hand-drawn arrow from the note to the red spots. No other text."
  },
  {
   "id": "c05",
@@ -132,7 +147,7 @@
  {
   "id": "d05",
   "line": "Then they go cold, and numb, and dark. And in the worst cases, they simply fall off.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a small simple carved wooden puppet foot with five little wooden toes, lying on the floor next to an old medieval leather turnshoe with no laces; objects only, not gory. No text anywhere."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple medieval wooden peg leg (a plain carved wooden stump with a leather strap) lying on the floor next to one old medieval leather turnshoe with no laces; objects only, not gory. No text anywhere."
  },
  {
   "id": "d06",
@@ -142,7 +157,7 @@
  {
   "id": "d07",
   "line": "It was a fungus called ergot. It squeezes your blood vessels shut. A chemical in it is a cousin of LSD.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a small brass apothecary scale holding the dark ergot spurs, with tiny psychedelic rainbow swirls rising from it; objects only. No text anywhere."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple medieval iron balance scale with a beam and two hanging pans, one pan holding dark ergot spurs and the other pan with a small weight, with tiny psychedelic rainbow swirls rising from it; objects only. No text anywhere."
  },
  {
   "id": "d08",
@@ -163,6 +178,16 @@
   "id": "e02",
   "line": "Lumps appear on your neck. They grow, they swell, and some of them burst.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, touching big round swollen lumps on the side of his neck with a worried face, not gory. No text anywhere."
+ },
+ {
+  "id": "e02b",
+  "line": "Then they don't heal. They leak pus through little holes in your skin, for months. Sometimes for years.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, with a cloth bandage wrapped around his neck, a few small yellow damp spots on the cloth, sighing, not gory. No text anywhere."
+ },
+ {
+  "id": "e02c",
+  "line": "When they finally close, they leave thick, puckered scars. Everyone can see you had it.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, holding up a small round polished metal hand mirror and looking at a few pale scar lines on his neck, unhappy. No text anywhere."
  },
  {
   "id": "e03",
@@ -215,6 +240,11 @@
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. an old leather boot with a small hole worn through the sole; objects only. No text anywhere."
  },
  {
+  "id": "f05b",
+  "line": "In the worst form, the skin on your face thickens into lumps. Your eyebrows fall out. The bridge of your nose can collapse.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. an old medieval medical woodcut-style drawing of a calm man's head in profile, with a few smooth lumps on his forehead and cheek and no eyebrows; objects only, not gory. No text anywhere."
+ },
+ {
   "id": "f06",
   "line": "People thought it was a punishment from God. Lepers lived outside towns, in special houses.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a lonely small stone leper house with a little chapel outside a medieval town wall, on a hill; no people. No text anywhere."
@@ -255,9 +285,19 @@
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. a crowd of ten medieval townspeople dancing wildly in a town square, all spread apart, exhausted faces. No text anywhere."
  },
  {
+  "id": "g04b",
+  "line": "Imagine what that does to a body. Your feet blister, then bleed. Your shoes fill with blood. And you keep going.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. two sore bare feet with red blisters, loosely wrapped in strips of cloth, with little motion lines as if still dancing; objects only, not gory. No text anywhere."
+ },
+ {
+  "id": "g04c",
+  "line": "No water, no rest, no sleep. Your muscles start to break down. Your heart races, for days.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, still dancing, completely exhausted, a cartoon red heart pounding out of his chest with motion lines. No text anywhere."
+ },
+ {
   "id": "g05",
   "line": "The city council had a brilliant idea. More dancing. They hired musicians and built a stage.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. three medieval musicians with a drum, a flute and a bagpipe playing on a small wooden stage, a council man in a fur-trimmed robe nodding approvingly. No text anywhere."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. three medieval musicians playing a lute, a flute and a bagpipe playing on a small wooden stage, a council man in a fur-trimmed robe nodding approvingly. No text anywhere."
  },
  {
   "id": "g06",
@@ -267,7 +307,7 @@
  {
   "id": "g07",
   "line": "Some reports say dancers died of exhaustion. Nobody knows what caused it. Mass panic and stress are the main suspects.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big hand-drawn question mark made of tangled dancing footprints; objects only. Big bold black brush-pen handwritten note on the white space: '?', with a thick hand-drawn arrow from the note to the question mark. No other text."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big hand-drawn question mark made of a dotted trail of plain oval shoe-sole prints, without toes; objects only. Big bold black brush-pen handwritten note on the white space: '?', with a thick hand-drawn arrow from the note to the question mark. No other text."
  },
  {
   "id": "h01",
@@ -290,6 +330,11 @@
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, lying in bed soaked, a puddle on the floor, eyelids drooping, a jug of water in hand. No text anywhere."
  },
  {
+  "id": "h04b",
+  "line": "Your heart pounds. Your lungs struggle. And all that sweat drains the water and salt out of your body, in just a few hours.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple anatomy-book drawing of a human heart with fast motion lines and little sweat drops flying off it; objects only. No text anywhere."
+ },
+ {
   "id": "h05",
   "line": "People said you could be merry at dinner, and dead by supper.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a medieval dinner table with a half-eaten roast, a fallen goblet and an empty chair; objects only. Big bold black brush-pen handwritten note on the white space: 'dinner', with a thick hand-drawn arrow from the note to the chair. No other text."
@@ -297,12 +342,12 @@
  {
   "id": "h06",
   "line": "Strangely, it hit healthy young men, and the rich, hardest. Henry the Eighth was so scared, he kept moving house.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. a large Tudor king in a feathered cap and padded doublet hurriedly climbing into a carriage, servants carrying chests. Big bold black brush-pen handwritten note on the white space: 'Henry VIII', with a thick hand-drawn arrow from the note to the king. No other text."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. a large Tudor king in a feathered cap and padded doublet hurrying out through a Tudor palace gate on foot, servants carrying chests. Big bold black brush-pen handwritten note on the white space: 'Henry VIII', with a thick hand-drawn arrow from the note to the king. No other text."
  },
  {
   "id": "h07",
   "line": "After fifteen fifty one, it vanished. Forever. Nobody knows what it was.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a doorway with nothing in it, a faint dotted outline of a ghostly figure walking away; objects only. Big bold black brush-pen handwritten note on the white space: 'gone', with a thick hand-drawn arrow from the note to the outline. No other text."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. an empty medieval stone doorway with a faint dotted outline of a ghostly figure in a long hooded medieval tunic walking away into it; no other objects; objects only. Big bold black brush-pen handwritten note on the white space: 'gone', with a thick hand-drawn arrow from the note to the outline. No other text."
  },
  {
   "id": "i01",
@@ -313,6 +358,21 @@
   "id": "i02",
   "line": "A high fever, a terrible backache. Then red spots, everywhere, that fill with fluid.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, in bed with many small red spots on his round head and arms, miserable, a wet cloth on his forehead. No text anywhere."
+ },
+ {
+  "id": "i02b",
+  "line": "And they're not just on your skin. They're in your mouth and throat too. Swallowing feels like eating glass.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, holding his throat with one mitten hand and wincing, trying to sip from a small wooden cup in the other hand. No text anywhere."
+ },
+ {
+  "id": "i02c",
+  "line": "The blisters pack together on your face, your arms, even the palms of your hands and the soles of your feet.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple anatomy-book drawing of one open human hand, palm up, with exactly five fingers, covered in small round firm blisters; objects only, not gory. No text anywhere."
+ },
+ {
+  "id": "i02d",
+  "line": "After about two weeks, they crust over, and fall off as scabs. The scars stay for life.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, holding up a small round polished metal hand mirror and sadly looking at small pale pockmarks on his round face. No text anywhere."
  },
  {
   "id": "i03",
@@ -342,7 +402,7 @@
  {
   "id": "j03",
   "line": "A flea bites you. A few days later, the fever hits.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big cartoon flea with a smug face and a tiny hood; objects only. No text anywhere."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big cartoon flea seen from the side with a smug face and a tiny hood, exactly six jointed legs, three on each side, all clearly visible; objects only. No text anywhere."
  },
  {
   "id": "j04",
@@ -350,9 +410,19 @@
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, lifting one arm and looking in horror at a big round swelling in his armpit, the size of an egg, not gory. Big bold black brush-pen handwritten note on the white space: 'bubo', with a thick hand-drawn arrow from the note to the swelling. No other text."
  },
  {
+  "id": "j04b",
+  "line": "A bubo is a lymph node. Your body's germ filter. It traps the plague bacteria, and they multiply inside it, until it swells up and turns dark.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple anatomy-book drawing of a human armpit and upper arm with the small lymph nodes shown as beads, one of them swollen and dark; objects only, not gory. Big bold black brush-pen handwritten note on the white space: 'lymph node', with a thick hand-drawn arrow from the note to the dark bead. No other text."
+ },
+ {
   "id": "j05",
   "line": "Your fingers and toes can turn black. Within about a week, around half of victims are dead.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple drawing of a hand with the fingertips darkened, drawn like an old medical woodcut; objects only, not gory. No text anywhere."
+ },
+ {
+  "id": "j05b",
+  "line": "If the plague gets into your blood, tiny clots block the vessels in your fingers and toes. The flesh dies. That's the black.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple anatomy-book drawing of a blood vessel cut open, with small dark clots blocking it; objects only. Big bold black brush-pen handwritten note on the white space: 'clots', with a thick hand-drawn arrow from the note to the dark lumps. No other text."
  },
  {
   "id": "j06",
@@ -387,7 +457,7 @@
  {
   "id": "k03",
   "line": "You cough up blood. You struggle to breathe.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, lying in bed, pale, clutching his chest, a few small red spots on a white cloth, not gory. No text anywhere."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. Anatomy: every person has exactly one head, two arms attached at the shoulders, two hands with five fingers each, two legs; hands simple and clearly drawn; people stand apart, not overlapping. one simple hand-drawn stick figure: thin black ink line body, arms and legs, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood with a short point, lying in bed under a blanket pulled up to his chest, both arms resting on top of the blanket, one mitten hand on his chest, pale; on the bedside stool a white cloth with a few small red spots, not gory. No text anywhere."
  },
  {
   "id": "k04",
@@ -417,7 +487,7 @@
  {
   "id": "l03",
   "line": "Except one. Malaria, the gentle number ten, still kills about six hundred thousand people a year.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a cartoon mosquito with exactly six thin legs, two wings and a long thin nose, wearing a tiny crown, standing with all six legs on top of a modern globe, smug; objects only. Big bold black brush-pen handwritten note on the white space: 'still here', with a thick hand-drawn arrow from the note to the mosquito. No other text."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a cartoon mosquito with exactly six thin legs, only one pair of wings (two wing shapes in total) and a long thin nose, wearing a tiny crown, standing with all six legs on top of a modern globe, smug; objects only. Big bold black brush-pen handwritten note on the white space: 'still here', with a thick hand-drawn arrow from the note to the mosquito. No other text."
  },
  {
   "id": "l04",

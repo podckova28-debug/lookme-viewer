@@ -9,6 +9,8 @@ b02|NARRATOR|You live near the marshes of eastern England. Lovely and flat. And 
 b03|NARRATOR|One day you start shaking with cold. Your teeth chatter so hard you can't speak.
 b04|NARRATOR|Then the fire. A burning fever. Then sweat. Then you feel almost fine.
 b05|NARRATOR|And two days later, it all starts again. Like clockwork. For months.
+b05b|NARRATOR|Inside you, a tiny parasite is bursting your red blood cells. Millions of them, all at the same moment. That's the shaking.
+b05c|NARRATOR|After months of this, you're pale and weak. And your spleen swells up, like a sponge full of water.
 b06|NARRATOR|It was malaria. And yes, England had malaria, until the nineteenth century.
 b07|NARRATOR|One folk cure was wearing a live spider inside a nutshell, around your neck.
 b08|NARRATOR|It didn't work. But at least you weren't lonely.
@@ -16,6 +18,7 @@ c01|NARRATOR|Number nine. The bloody flux.
 c02|NARRATOR|It starts with a cramp. Then you need the latrine. Then again. And again. Twenty times a day.
 c03|NARRATOR|Soon there's blood. You can't keep water in. You shrink, like a grape turning into a raisin.
 c04|NARRATOR|It was dysentery. Bacteria from dirty water and dirty hands.
+c04b|NARRATOR|They eat into the lining of your gut, and leave it full of sores. That's where the blood comes from.
 c05|NARRATOR|It loved armies. Thousands of men camped together, with no idea what a sewer was.
 c06|NARRATOR|It killed more soldiers than swords. It probably killed Henry the Fifth, the hero of Agincourt.
 c07|NARRATOR|The cure? Bloodletting. On a man who's already lost all his fluids.
@@ -31,6 +34,8 @@ d08|NARRATOR|Monks of the Order of Saint Anthony ran hospitals for the victims. 
 d09|NARRATOR|Their secret? Probably the good wheat bread they served instead of rye.
 e01|NARRATOR|Number seven. The king's evil.
 e02|NARRATOR|Lumps appear on your neck. They grow, they swell, and some of them burst.
+e02b|NARRATOR|Then they don't heal. They leak pus through little holes in your skin, for months. Sometimes for years.
+e02c|NARRATOR|When they finally close, they leave thick, puckered scars. Everyone can see you had it.
 e03|NARRATOR|It was scrofula. Tuberculosis, in the glands of the neck.
 e04|NARRATOR|And the cure was the king. English and French kings were believed to heal it, just by touching you.
 e05|NARRATOR|You'd even get a gold coin to wear around your neck.
@@ -41,6 +46,7 @@ f02|NARRATOR|It begins with a pale patch on your skin. You touch it. You feel no
 f03|NARRATOR|The germ attacks your nerves. So you stop feeling pain in your hands and feet.
 f04|NARRATOR|That sounds nice. It isn't. You burn yourself and don't notice. You cut yourself and don't notice.
 f05|NARRATOR|Over years, those injuries pile up. That's what damaged fingers and toes. They didn't just drop off.
+f05b|NARRATOR|In the worst form, the skin on your face thickens into lumps. Your eyebrows fall out. The bridge of your nose can collapse.
 f06|NARRATOR|People thought it was a punishment from God. Lepers lived outside towns, in special houses.
 f07|NARRATOR|In some places, a leper carried a wooden clapper, to warn others that he was coming.
 f08|NARRATOR|The irony? Leprosy is one of the hardest diseases to catch. Most people are naturally immune.
@@ -49,6 +55,8 @@ g01|NARRATOR|Number five is the strangest one. The dancing plague.
 g02|NARRATOR|Strasbourg, fifteen eighteen. A woman steps into the street, and starts to dance.
 g03|NARRATOR|She can't stop. She dances for days.
 g04|NARRATOR|Then others join her. Within weeks, dozens of people are dancing in the streets.
+g04b|NARRATOR|Imagine what that does to a body. Your feet blister, then bleed. Your shoes fill with blood. And you keep going.
+g04c|NARRATOR|No water, no rest, no sleep. Your muscles start to break down. Your heart races, for days.
 g05|NARRATOR|The city council had a brilliant idea. More dancing. They hired musicians and built a stage.
 g06|NARRATOR|It did not help.
 g07|NARRATOR|Some reports say dancers died of exhaustion. Nobody knows what caused it. Mass panic and stress are the main suspects.
@@ -56,11 +64,15 @@ h01|NARRATOR|Number four. The sweating sickness.
 h02|NARRATOR|England, fourteen eighty five. A new disease appears, and it's fast. Terrifyingly fast.
 h03|NARRATOR|First a sense of dread. Then chills, a headache, and pain everywhere.
 h04|NARRATOR|Then the sweating. Buckets of it. A raging thirst. And a deep urge to sleep.
+h04b|NARRATOR|Your heart pounds. Your lungs struggle. And all that sweat drains the water and salt out of your body, in just a few hours.
 h05|NARRATOR|People said you could be merry at dinner, and dead by supper.
 h06|NARRATOR|Strangely, it hit healthy young men, and the rich, hardest. Henry the Eighth was so scared, he kept moving house.
 h07|NARRATOR|After fifteen fifty one, it vanished. Forever. Nobody knows what it was.
 i01|NARRATOR|Number three. Smallpox.
 i02|NARRATOR|A high fever, a terrible backache. Then red spots, everywhere, that fill with fluid.
+i02b|NARRATOR|And they're not just on your skin. They're in your mouth and throat too. Swallowing feels like eating glass.
+i02c|NARRATOR|The blisters pack together on your face, your arms, even the palms of your hands and the soles of your feet.
+i02d|NARRATOR|After about two weeks, they crust over, and fall off as scabs. The scars stay for life.
 i03|NARRATOR|It killed around three in ten. Survivors were left scarred, some blind.
 i04|NARRATOR|The medieval cure was colour therapy. Wrap the patient in red. Red curtains, red blankets, everything red.
 i05|NARRATOR|We have a whole video on how a cow finally beat it.
@@ -68,7 +80,9 @@ j01|NARRATOR|Number two. The Black Death.
 j02|NARRATOR|Thirteen forty eight. Ships arrive from the east, carrying rats, and the rats carry fleas.
 j03|NARRATOR|A flea bites you. A few days later, the fever hits.
 j04|NARRATOR|Then the buboes. Painful swellings in your groin, your armpit or your neck, as big as an egg.
+j04b|NARRATOR|A bubo is a lymph node. Your body's germ filter. It traps the plague bacteria, and they multiply inside it, until it swells up and turns dark.
 j05|NARRATOR|Your fingers and toes can turn black. Within about a week, around half of victims are dead.
+j05b|NARRATOR|If the plague gets into your blood, tiny clots block the vessels in your fingers and toes. The flesh dies. That's the black.
 j06|NARRATOR|In four years, it killed a third to a half of everyone in Europe.
 j07|NARRATOR|The cures? Bloodletting, of course. Cutting open the buboes. Or putting a dried toad on them.
 j08|NARRATOR|The Pope's doctor told him to sit between two huge fires all day. And actually, the Pope survived.

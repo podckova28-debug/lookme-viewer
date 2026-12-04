@@ -1,6 +1,6 @@
 # What Dying From Every Medieval Disease Felt Like — пакет для загрузки
 
-- Видео: `medieval_1080p.mp4` (1920×1080, 6:09).
+- Видео: `medieval_1080p.mp4` (1920×1080, 7:34).
 - Обложка: `thumbnail_1280x720.jpg` («EVERY medieval disease», 10 человечков с разными болезнями). Для «Тест и сравнение»: `../thumbs/many_2_1280x720.jpg` (сетка 12 болезней, «which one would YOU pick?»), `../thumbs/many_3_1280x720.jpg` (палата и лекарь с ножом).
 - Раскрытие ИИ (Altered or synthetic content) = ДА.
 
@@ -23,16 +23,16 @@ It's 1300 and you're an English peasant. You've survived childhood — now the r
 CHAPTERS
 0:00 England, 1300
 0:27 #10 The ague (malaria)
-0:59 #9 The bloody flux
-1:31 #8 St Anthony's fire
-2:09 #7 The king's evil
-2:36 #6 Leprosy
-3:16 #5 The dancing plague
-3:45 #4 The sweating sickness
-4:16 #3 Smallpox
-4:37 #2 The Black Death
-5:17 #1 Pneumonic plague
-5:43 Which one would you pick?
+1:11 #9 The bloody flux
+1:49 #8 St Anthony's fire
+2:27 #7 The king's evil
+3:04 #6 Leprosy
+3:51 #5 The dancing plague
+4:32 #4 The sweating sickness
+5:10 #3 Smallpox
+5:46 #2 The Black Death
+6:42 #1 Pneumonic plague
+7:08 Which one would you pick?
 
 Watch next: The Entire History of Smallpox, Scurvy and Tuberculosis — on the channel.
 
