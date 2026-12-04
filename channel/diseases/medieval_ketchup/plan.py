@@ -26,22 +26,22 @@ L = [
  ('a06',N,"So let's go through them. From the merely miserable, to the absolute worst.", "a long wooden ladder with ten rungs leaning on nothing, the bottom rung small and the top rung marked with a tiny skull; objects only", '', ''),
 
  # ---- b: #10 ague (malaria) ----
- ('b01',N,"Number ten. The ague.", RANK(10, 'THE AGUE'), '', ''),
+ ('b01',N,"Number ten. Malaria. Back then, they called it the ague.", RANK(10, 'MALARIA'), '', ''),
  ('b02',N,"You live near the marshes of eastern England. Lovely and flat. And full of mosquitoes.", "a misty flat English marsh with reeds, a tiny thatched hut, and clouds of small mosquitoes; no people", 'the Fens', 'the marsh'),
  ('b03',N,"One day you start shaking with cold. Your teeth chatter so hard you can't speak.", YOU+"wrapped in a blanket, shivering violently with motion lines, teeth chattering, icicles on his hood", '', ''),
  ('b04',N,"Then the fire. A burning fever. Then sweat. Then you feel almost fine.", YOU+"lying on a straw mattress, red-faced and sweating, steam rising from him", '', ''),
  ('b05',N,"And two days later, it all starts again. Like clockwork. For months.", "a hand-drawn medieval calendar wheel with every third day marked with a little shivering face; objects only, no letters", '', ''),
  ('b05b',N,"Inside you, a tiny parasite is bursting your red blood cells. Millions of them, all at the same moment. That's the shaking.", "a simple anatomy-book drawing of a few round red blood cells, one of them bursting open with tiny dots spilling out; objects only, not gory", '', ''),
  ('b05c',N,"After months of this, you're pale and weak. And your spleen swells up, like a sponge full of water.", YOU+"looking pale and tired, holding his slightly swollen left side with one mitten hand", 'spleen', 'his side'),
- ('b06',N,"It was malaria. And yes, England had malaria, until the nineteenth century.", "a cartoon mosquito with exactly six thin legs, all six attached to the middle of its body, one pair of wings, a long thin nose, wearing a tiny medieval crown, standing on a reed; objects only", 'malaria', 'the mosquito'),
+ ('b06',N,"And yes, England really had malaria, until the nineteenth century.", "a cartoon mosquito with exactly six thin legs, all six attached to the middle of its body, one pair of wings, a long thin nose, wearing a tiny medieval crown, standing on a reed; objects only", 'malaria', 'the mosquito'),
  ('b07',N,"One folk cure was wearing a live spider inside a nutshell, around your neck.", YOU+"looking down nervously at a walnut shell on a string around his neck, a tiny spider leg poking out of it", '', ''),
  ('b08',N,"It didn't work. But at least you weren't lonely.", "a cute tiny spider sitting in half a walnut shell, waving one leg; objects only", '', ''),
 
  # ---- c: #9 bloody flux (dysentery) ----
- ('c01',N,"Number nine. The bloody flux.", RANK(9, 'THE FLUX'), '', ''),
+ ('c01',N,"Number nine. Dysentery. Back then, the bloody flux.", RANK(9, 'DYSENTERY'), '', ''),
  ('c02',N,"It starts with a cramp. Then you need the latrine. Then again. And again. Twenty times a day.", YOU+"running desperately towards a small wooden medieval outhouse, a long queue of tally marks scratched on its door", '', ''),
  ('c03',N,"Soon there's blood. You can't keep water in. You shrink, like a grape turning into a raisin.", "one single small round juicy green grape berry (no stem, no leaf) next to one single small shrivelled dark brown raisin, both with tiny worried cartoon faces; objects only", '', ''),
- ('c04',N,"It was dysentery. Bacteria from dirty water and dirty hands.", "a medieval village well right next to a pigsty and a dung heap, flies buzzing; no people", 'the problem', 'the well'),
+ ('c04',N,"The cause? Bacteria, from dirty water and dirty hands.", "a medieval village well right next to a pigsty and a dung heap, flies buzzing; no people", 'the problem', 'the well'),
  ('c04b',N,"They eat into the lining of your gut, and leave it full of sores. That's where the blood comes from.", "a simple anatomy-book drawing of a short section of intestine cut open, with a few small red sores on its inner wall; objects only, not gory", 'sores', 'the red spots'),
  ('c05',N,"It loved armies. Thousands of men camped together, with no idea what a sewer was.", "a medieval army camp of many small canvas tents in a muddy field, banners, smoke; seen from far away", '', ''),
  ('c06',N,"It killed more soldiers than swords. It probably killed Henry the Fifth, the hero of Agincourt.", PEOPLE+"a medieval English king in armour with a gold crown, lying pale and weak on a camp bed in a tent", 'Henry V', 'the king'),
@@ -49,7 +49,7 @@ L = [
  ('c08',N,"Bold choice.", YOU+"lying on a cot, giving a weak thumbs down with one mitten hand", '', ''),
 
  # ---- d: #8 St Anthony's fire ----
- ('d01',N,"Number eight. Saint Anthony's fire.", RANK(8, "ST ANTHONY'S FIRE"), '', ''),
+ ('d01',N,"Number eight. Ergot poisoning. They called it Saint Anthony's fire.", RANK(8, "ERGOT POISONING"), '', ''),
  ('d02',N,"It's a wet summer. The rye in the fields has strange black spurs growing on it.", "a close-up of rye ears in a field with several dark purple-black horn-shaped spurs growing out of the grains; objects only", 'ergot', 'the black spurs'),
  ('d03',N,"You bake it into bread anyway. It's all you have.", YOU+"pulling a dark loaf of rye bread out of a stone oven with a wooden peel, smiling innocently", '', ''),
  ('d04',N,"A few weeks later, your hands and feet start to burn. Like they're on fire from the inside.", YOU+"hopping on one leg, little cartoon flames coming out of his hands and feet, eyes wide", '', ''),
@@ -60,11 +60,11 @@ L = [
  ('d09',N,"Their secret? Probably the good wheat bread they served instead of rye.", "a white wheat loaf with a tiny golden halo above it; objects only", 'the miracle', 'the loaf'),
 
  # ---- e: #7 king's evil ----
- ('e01',N,"Number seven. The king's evil.", RANK(7, "THE KING'S EVIL"), '', ''),
+ ('e01',N,"Number seven. Tuberculosis of the neck. They called it the king's evil.", RANK(7, "NECK TUBERCULOSIS"), '', ''),
  ('e02',N,"Lumps appear on your neck. They grow, they swell, and some of them burst.", YOU+"touching big round swollen lumps on the side of his neck with a worried face, not gory", '', ''),
  ('e02b',N,"Then they don't heal. They leak pus through little holes in your skin, for months. Sometimes for years.", YOU+"with a cloth bandage wrapped around his neck, a few small yellow damp spots on the cloth, sighing, not gory", '', ''),
  ('e02c',N,"When they finally close, they leave thick, puckered scars. Everyone can see you had it.", YOU+"holding up a small round polished metal hand mirror and looking at a few pale scar lines on his neck, unhappy", '', ''),
- ('e03',N,"It was scrofula. Tuberculosis, in the glands of the neck.", "a simple anatomy-book drawing of a human neck with a few swollen glands circled; objects only", 'tuberculosis', 'the glands'),
+ ('e03',N,"It's the same germ that attacks the lungs. Here, it settles in the glands of your neck.", "a simple anatomy-book drawing of a human neck with a few swollen glands circled; objects only", 'tuberculosis', 'the glands'),
  ('e04',N,"And the cure was the king. English and French kings were believed to heal it, just by touching you.", PEOPLE+"a medieval king in a red robe and gold crown gently touching the neck of a kneeling peasant, a queue of peasants waiting", "the king's touch", 'the king'),
  ('e05',N,"You'd even get a gold coin to wear around your neck.", "an old medieval English gold coin showing a tiny angel with wings, with a small hole near its edge and a white ribbon threaded through the hole; objects only", '', ''),
  ('e06',N,"The tradition lasted for centuries. One king, Charles the Second, touched nearly a hundred thousand people.", PEOPLE+"a 17th-century English king with a long black curly wig, looking exhausted, his hand raised, a huge endless queue behind him", '100,000', 'the queue'),
@@ -94,7 +94,7 @@ L = [
  ('g07',N,"Some reports say dancers died of exhaustion. Nobody knows what caused it. Mass panic and stress are the main suspects.", "a big hand-drawn question mark made of a dotted trail of plain oval shoe-sole prints, without toes; objects only", '?', 'the question mark'),
 
  # ---- h: #4 sweating sickness ----
- ('h01',N,"Number four. The sweating sickness.", RANK(4, 'THE SWEAT'), '', ''),
+ ('h01',N,"Number four. The sweating sickness.", RANK(4, 'SWEATING SICKNESS'), '', ''),
  ('h02',N,"England, fourteen eighty five. A new disease appears, and it's fast. Terrifyingly fast.", "a medieval sand hourglass with the sand running out extremely fast, motion lines; objects only", '', ''),
  ('h03',N,"First a sense of dread. Then chills, a headache, and pain everywhere.", YOU+"sitting at a dinner table, suddenly frozen with a look of dread, a spoon in his hand", '', ''),
  ('h04',N,"Then the sweating. Buckets of it. A raging thirst. And a deep urge to sleep.", YOU+"lying in bed soaked, a puddle on the floor, eyelids drooping, a jug of water in hand", '', ''),
@@ -114,7 +114,7 @@ L = [
  ('i05',N,"We have a whole video on how a cow finally beat it.", "a brown and white cow winking, a small play-button icon next to it; no letters", 'see: smallpox', 'the cow'),
 
  # ---- j: #2 bubonic plague ----
- ('j01',N,"Number two. The Black Death.", RANK(2, 'THE BLACK DEATH'), '', ''),
+ ('j01',N,"Number two. Bubonic plague. The Black Death.", RANK(2, 'BUBONIC PLAGUE'), '', ''),
  ('j02',N,"Thirteen forty eight. Ships arrive from the east, carrying rats, and the rats carry fleas.", "a medieval wooden cog ship at a harbour, small rats running down the mooring rope; no people", '', ''),
  ('j03',N,"A flea bites you. A few days later, the fever hits.", "a big cartoon flea seen from the side with a smug face and a tiny hood, exactly six jointed legs, three on each side, all clearly visible; objects only", '', ''),
  ('j04',N,"Then the buboes. Painful swellings in your groin, your armpit or your neck, as big as an egg.", YOU+"lifting one arm and looking in horror at a big round swelling in his armpit, the size of an egg, not gory", 'bubo', 'the swelling'),

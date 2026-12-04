@@ -31,8 +31,8 @@
  },
  {
   "id": "b01",
-  "line": "Number ten. The ague.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#10' and below it the word 'THE AGUE'; objects only. No other text."
+  "line": "Number ten. Malaria. Back then, they called it the ague.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#10' and below it the word 'MALARIA'; objects only. No other text."
  },
  {
   "id": "b02",
@@ -66,7 +66,7 @@
  },
  {
   "id": "b06",
-  "line": "It was malaria. And yes, England had malaria, until the nineteenth century.",
+  "line": "And yes, England really had malaria, until the nineteenth century.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a cartoon mosquito with exactly six thin legs, all six attached to the middle of its body, one pair of wings, a long thin nose, wearing a tiny medieval crown, standing on a reed; objects only. Big bold black brush-pen handwritten note on the white space: 'malaria', with a thick hand-drawn arrow from the note to the mosquito. No other text."
  },
  {
@@ -81,8 +81,8 @@
  },
  {
   "id": "c01",
-  "line": "Number nine. The bloody flux.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#9' and below it the word 'THE FLUX'; objects only. No other text."
+  "line": "Number nine. Dysentery. Back then, the bloody flux.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#9' and below it the word 'DYSENTERY'; objects only. No other text."
  },
  {
   "id": "c02",
@@ -96,7 +96,7 @@
  },
  {
   "id": "c04",
-  "line": "It was dysentery. Bacteria from dirty water and dirty hands.",
+  "line": "The cause? Bacteria, from dirty water and dirty hands.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a medieval village well right next to a pigsty and a dung heap, flies buzzing; no people. Big bold black brush-pen handwritten note on the white space: 'the problem', with a thick hand-drawn arrow from the note to the well. No other text."
  },
  {
@@ -126,8 +126,8 @@
  },
  {
   "id": "d01",
-  "line": "Number eight. Saint Anthony's fire.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#8' and below it the word 'ST ANTHONY'S FIRE'; objects only. No other text."
+  "line": "Number eight. Ergot poisoning. They called it Saint Anthony's fire.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#8' and below it the word 'ERGOT POISONING'; objects only. No other text."
  },
  {
   "id": "d02",
@@ -171,8 +171,8 @@
  },
  {
   "id": "e01",
-  "line": "Number seven. The king's evil.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#7' and below it the word 'THE KING'S EVIL'; objects only. No other text."
+  "line": "Number seven. Tuberculosis of the neck. They called it the king's evil.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#7' and below it the word 'NECK TUBERCULOSIS'; objects only. No other text."
  },
  {
   "id": "e02",
@@ -191,7 +191,7 @@
  },
  {
   "id": "e03",
-  "line": "It was scrofula. Tuberculosis, in the glands of the neck.",
+  "line": "It's the same germ that attacks the lungs. Here, it settles in the glands of your neck.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a simple anatomy-book drawing of a human neck with a few swollen glands circled; objects only. Big bold black brush-pen handwritten note on the white space: 'tuberculosis', with a thick hand-drawn arrow from the note to the glands. No other text."
  },
  {
@@ -312,7 +312,7 @@
  {
   "id": "h01",
   "line": "Number four. The sweating sickness.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#4' and below it the word 'THE SWEAT'; objects only. No other text."
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#4' and below it the word 'SWEATING SICKNESS'; objects only. No other text."
  },
  {
   "id": "h02",
@@ -391,8 +391,8 @@
  },
  {
   "id": "j01",
-  "line": "Number two. The Black Death.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#2' and below it the word 'THE BLACK DEATH'; objects only. No other text."
+  "line": "Number two. Bubonic plague. The Black Death.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm amber accents; the whole subject is fully visible, cut out on white with lots of white space around it, like a sticker. a big old parchment card with a plain round red wax seal stamped with a simple cross, on it in big bold black brush-pen letters the rank '#2' and below it the word 'BUBONIC PLAGUE'; objects only. No other text."
  },
  {
   "id": "j02",

@@ -4,26 +4,26 @@ a03|NARRATOR|But now the real problems start. Because the Middle Ages had a lot 
 a04|NARRATOR|And almost every one of them came with the same cure.
 a05|NARRATOR|Bloodletting. Feeling ill? Lose some blood. Feeling worse? Lose some more.
 a06|NARRATOR|So let's go through them. From the merely miserable, to the absolute worst.
-b01|NARRATOR|Number ten. The ague.
+b01|NARRATOR|Number ten. Malaria. Back then, they called it the ague.
 b02|NARRATOR|You live near the marshes of eastern England. Lovely and flat. And full of mosquitoes.
 b03|NARRATOR|One day you start shaking with cold. Your teeth chatter so hard you can't speak.
 b04|NARRATOR|Then the fire. A burning fever. Then sweat. Then you feel almost fine.
 b05|NARRATOR|And two days later, it all starts again. Like clockwork. For months.
 b05b|NARRATOR|Inside you, a tiny parasite is bursting your red blood cells. Millions of them, all at the same moment. That's the shaking.
 b05c|NARRATOR|After months of this, you're pale and weak. And your spleen swells up, like a sponge full of water.
-b06|NARRATOR|It was malaria. And yes, England had malaria, until the nineteenth century.
+b06|NARRATOR|And yes, England really had malaria, until the nineteenth century.
 b07|NARRATOR|One folk cure was wearing a live spider inside a nutshell, around your neck.
 b08|NARRATOR|It didn't work. But at least you weren't lonely.
-c01|NARRATOR|Number nine. The bloody flux.
+c01|NARRATOR|Number nine. Dysentery. Back then, the bloody flux.
 c02|NARRATOR|It starts with a cramp. Then you need the latrine. Then again. And again. Twenty times a day.
 c03|NARRATOR|Soon there's blood. You can't keep water in. You shrink, like a grape turning into a raisin.
-c04|NARRATOR|It was dysentery. Bacteria from dirty water and dirty hands.
+c04|NARRATOR|The cause? Bacteria, from dirty water and dirty hands.
 c04b|NARRATOR|They eat into the lining of your gut, and leave it full of sores. That's where the blood comes from.
 c05|NARRATOR|It loved armies. Thousands of men camped together, with no idea what a sewer was.
 c06|NARRATOR|It killed more soldiers than swords. It probably killed Henry the Fifth, the hero of Agincourt.
 c07|NARRATOR|The cure? Bloodletting. On a man who's already lost all his fluids.
 c08|NARRATOR|Bold choice.
-d01|NARRATOR|Number eight. Saint Anthony's fire.
+d01|NARRATOR|Number eight. Ergot poisoning. They called it Saint Anthony's fire.
 d02|NARRATOR|It's a wet summer. The rye in the fields has strange black spurs growing on it.
 d03|NARRATOR|You bake it into bread anyway. It's all you have.
 d04|NARRATOR|A few weeks later, your hands and feet start to burn. Like they're on fire from the inside.
@@ -32,11 +32,11 @@ d06|NARRATOR|Others got the other version. Fits, twitching, and wild visions.
 d07|NARRATOR|It was a fungus called ergot. It squeezes your blood vessels shut. A chemical in it is a cousin of LSD.
 d08|NARRATOR|Monks of the Order of Saint Anthony ran hospitals for the victims. And many got better there.
 d09|NARRATOR|Their secret? Probably the good wheat bread they served instead of rye.
-e01|NARRATOR|Number seven. The king's evil.
+e01|NARRATOR|Number seven. Tuberculosis of the neck. They called it the king's evil.
 e02|NARRATOR|Lumps appear on your neck. They grow, they swell, and some of them burst.
 e02b|NARRATOR|Then they don't heal. They leak pus through little holes in your skin, for months. Sometimes for years.
 e02c|NARRATOR|When they finally close, they leave thick, puckered scars. Everyone can see you had it.
-e03|NARRATOR|It was scrofula. Tuberculosis, in the glands of the neck.
+e03|NARRATOR|It's the same germ that attacks the lungs. Here, it settles in the glands of your neck.
 e04|NARRATOR|And the cure was the king. English and French kings were believed to heal it, just by touching you.
 e05|NARRATOR|You'd even get a gold coin to wear around your neck.
 e06|NARRATOR|The tradition lasted for centuries. One king, Charles the Second, touched nearly a hundred thousand people.
@@ -76,7 +76,7 @@ i02d|NARRATOR|After about two weeks, they crust over, and fall off as scabs. The
 i03|NARRATOR|It killed around three in ten. Survivors were left scarred, some blind.
 i04|NARRATOR|The medieval cure was colour therapy. Wrap the patient in red. Red curtains, red blankets, everything red.
 i05|NARRATOR|We have a whole video on how a cow finally beat it.
-j01|NARRATOR|Number two. The Black Death.
+j01|NARRATOR|Number two. Bubonic plague. The Black Death.
 j02|NARRATOR|Thirteen forty eight. Ships arrive from the east, carrying rats, and the rats carry fleas.
 j03|NARRATOR|A flea bites you. A few days later, the fever hits.
 j04|NARRATOR|Then the buboes. Painful swellings in your groin, your armpit or your neck, as big as an egg.
