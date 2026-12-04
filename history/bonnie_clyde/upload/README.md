@@ -6,7 +6,7 @@
   - Сквозные шутки: фото с сигарой, мелкая добыча, «you again» у машины в казино.
   - Без зума. 2 оживлённых кадра с человечком (апскейл, цвет подогнан).
   - Перестрелки только намёком: без тел и крови.
-- Обложка: `thumbnail_1280x720.jpg` («They WEREN'T Robin Hoods»). Второй вариант: `../thumbs/thumb_2_1280x720.jpg` («ROBBED for $28»).
+- Обложка: `thumbnail_1280x720.jpg` (Бонни и Клайд крупно, «NOT Robin Hoods»). Другие варианты: `../thumbs/thumb_4_1280x720.jpg` (у машины, «THE TRUTH»), `../thumbs/thumb_5_1280x720.jpg` (лица крупно, «BONNIE & CLYDE», $28).
 
 ## Название
 The Entire Life of BONNIE AND CLYDE (They Weren't Robin Hoods)
