@@ -1,7 +1,7 @@
 # What Dying From Every Medieval Disease Felt Like — пакет для загрузки
 
 - Видео: `medieval_1080p.mp4` (1920×1080, 6:09).
-- Обложка: `thumbnail_1280x720.jpg` («the cure for EVERYTHING was this», лекарь с ножом). Для «Тест и сравнение»: `../thumbs/thumb_1_1280x720.jpg` («every medieval disease RANKED»).
+- Обложка: `thumbnail_1280x720.jpg` («EVERY medieval disease», 10 человечков с разными болезнями). Для «Тест и сравнение»: `../thumbs/many_2_1280x720.jpg` (сетка 12 болезней, «which one would YOU pick?»), `../thumbs/many_3_1280x720.jpg` (палата и лекарь с ножом).
 - Раскрытие ИИ (Altered or synthetic content) = ДА.
 
 ## Название
