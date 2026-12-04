@@ -72,7 +72,7 @@ j05|NARRATOR|Your fingers and toes can turn black. Within about a week, around h
 j06|NARRATOR|In four years, it killed a third to a half of everyone in Europe.
 j07|NARRATOR|The cures? Bloodletting, of course. Cutting open the buboes. Or putting a dried toad on them.
 j08|NARRATOR|The Pope's doctor told him to sit between two huge fires all day. And actually, the Pope survived.
-j09|NARRATOR|And the famous plague doctor with the bird mask? He comes three hundred years later. Wrong century.
+j09|NARRATOR|And the famous plague doctor with the bird mask? He shows up three hundred years later. Wrong century.
 k01|NARRATOR|And number one. The worst of them all. The same plague, in your lungs.
 k02|NARRATOR|If the plague reaches your lungs, you start coughing. And every cough spreads it, straight through the air.
 k03|NARRATOR|You cough up blood. You struggle to breathe.

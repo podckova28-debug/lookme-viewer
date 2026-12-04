@@ -110,7 +110,7 @@ L = [
  ('j06',N,"In four years, it killed a third to a half of everyone in Europe.", "a map of medieval Europe drawn on old parchment, with a dark shadow spreading across it from the east; no letters", '1/3 to 1/2', 'the shadow'),
  ('j07',N,"The cures? Bloodletting, of course. Cutting open the buboes. Or putting a dried toad on them.", PEOPLE+DOC+"holding up a dried flat toad with tweezers, examining it seriously", '', ''),
  ('j08',N,"The Pope's doctor told him to sit between two huge fires all day. And actually, the Pope survived.", PEOPLE+"a medieval pope in white robes and a tall white mitre sitting on a chair between two big bonfires, sweating", 'the Pope', 'him'),
- ('j09',N,"And the famous plague doctor with the bird mask? He comes three hundred years later. Wrong century.", "a 17th-century plague doctor's beak mask and black hat lying on a table with a big red cross drawn through it; objects only", 'wrong century', 'the mask'),
+ ('j09',N,"And the famous plague doctor with the bird mask? He shows up three hundred years later. Wrong century.", "a 17th-century plague doctor's beak mask and black hat lying on a table with a big red cross drawn through it; objects only", 'wrong century', 'the mask'),
 
  # ---- k: #1 pneumonic plague ----
  ('k01',N,"And number one. The worst of them all. The same plague, in your lungs.", RANK(1, 'PNEUMONIC PLAGUE'), '', ''),
