@@ -3,3 +3,5 @@
 3 37c98078-7865-4983-8cc4-a8766ae164ad
 4 7094935f-18f4-4bd5-a85a-e996658a7626
 5 6cd18cc3-d816-4c7a-a6a8-e9982e614b13
+6 1a10668c-268f-4255-ba2e-98d2ccf26802 (t5 without $28, wanted/ford/bills)
+7 814c2509-79ff-4bf8-927c-a15f448c4267 (t5 without $28, camera/hat/sparkles)
