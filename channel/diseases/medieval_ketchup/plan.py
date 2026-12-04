@@ -38,11 +38,11 @@ L = [
  # ---- c: #9 bloody flux (dysentery) ----
  ('c01',N,"Number nine. The bloody flux.", RANK(9, 'THE FLUX'), '', ''),
  ('c02',N,"It starts with a cramp. Then you need the latrine. Then again. And again. Twenty times a day.", YOU+"running desperately towards a small wooden medieval outhouse, a long queue of tally marks scratched on its door", '', ''),
- ('c03',N,"Soon there's blood. You can't keep water in. You shrink, like a grape turning into a raisin.", "a plump green grape next to a shrivelled raisin, both with tiny worried faces; objects only", '', ''),
+ ('c03',N,"Soon there's blood. You can't keep water in. You shrink, like a grape turning into a raisin.", "one single small round juicy green grape berry (no stem, no leaf) next to one single small shrivelled dark brown raisin, both with tiny worried cartoon faces; objects only", '', ''),
  ('c04',N,"It was dysentery. Bacteria from dirty water and dirty hands.", "a medieval village well right next to a pigsty and a dung heap, flies buzzing; no people", 'the problem', 'the well'),
  ('c05',N,"It loved armies. Thousands of men camped together, with no idea what a sewer was.", "a medieval army camp of many small canvas tents in a muddy field, banners, smoke; seen from far away", '', ''),
  ('c06',N,"It killed more soldiers than swords. It probably killed Henry the Fifth, the hero of Agincourt.", PEOPLE+"a medieval English king in armour with a gold crown, lying pale and weak on a camp bed in a tent", 'Henry V', 'the king'),
- ('c07',N,"The cure? Bloodletting. On a man who's already lost all his fluids.", PEOPLE+DOC+"cheerfully approaching a pale exhausted stick figure in a brown hood lying on a cot, holding a knife and a bowl; the stick figure looks horrified", '', ''),
+ ('c07',N,"The cure? Bloodletting. On a man who's already lost all his fluids.", PEOPLE+DOC+"cheerfully approaching a cot, holding a small knife and an empty brass bowl; on the cot lies one simple hand-drawn stick figure with a round white head, dot eyes and a horrified mouth, white mitten hands, exactly two arms and two legs, wearing a small brown medieval peasant hood", '', ''),
  ('c08',N,"Bold choice.", YOU+"lying on a cot, giving a weak thumbs down with one mitten hand", '', ''),
 
  # ---- d: #8 St Anthony's fire ----
@@ -50,10 +50,10 @@ L = [
  ('d02',N,"It's a wet summer. The rye in the fields has strange black spurs growing on it.", "a close-up of rye ears in a field with several dark purple-black horn-shaped spurs growing out of the grains; objects only", 'ergot', 'the black spurs'),
  ('d03',N,"You bake it into bread anyway. It's all you have.", YOU+"pulling a dark loaf of rye bread out of a stone oven with a wooden peel, smiling innocently", '', ''),
  ('d04',N,"A few weeks later, your hands and feet start to burn. Like they're on fire from the inside.", YOU+"hopping on one leg, little cartoon flames coming out of his hands and feet, eyes wide", '', ''),
- ('d05',N,"Then they go cold, and numb, and dark. And in the worst cases, they simply fall off.", "a small simple cartoon wooden foot of a puppet lying on the floor next to an old shoe; objects only, not gory", '', ''),
+ ('d05',N,"Then they go cold, and numb, and dark. And in the worst cases, they simply fall off.", "a small simple carved wooden puppet foot with five little wooden toes, lying on the floor next to an old medieval leather turnshoe with no laces; objects only, not gory", '', ''),
  ('d06',N,"Others got the other version. Fits, twitching, and wild visions.", YOU+"staring wide-eyed at floating swirly cartoon visions of dancing fish and a giant eye above him, dizzy spirals", '', ''),
  ('d07',N,"It was a fungus called ergot. It squeezes your blood vessels shut. A chemical in it is a cousin of LSD.", "a small brass apothecary scale holding the dark ergot spurs, with tiny psychedelic rainbow swirls rising from it; objects only", '', ''),
- ('d08',N,"Monks of the Order of Saint Anthony ran hospitals for the victims. And many got better there.", PEOPLE+"a kind medieval monk in a black robe with a blue T-shaped cross on it, handing a white loaf of bread to a sick peasant in a hospital", 'Antonine monks', 'the monk'),
+ ('d08',N,"Monks of the Order of Saint Anthony ran hospitals for the victims. And many got better there.", PEOPLE+"a kind medieval monk in a black robe with a blue T-shaped cross on it, handing a white loaf of bread to a sick peasant in a plain tunic who reaches for it with both open hands, in a simple stone hospital", 'Antonine monks', 'the monk'),
  ('d09',N,"Their secret? Probably the good wheat bread they served instead of rye.", "a white wheat loaf with a tiny golden halo above it; objects only", 'the miracle', 'the loaf'),
 
  # ---- e: #7 king's evil ----
@@ -61,7 +61,7 @@ L = [
  ('e02',N,"Lumps appear on your neck. They grow, they swell, and some of them burst.", YOU+"touching big round swollen lumps on the side of his neck with a worried face, not gory", '', ''),
  ('e03',N,"It was scrofula. Tuberculosis, in the glands of the neck.", "a simple anatomy-book drawing of a human neck with a few swollen glands circled; objects only", 'tuberculosis', 'the glands'),
  ('e04',N,"And the cure was the king. English and French kings were believed to heal it, just by touching you.", PEOPLE+"a medieval king in a red robe and gold crown gently touching the neck of a kneeling peasant, a queue of peasants waiting", "the king's touch", 'the king'),
- ('e05',N,"You'd even get a gold coin to wear around your neck.", "a gold coin with a hole and a white ribbon threaded through it; objects only", '', ''),
+ ('e05',N,"You'd even get a gold coin to wear around your neck.", "an old medieval English gold coin showing a tiny angel with wings, with a small hole near its edge and a white ribbon threaded through the hole; objects only", '', ''),
  ('e06',N,"The tradition lasted for centuries. One king, Charles the Second, touched nearly a hundred thousand people.", PEOPLE+"a 17th-century English king with a long black curly wig, looking exhausted, his hand raised, a huge endless queue behind him", '100,000', 'the queue'),
  ('e07',N,"It didn't cure anyone. But the free gold was nice.", YOU+"biting a gold coin to test it, pleased", '', ''),
 
