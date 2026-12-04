@@ -1,0 +1,7 @@
+1 6d1b4561-34bf-4f8e-81ab-d4fbe7761d8d
+8 579d015a-c184-4369-b93d-01ce6b805e28
+17 990dd9e7-b791-4b49-8ed7-d770cd0d5365
+120 5ff8e79f-e360-4160-8eb9-e5a8af46f59c
+# rejected: 8, 17 (note/arrow disappears)
+up 1 155bb4e3-ae3c-4ce7-809a-508b48236e41
+up 120 fb63c66d-f004-4e2a-b1f9-84a57398fbdd
