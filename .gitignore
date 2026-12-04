@@ -61,3 +61,12 @@ voices/tb_short1/*.log
 channel/diseases/tb_ketchup/short1/vframes/*.png
 channel/diseases/tb_ketchup/short1/vframes_v1/*.png
 channel/diseases/tb_ketchup/short1/upload/*.mp4
+channel/diseases/medieval_ketchup/raw/
+channel/diseases/medieval_ketchup/raw_old/
+channel/diseases/medieval_ketchup/raw_rb/
+channel/diseases/medieval_ketchup/review/
+channel/diseases/medieval_ketchup/upload/*.mp4
+channel/diseases/medieval_ketchup/thumbs/*.png
+voices/medieval_ketchup/wavs/
+voices/medieval_ketchup/fast/
+voices/medieval_ketchup/*.log

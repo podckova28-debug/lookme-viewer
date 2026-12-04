@@ -1,0 +1,86 @@
+a01|NARRATOR|It's the year thirteen hundred. You're a peasant in England. Congratulations. You've already survived childhood.
+a02|NARRATOR|That's harder than it sounds. A huge share of children didn't.
+a03|NARRATOR|But now the real problems start. Because the Middle Ages had a lot of ways to get sick.
+a04|NARRATOR|And almost every one of them came with the same cure.
+a05|NARRATOR|Bloodletting. Feeling ill? Lose some blood. Feeling worse? Lose some more.
+a06|NARRATOR|So let's go through them. From the merely miserable, to the absolute worst.
+b01|NARRATOR|Number ten. The ague.
+b02|NARRATOR|You live near the marshes of eastern England. Lovely and flat. And full of mosquitoes.
+b03|NARRATOR|One day you start shaking with cold. Your teeth chatter so hard you can't speak.
+b04|NARRATOR|Then the fire. A burning fever. Then sweat. Then you feel almost fine.
+b05|NARRATOR|And two days later, it all starts again. Like clockwork. For months.
+b06|NARRATOR|It was malaria. And yes, England had malaria, until the nineteenth century.
+b07|NARRATOR|One folk cure was wearing a live spider inside a nutshell, around your neck.
+b08|NARRATOR|It didn't work. But at least you weren't lonely.
+c01|NARRATOR|Number nine. The bloody flux.
+c02|NARRATOR|It starts with a cramp. Then you need the latrine. Then again. And again. Twenty times a day.
+c03|NARRATOR|Soon there's blood. You can't keep water in. You shrink, like a grape turning into a raisin.
+c04|NARRATOR|It was dysentery. Bacteria from dirty water and dirty hands.
+c05|NARRATOR|It loved armies. Thousands of men camped together, with no idea what a sewer was.
+c06|NARRATOR|It killed more soldiers than swords. It probably killed Henry the Fifth, the hero of Agincourt.
+c07|NARRATOR|The cure? Bloodletting. On a man who's already lost all his fluids.
+c08|NARRATOR|Bold choice.
+d01|NARRATOR|Number eight. Saint Anthony's fire.
+d02|NARRATOR|It's a wet summer. The rye in the fields has strange black spurs growing on it.
+d03|NARRATOR|You bake it into bread anyway. It's all you have.
+d04|NARRATOR|A few weeks later, your hands and feet start to burn. Like they're on fire from the inside.
+d05|NARRATOR|Then they go cold, and numb, and dark. And in the worst cases, they simply fall off.
+d06|NARRATOR|Others got the other version. Fits, twitching, and wild visions.
+d07|NARRATOR|It was a fungus called ergot. It squeezes your blood vessels shut. A chemical in it is a cousin of LSD.
+d08|NARRATOR|Monks of the Order of Saint Anthony ran hospitals for the victims. And many got better there.
+d09|NARRATOR|Their secret? Probably the good wheat bread they served instead of rye.
+e01|NARRATOR|Number seven. The king's evil.
+e02|NARRATOR|Lumps appear on your neck. They grow, they swell, and some of them burst.
+e03|NARRATOR|It was scrofula. Tuberculosis, in the glands of the neck.
+e04|NARRATOR|And the cure was the king. English and French kings were believed to heal it, just by touching you.
+e05|NARRATOR|You'd even get a gold coin to wear around your neck.
+e06|NARRATOR|The tradition lasted for centuries. One king, Charles the Second, touched nearly a hundred thousand people.
+e07|NARRATOR|It didn't cure anyone. But the free gold was nice.
+f01|NARRATOR|Number six. Leprosy.
+f02|NARRATOR|It begins with a pale patch on your skin. You touch it. You feel nothing.
+f03|NARRATOR|The germ attacks your nerves. So you stop feeling pain in your hands and feet.
+f04|NARRATOR|That sounds nice. It isn't. You burn yourself and don't notice. You cut yourself and don't notice.
+f05|NARRATOR|Over years, those injuries pile up. That's what damaged fingers and toes. They didn't just drop off.
+f06|NARRATOR|People thought it was a punishment from God. Lepers lived outside towns, in special houses.
+f07|NARRATOR|In some places, a leper carried a wooden clapper, to warn others that he was coming.
+f08|NARRATOR|The irony? Leprosy is one of the hardest diseases to catch. Most people are naturally immune.
+f09|NARRATOR|Today it's cured with a few months of pills.
+g01|NARRATOR|Number five is the strangest one. The dancing plague.
+g02|NARRATOR|Strasbourg, fifteen eighteen. A woman steps into the street, and starts to dance.
+g03|NARRATOR|She can't stop. She dances for days.
+g04|NARRATOR|Then others join her. Within weeks, dozens of people are dancing in the streets.
+g05|NARRATOR|The city council had a brilliant idea. More dancing. They hired musicians and built a stage.
+g06|NARRATOR|It did not help.
+g07|NARRATOR|Some reports say dancers died of exhaustion. Nobody knows what caused it. Mass panic and stress are the main suspects.
+h01|NARRATOR|Number four. The sweating sickness.
+h02|NARRATOR|England, fourteen eighty five. A new disease appears, and it's fast. Terrifyingly fast.
+h03|NARRATOR|First a sense of dread. Then chills, a headache, and pain everywhere.
+h04|NARRATOR|Then the sweating. Buckets of it. A raging thirst. And a deep urge to sleep.
+h05|NARRATOR|People said you could be merry at dinner, and dead by supper.
+h06|NARRATOR|Strangely, it hit healthy young men, and the rich, hardest. Henry the Eighth was so scared, he kept moving house.
+h07|NARRATOR|After fifteen fifty one, it vanished. Forever. Nobody knows what it was.
+i01|NARRATOR|Number three. Smallpox.
+i02|NARRATOR|A high fever, a terrible backache. Then red spots, everywhere, that fill with fluid.
+i03|NARRATOR|It killed around three in ten. Survivors were left scarred, some blind.
+i04|NARRATOR|The medieval cure was colour therapy. Wrap the patient in red. Red curtains, red blankets, everything red.
+i05|NARRATOR|We have a whole video on how a cow finally beat it.
+j01|NARRATOR|Number two. The Black Death.
+j02|NARRATOR|Thirteen forty eight. Ships arrive from the east, carrying rats, and the rats carry fleas.
+j03|NARRATOR|A flea bites you. A few days later, the fever hits.
+j04|NARRATOR|Then the buboes. Painful swellings in your groin, your armpit or your neck, as big as an egg.
+j05|NARRATOR|Your fingers and toes can turn black. Within about a week, around half of victims are dead.
+j06|NARRATOR|In four years, it killed a third to a half of everyone in Europe.
+j07|NARRATOR|The cures? Bloodletting, of course. Cutting open the buboes. Or putting a dried toad on them.
+j08|NARRATOR|The Pope's doctor told him to sit between two huge fires all day. And actually, the Pope survived.
+j09|NARRATOR|And the famous plague doctor with the bird mask? He comes three hundred years later. Wrong century.
+k01|NARRATOR|And number one. The worst of them all. The same plague, in your lungs.
+k02|NARRATOR|If the plague reaches your lungs, you start coughing. And every cough spreads it, straight through the air.
+k03|NARRATOR|You cough up blood. You struggle to breathe.
+k04|NARRATOR|No buboes, no warning. Untreated, it killed almost everyone who caught it, within two or three days.
+k05|NARRATOR|In the worst towns, there weren't enough living people left to bury the dead.
+k06|NARRATOR|Today, one course of antibiotics cures it.
+l01|NARRATOR|So, that's ten ways to die in the Middle Ages.
+l02|NARRATOR|Almost all of them are curable today. Clean water, antibiotics, vaccines, and decent bread.
+l03|NARRATOR|Except one. Malaria, the gentle number ten, still kills about six hundred thousand people a year.
+l04|NARRATOR|And one thing never changed. Bloodletting was used for over two thousand years.
+l05|NARRATOR|So, which one would you pick? Tell me in the comments. Personally, I'd take the spider in the nutshell.
