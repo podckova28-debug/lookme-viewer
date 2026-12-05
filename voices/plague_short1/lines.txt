@@ -1,0 +1,12 @@
+s00|NARRATOR|This is what dying from the Black Death felt like.
+s01|NARRATOR|Day one. A flea bites your ankle. You don't even notice.
+s02|NARRATOR|Day three. A sudden fever. Chills, a splitting headache. You can barely stand.
+s03|NARRATOR|Day four. A lump appears in your armpit. By evening, it's the size of an egg.
+s04|NARRATOR|It's a lymph node, packed with bacteria. It hurts so much, you can't lower your arm.
+s05|NARRATOR|Day five. You can't stop throwing up. Dark blotches spread under your skin.
+s06|NARRATOR|Your fingertips turn black. Tiny clots are cutting off the blood, and the flesh is dying.
+s07|NARRATOR|The doctor arrives. He cuts the lump open. Or he ties a dried toad to it.
+s08|NARRATOR|Day seven. Your heart races. Your body is losing the fight.
+s09|NARRATOR|Untreated, about half of all victims died. Most within a week or two.
+s10|NARRATOR|In just four years, it killed a third to half of everyone in Europe.
+s11|NARRATOR|Today, a few days of antibiotics would save your life.
