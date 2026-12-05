@@ -14,6 +14,10 @@ Day 1: a flea bite. Day 4: a lump the size of an egg. Day 7: your body is losing
 Full video on the channel: What Dying From Every Medieval Disease Felt Like.
 #blackdeath #history #shorts
 ```
+Теги:
+```
+black death, bubonic plague, what dying felt like, plague symptoms, black death symptoms, medieval history, history shorts, 1348 plague, plague doctor, medieval medicine, history of medicine, disease history, bubo, flea, pandemic history
+```
 Настройки: Altered or synthetic content = ДА. Связанное видео: What Dying From Every Medieval Disease Felt Like.
 
 ## Instagram Reels
