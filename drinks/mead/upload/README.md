@@ -1,7 +1,7 @@
 # The ENTIRE History of Mead — пакет для загрузки на YouTube
 
 - Видео: `The_ENTIRE_History_of_Mead_1080p.mp4` — 1080p, 5:31, 79 МБ, мужской голос, фоновая музыка. Обновлено 5.12: концовка больше не обрезана, затравка на картошку фри вместо рома.
-- Обложка: `thumbnail.png` (рог с медовухой, «the FIRST alcohol?»). Другие варианты — в `../thumbs/`.
+- Обложка: `thumbnail_1280x720.jpg` («older than WRITING» — рог с медовухой и глиняная табличка). Другие варианты — в `../thumbs/`.
 
 ## Название
 The Entire History of MEAD (The Drink Older Than History)
