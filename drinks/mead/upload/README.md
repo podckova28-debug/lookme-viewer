@@ -1,6 +1,6 @@
 # The ENTIRE History of Mead — пакет для загрузки на YouTube
 
-- Видео: `The_ENTIRE_History_of_Mead_1080p.mp4` — 1080p, 5:27, мужской голос, фоновая музыка.
+- Видео: `The_ENTIRE_History_of_Mead_1080p.mp4` — 1080p, 5:31, 79 МБ, мужской голос, фоновая музыка. Обновлено 5.12: концовка больше не обрезана, затравка на картошку фри вместо рома.
 - Обложка: `thumbnail.png` (рог с медовухой, «the FIRST alcohol?»). Другие варианты — в `../thumbs/`.
 
 ## Название
@@ -22,7 +22,8 @@ In this video:
 4:11 What killed mead?
 4:46 Mead today
 
-Next episode: Rum — the drink sailors were paid in and pirates fought over.
+Next food episode: French fries — they might not even be French.
+Also on the channel: Rum, Ketchup, Hamburger.
 
 Sources: McGovern et al., PNAS 2004 (Jiahu); Snorri Sturluson, Prose Edda; Beowulf; Y Gododdin; Oxford English Dictionary (honeymoon).
 
@@ -36,4 +37,4 @@ mead, history of mead, mead history, honey wine, vikings, viking drink, norse my
 - Язык видео: английский. Аудитория: не для детей (речь об алкоголе).
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
 - Возрастное ограничение не нужно: история напитка, без пропаганды.
-- Конечная заставка (последние 5–20 с): подписка + следующее видео (ром), когда оно выйдет.
+- Конечная заставка (последние 5–20 с): подписка + ролик про ром (или про картошку фри, когда выйдет).
