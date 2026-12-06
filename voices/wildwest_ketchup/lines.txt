@@ -1,0 +1,78 @@
+a01|NARRATOR|It's eighteen forty nine. You've sold your farm, bought a wagon, and joined the rush west.
+a02|NARRATOR|Two thousand miles of prairie, rivers and mountains. Four to six months on foot.
+a03|NARRATOR|You're worried about rattlesnakes, river crossings and outlaws.
+a04|NARRATOR|But the thing that will most likely kill you is much smaller.
+a05|NARRATOR|And the frontier doctor has the same two cures for almost everything. Whiskey. And mercury.
+a06|NARRATOR|So, let's rank them. From bad, to the absolute worst.
+b01|NARRATOR|Number ten. Rocky Mountain spotted fever.
+b02|NARRATOR|You make camp in the mountains. A tiny tick crawls into your hair, and bites.
+b03|NARRATOR|A week later: a burning fever, a pounding headache, and muscles that ache like you've been trampled.
+b04|NARRATOR|Then the spots. They start on your wrists and ankles, and creep inwards. Even onto your palms.
+b05|NARRATOR|Inside, the germ is attacking the walls of your tiny blood vessels. They leak, everywhere.
+b06|NARRATOR|In Montana's Bitterroot Valley, it killed most of the people who caught it.
+b07|NARRATOR|The doctor's advice? Whiskey. Lots of it.
+c01|NARRATOR|Number nine. Dysentery.
+c02|NARRATOR|Yes, the one from the old computer game. It was real, and it was everywhere.
+c03|NARRATOR|The wagon train drinks from the same streams that hundreds of oxen just walked through.
+c04|NARRATOR|Then the cramps start. And you run behind the wagon. Again. And again.
+c05|NARRATOR|Bacteria eat into the lining of your gut. There's blood. You lose water faster than you can drink it.
+c06|NARRATOR|The doctor's cure? Calomel. A white powder made of mercury, that made you even sicker.
+d01|NARRATOR|Number eight. Typhoid fever.
+d02|NARRATOR|It starts slowly. A headache. Feeling tired. A fever that climbs a little higher every day.
+d03|NARRATOR|By the second week, you're burning hot. Little pink spots appear on your belly.
+d04|NARRATOR|You stop making sense. You stare, you mumble, you pick at the blanket. Doctors called it the typhoid state.
+d05|NARRATOR|In the third week, the germ can punch a hole right through your gut.
+d06|NARRATOR|Before antibiotics, about one in seven people who caught it died.
+e01|NARRATOR|Number seven. Syphilis.
+e02|NARRATOR|Mining towns had more saloons than churches. And upstairs, there was syphilis.
+e03|NARRATOR|First, a painless sore. It heals by itself. You forget about it.
+e04|NARRATOR|Then a rash, even on the palms of your hands and the soles of your feet. Then that goes away too.
+e05|NARRATOR|Years later, it comes back. In your bones, your heart, your brain. Some lost their minds.
+e06|NARRATOR|The cure? Mercury again. A night with Venus, they said, and a lifetime with Mercury.
+e07|NARRATOR|The mercury made you drool pints of spit a day. Your gums swelled. Your teeth fell out.
+f01|NARRATOR|Number six. Tuberculosis. They called it consumption.
+f02|NARRATOR|A cough that won't go away. Then blood in your handkerchief. Night sweats. You get thinner and thinner.
+f03|NARRATOR|The germ eats holes in your lungs, slowly, over years. Like it's consuming you from the inside.
+f04|NARRATOR|Doctors told patients to go west. Dry air, high mountains.
+f05|NARRATOR|So many sick people moved to Colorado, it got a nickname. The world's sanatorium.
+f06|NARRATOR|The most famous one was a dentist. Doc Holliday. Yes, that Doc Holliday.
+f07|NARRATOR|He survived the gunfight at the O.K. Corral. Tuberculosis got him at thirty six.
+g01|NARRATOR|Number five. Diphtheria.
+g02|NARRATOR|It hit children hardest. Families could lose three or four kids in a single week.
+g03|NARRATOR|A sore throat, then a fever. Then a grey, leathery skin grows across the back of your throat.
+g04|NARRATOR|It slowly closes your airway. Your neck swells up, thick like a bull's.
+g05|NARRATOR|People called it the strangling angel of children.
+g06|NARRATOR|And the poison it makes can also stop your heart, weeks after your throat clears.
+h01|NARRATOR|Number four. Lockjaw.
+h02|NARRATOR|The West ran on horses. And horse manure is full of tetanus spores.
+h03|NARRATOR|You step on a nail in the stable. A small wound. You barely notice.
+h04|NARRATOR|A week later, your jaw goes stiff. You can't open your mouth.
+h05|NARRATOR|Then your face freezes into a horrible grin.
+h06|NARRATOR|Then the spasms. Your back arches so hard, it can break your own bones. And you're awake for all of it.
+h07|NARRATOR|The poison blocks the signal that tells your muscles to relax. So every muscle pulls at once.
+i01|NARRATOR|Number three. Smallpox.
+i02|NARRATOR|Fever, backache, then blisters everywhere. Your face, your mouth, your palms.
+i03|NARRATOR|In eighteen thirty seven, a steamboat carried it up the Missouri River.
+i04|NARRATOR|The Mandan people had no immunity. Within months, about nine in ten of them were dead.
+i05|NARRATOR|A vaccine already existed. It just never reached them in time.
+j01|NARRATOR|Number two. Rabies. Out west, they called it hydrophobia.
+j02|NARRATOR|A skunk wanders into camp at night. It doesn't run. It bites you.
+j03|NARRATOR|Weeks pass. Then the bite starts to tingle and burn. A fever. You can't sleep.
+j04|NARRATOR|Then the strangest part. You're desperately thirsty, but when you try to drink, your throat locks shut.
+j05|NARRATOR|Soon, even the sight of water sends you into spasms. That's why they called it fear of water.
+j06|NARRATOR|The folk cure was a madstone. A hairball from a deer's stomach, pressed onto the bite.
+j07|NARRATOR|It never worked. Once symptoms start, rabies is almost always fatal. Even today.
+j08|NARRATOR|The vaccine came in eighteen eighty five. It works, but only if you get it before the symptoms.
+k01|NARRATOR|And number one. The worst of them all. Cholera.
+k02|NARRATOR|Eighteen forty nine. Cholera rides the wagon trains west, through shared water and shared camps.
+k03|NARRATOR|In the morning, you feel fine. By noon, the diarrhoea starts. Pale, like rice water. Gallons of it.
+k04|NARRATOR|You can lose a fifth of your body's water in a day. Your blood thickens like syrup.
+k05|NARRATOR|Your eyes sink. Your skin turns blue-grey. Your fingers wrinkle like a washerwoman's. Your voice is just a whisper.
+k06|NARRATOR|And then cramps. So violent, they twist your whole body.
+k07|NARRATOR|Healthy in the morning. Buried by nightfall.
+k08|NARRATOR|By some estimates, there's a grave for every hundred yards of the Oregon Trail.
+k09|NARRATOR|The real cure was simple. Clean water, with a little salt and sugar. Nobody knew.
+l01|NARRATOR|So, that's ten ways to die on the frontier. Not a single bullet.
+l02|NARRATOR|Today, almost all of them are prevented or cured. Clean water, vaccines, and antibiotics.
+l03|NARRATOR|And the whiskey? Turns out, that one didn't cure anything either.
+l04|NARRATOR|So, which one would you pick? Tell me in the comments. And check out our video on medieval diseases next.
