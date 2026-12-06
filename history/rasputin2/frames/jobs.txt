@@ -134,3 +134,8 @@
 108 49dc5b7f-07cb-48b7-816e-2228665aec6f (hands)
 113 6575f07e-e7a1-465e-ab02-5ddcccdd28ca (hands)
 96 rejected edit 71bcd288 (background turned black)
+24 9f7f495c-f716-48d1-b076-ef76d97ae466 (hands)
+30 7ed38d4a-add2-40f9-8bfc-b309ec5c7270 (hands)
+32 20020ad6-4b61-42ca-8bef-a62295caa3dd (hands)
+37 cd6384fe-daa5-4146-b5b5-6b355f4235e1 (hands)
+50 3f12e815-fc21-4363-98a4-31b841e100cd (hands)
