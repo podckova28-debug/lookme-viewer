@@ -41,3 +41,8 @@ in bold condensed serif, small black circle emblem». Без референса 
 - Титры глав тем же стилем, крупно по центру, картинка не затемняется.
 - Подписи с фактами (имена, даты, числа) почти на каждом кадре, 1–4 слова.
 - Без разделителей-точек «·» и прочих «ИИшных» значков; если нужно два факта — запятая или «AND».
+
+## Cost rules (Dec 2026)
+- One picture per script line, BUT neighbouring lines about the same scene share one picture (`REUSE = {line: source}` in shots.py; make_video maps it). Target ≈ 80–90 generated frames per 6-min episode instead of 120.
+- Before generating, check the storyboard logic: clothes fit the place (prison uniform in prison), people visible in moving vehicles, no extra people, the note's arrow points toward the named thing and stops short, no real-celebrity likeness.
+- 2 animations per episode (stick figure only), 2 thumbnail options.
