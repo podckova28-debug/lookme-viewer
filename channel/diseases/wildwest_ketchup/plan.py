@@ -19,9 +19,9 @@ N = 'N'
 L = [
  # ---- a: intro ----
  ('a01',N,"It's eighteen forty nine. You've sold your farm, bought a wagon, and joined the rush west.", YOU+"proudly standing next to a covered wagon with white canvas, thumbs up", 'Ohio, 1849', 'him'),
- ('a02',N,"Two thousand miles of prairie, rivers and mountains. Four to six months on foot.", "a long winding dirt trail across prairie towards distant snowy mountains, a tiny covered wagon on it; no people", '2,000 miles', 'the trail'),
+ ('a02',N,"Two thousand miles of prairie, rivers and mountains. Four to six months on foot.", "a long winding dirt trail across prairie towards distant snowy mountains, a tiny covered wagon pulled by two small oxen on it; no people, no signature, no scribbles", '2,000 miles', 'the trail'),
  ('a03',N,"You're worried about rattlesnakes, river crossings and outlaws.", "a coiled rattlesnake, a fast river and an outlaw's black hat with a bandana, arranged side by side; objects only", '', ''),
- ('a04',N,"But the thing that will most likely kill you is much smaller.", "a tiny cartoon germ with a smug face and a tiny cowboy hat, under a big magnifying glass; objects only", '', ''),
+ ('a04',N,"But the thing that will most likely kill you is much smaller.", "a tiny round cartoon germ with a smug face, a tiny cowboy hat, exactly two little arms with fists on its hips and two little legs, nothing else sticking out of it, under a big magnifying glass; objects only", '', ''),
  ('a05',N,"And the frontier doctor has the same two cures for almost everything. Whiskey. And mercury.", PEOPLE+DOC+"proudly holding up a bottle of whiskey in one hand and a small glass jar of white powder in the other", 'the cure', 'the bottle'),
  ('a06',N,"So, let's rank them. From bad, to the absolute worst.", "a row of ten wanted posters nailed to a long wooden fence, getting bigger from left to right; objects only, no letters", '', ''),
 
@@ -38,7 +38,7 @@ L = [
  ('c01',N,"Number nine. Dysentery.", RANK(9, 'DYSENTERY'), '', ''),
  ('c02',N,"Yes, the one from the old computer game. It was real, and it was everywhere.", "an old beige 1980s computer with a chunky green screen showing a tiny pixel covered wagon; objects only, no letters", '', ''),
  ('c03',N,"The wagon train drinks from the same streams that hundreds of oxen just walked through.", "a muddy stream with oxen standing in it and a tin cup dipping water downstream; no people", 'dinner', 'the cup'),
- ('c04',N,"Then the cramps start. And you run behind the wagon. Again. And again.", YOU+"running desperately behind a covered wagon, clutching his belly, motion lines", '', ''),
+ ('c04',N,"Then the cramps start. And you run behind the wagon. Again. And again.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; running desperately after a covered wagon, both arms bent with both mitten hands pressed on his belly, motion lines", '', ''),
  ('c05',N,"Bacteria eat into the lining of your gut. There's blood. You lose water faster than you can drink it.", "a simple anatomy-book drawing of a short section of intestine cut open, with a few small red sores on its inner wall; objects only, not gory", 'sores', 'the red spots'),
  ('c06',N,"The doctor's cure? Calomel. A white powder made of mercury, that made you even sicker.", "a small old glass apothecary jar of white powder with a skull-shaped cork; objects only, no letters", 'mercury', 'the jar'),
 
@@ -53,7 +53,7 @@ L = [
  # ---- e: #7 syphilis ----
  ('e01',N,"Number seven. Syphilis.", RANK(7, 'SYPHILIS'), '', ''),
  ('e02',N,"Mining towns had more saloons than churches. And upstairs, there was syphilis.", "a wooden Wild West saloon building with swinging doors and a balcony, next to a tiny wooden church; no people", '', ''),
- ('e03',N,"First, a painless sore. It heals by itself. You forget about it.", YOU+"shrugging happily, a tiny bandage on his hand, whistling", '', ''),
+ ('e03',N,"First, a painless sore. It heals by itself. You forget about it.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; shrugging happily with both arms out and palms up, whistling, a strip of plain white cloth tied around one wrist", '', ''),
  ('e04',N,"Then a rash, even on the palms of your hands and the soles of your feet. Then that goes away too.", YOU+"looking at the palms of his mitten hands, covered in small pink spots, confused", '', ''),
  ('e05',N,"Years later, it comes back. In your bones, your heart, your brain. Some lost their minds.", "a simple anatomy-book drawing of a human brain with a few small dark spots, a little cartoon question mark above it; objects only", '', ''),
  ('e06',N,"The cure? Mercury again. A night with Venus, they said, and a lifetime with Mercury.", PEOPLE+DOC+"proudly holding up a small jar of mercury ointment, a planet Venus and a planet Mercury drawn as little cartoon planets above him", '', ''),
@@ -79,7 +79,7 @@ L = [
  # ---- h: #4 tetanus ----
  ('h01',N,"Number four. Lockjaw.", RANK(4, 'LOCKJAW'), '', ''),
  ('h02',N,"The West ran on horses. And horse manure is full of tetanus spores.", "a horse standing in a muddy corral next to a pile of manure with tiny cartoon spores floating above it; no people", 'spores', 'the dots'),
- ('h03',N,"You step on a nail in the stable. A small wound. You barely notice.", YOU+"hopping on one foot, holding the other foot, a single nail on the ground", '', ''),
+ ('h03',N,"You step on a nail in the stable. A small wound. You barely notice.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; hopping on one leg, both legs wearing brown cowboy boots, one bent leg lifted and grabbed at the boot with one mitten hand, the other arm flung out with an open mitten hand, a single iron nail lying on the ground", '', ''),
  ('h04',N,"A week later, your jaw goes stiff. You can't open your mouth.", YOU+"pointing at his own tightly clenched jaw, eyes wide, unable to speak", '', ''),
  ('h05',N,"Then your face freezes into a horrible grin.", YOU+"with a stiff frozen wide grin and worried eyebrows, standing stiffly", 'the grin', 'his face'),
  ('h06',N,"Then the spasms. Your back arches so hard, it can break your own bones. And you're awake for all of it.", YOU+"lying on a bed with his back arched up in a stiff curve, eyes wide open, not gory", '', ''),
@@ -94,8 +94,8 @@ L = [
 
  # ---- j: #2 rabies ----
  ('j01',N,"Number two. Rabies. Out west, they called it hydrophobia.", RANK(2, 'RABIES'), '', ''),
- ('j02',N,"A skunk wanders into camp at night. It doesn't run. It bites you.", "a cartoon skunk with wild eyes standing next to a bedroll by a campfire at night; objects only", '', ''),
- ('j03',N,"Weeks pass. Then the bite starts to tingle and burn. A fever. You can't sleep.", YOU+"sitting up in a bedroll at night, scratching his hand, eyes wide and tired", '', ''),
+ ('j02',N,"A skunk wanders into camp at night. It doesn't run. It bites you.", "a cartoon skunk with wild eyes and four legs standing next to a rolled bedroll and a small campfire, no sky, no night background, only white around them; objects only", '', ''),
+ ('j03',N,"Weeks pass. Then the bite starts to tingle and burn. A fever. You can't sleep.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; sitting up in a bedroll, holding one mitten hand up in front of him and scratching it with the other mitten hand, eyes wide and tired, a small candle lantern beside him; no sky, no moon, only white around", '', ''),
  ('j04',N,"Then the strangest part. You're desperately thirsty, but when you try to drink, your throat locks shut.", YOU+"holding a tin cup of water, recoiling from it in terror, sweating", '', ''),
  ('j05',N,"Soon, even the sight of water sends you into spasms. That's why they called it fear of water.", "a simple tin cup of water on a table, with frightened cartoon motion lines around it; objects only", '', ''),
  ('j06',N,"The folk cure was a madstone. A hairball from a deer's stomach, pressed onto the bite.", "a small round hairy brown stone in an old wooden box lined with cloth, like a treasure; objects only", 'madstone', 'the stone'),
@@ -105,16 +105,16 @@ L = [
  # ---- k: #1 cholera ----
  ('k01',N,"And number one. The worst of them all. Cholera.", RANK(1, 'CHOLERA'), '', ''),
  ('k02',N,"Eighteen forty nine. Cholera rides the wagon trains west, through shared water and shared camps.", "a long line of covered wagons along a river, a faint green cloud drifting over the camp; no people", '', ''),
- ('k03',N,"In the morning, you feel fine. By noon, the diarrhoea starts. Pale, like rice water. Gallons of it.", YOU+"sitting by a wagon wheel, pale, clutching his stomach, a sun at noon above him", '', ''),
+ ('k03',N,"In the morning, you feel fine. By noon, the diarrhoea starts. Pale, like rice water. Gallons of it.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; sitting on the ground leaning against a wagon wheel, both legs stretched out in front of him from the hips, both mitten hands on his stomach, pale, a small sun above him", '', ''),
  ('k04',N,"You can lose a fifth of your body's water in a day. Your blood thickens like syrup.", "a simple glass jar of water with one fifth of it drained away, a drop falling; objects only", '', ''),
  ('k05',N,"Your eyes sink. Your skin turns blue-grey. Your fingers wrinkle like a washerwoman's. Your voice is just a whisper.", YOU+"with sunken eyes and a pale blue-grey face, holding up wrinkled mitten hands, whispering", '', ''),
- ('k06',N,"And then cramps. So violent, they twist your whole body.", YOU+"curled up on the ground in a tight ball, shaking with motion lines, not gory", '', ''),
+ ('k06',N,"And then cramps. So violent, they twist your whole body.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; thin black stick limbs, curled up on his side on the ground with knees pulled to his chest and arms around his knees, shaking with motion lines, not gory", '', ''),
  ('k07',N,"Healthy in the morning. Buried by nightfall.", "a single simple wooden grave marker beside a trail at sunset, a small cowboy hat on top; objects only, no letters", '', ''),
  ('k08',N,"By some estimates, there's a grave for every hundred yards of the Oregon Trail.", "a long dusty trail with many small wooden grave markers along its side, stretching into the distance; no people", '', ''),
  ('k09',N,"The real cure was simple. Clean water, with a little salt and sugar. Nobody knew.", "a glass of water with a small pinch of salt and a spoon of sugar beside it; objects only", '', ''),
 
  # ---- l: outro ----
- ('l01',N,"So, that's ten ways to die on the frontier. Not a single bullet.", YOU+"standing next to his covered wagon at the end of the trail, looking back, exhausted but alive", '', ''),
+ ('l01',N,"So, that's ten ways to die on the frontier. Not a single bullet.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; standing next to his covered wagon, one arm resting on the wagon wheel, the other arm hanging down, exhausted but smiling", '', ''),
  ('l02',N,"Today, almost all of them are prevented or cured. Clean water, vaccines, and antibiotics.", "a glass of clean water, a vaccine vial and a small pill bottle in a neat row; objects only, no letters", '', ''),
  ('l03',N,"And the whiskey? Turns out, that one didn't cure anything either.", PEOPLE+DOC+"looking sheepishly at his empty whiskey bottle", '', ''),
  ('l04',N,"So, which one would you pick? Tell me in the comments. And check out our video on medieval diseases next.", YOU+"tipping his cowboy hat to the viewer with a big smile", '', ''),
