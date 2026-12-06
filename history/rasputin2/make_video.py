@@ -28,12 +28,12 @@ subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{WORK}/narr_raw.wav", "-a
 total = t / SPEED; cuts = [(a / SPEED, k) for a, k in cuts]
 json.dump({"total": total, "cuts": cuts}, open(f"{WORK}/timeline.json", "w"))
 
-def segment(i, k, n):
+def segment(i, k, n, fade=True):
     k = REUSE.get(k, k)   # merged shot: neighbouring line reuses this picture
     # animated version of this still (image-to-video, upscaled): prefer anim_up/, fall back to anim/
     anim = next((f for f in (f"{D}/frames/anim_up/f{k:03d}.mp4", f"{D}/frames/anim/f{k:03d}.mp4") if os.path.exists(f)), None)
     if anim:
-        fl = min(4, n // 4)
+        fl = min(4, n // 4) if fade else 0
         # the clip must cover the whole shot (no frozen tail): a shorter clip is slowed down to fit, a longer one is cut
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", anim],
                                    capture_output=True, text=True).stdout)
@@ -68,7 +68,7 @@ def segment(i, k, n):
     out = f"{WORK}/seg/s{i:03d}.mp4"
     pr = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
-    fl = min(4, n // 4)
+    fl = min(4, n // 4) if fade else 0
     for f in range(n):
         u = f / max(1, n - 1); u = u * u * (3 - 2 * u) * .35 + u * .65
         z = 1 + ZOOM * u if i % 2 == 0 else 1 + ZOOM * (1 - u)
@@ -83,6 +83,7 @@ with open(f"{WORK}/seg/list.txt", "w") as fh:
     for i, (st, k) in enumerate(cuts):
         en = cuts[i + 1][0] if i + 1 < len(cuts) else total
         n = round(en * FPS) - acc; acc += n
-        segment(i, k, n); fh.write(f"file 's{i:03d}.mp4'\n"); print("seg", i, k, round(n / FPS, 1), flush=True)
+        fade = i == 0 or REUSE.get(k, k) != REUSE.get(cuts[i - 1][1], cuts[i - 1][1])   # same picture as the line before: no flash, it just holds
+        segment(i, k, n, fade); fh.write(f"file 's{i:03d}.mp4'\n"); print("seg", i, k, round(n / FPS, 1), flush=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{WORK}/seg/list.txt", "-c", "copy", f"{WORK}/video_silent.mp4"], check=True)
 print(f"DONE {total:.1f}s {len(cuts)} cuts", flush=True)
