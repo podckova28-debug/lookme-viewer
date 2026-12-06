@@ -71,3 +71,5 @@ voices/medieval_ketchup/wavs/
 voices/medieval_ketchup/fast/
 voices/medieval_ketchup/*.log
 channel/diseases/medieval_ketchup/short_plague/upload/*.mp4
+channel/diseases/wildwest_ketchup/raw/
+channel/diseases/wildwest_ketchup/upload/*.mp4
