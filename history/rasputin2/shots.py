@@ -64,8 +64,8 @@ P[2] = [
  ("a long road leading from a tiny village hut to a huge golden imperial palace on the horizon", "to the palace"),
 ]
 P[3] = [
- ("the Winter Palace in Saint Petersburg with the Neva river, carriages on the embankment", "1904"),
- (f"{RAS} in a grand salon with a little cloud of flies over his head, elegant ladies in ball gowns holding their noses but smiling", "smelly"),
+ (f"{RAS} arriving alone on foot on the snowy embankment in front of the Winter Palace in Saint Petersburg, a cloth bag over his shoulder, looking up at the palace; no other people", "1904"),
+ (f"{RAS} in a grand salon with a few small black flies circling his head, and two elegant ladies in ball gowns at a distance, each pinching her nose with one gloved hand while the other hand holds a closed fan at her side", "smelly"),
  (f"{RAS} surrounded by delighted aristocratic ladies in fancy hats taking tea", "loved"),
  (f"{RAS} bowing in front of {NIC} and {ALX} in a palace room", "1905"),
  ("an open leather-bound diary with handwriting and a fountain pen on a desk" + OBJ, "'a man of God'"),
