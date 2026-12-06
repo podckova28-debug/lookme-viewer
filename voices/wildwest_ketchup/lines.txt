@@ -50,7 +50,7 @@ h04|NARRATOR|A week later, your jaw goes stiff. You can't open your mouth.
 h05|NARRATOR|Then your face freezes into a horrible grin.
 h06|NARRATOR|Then the spasms. Your back arches so hard, it can break your own bones. And you're awake for all of it.
 h07|NARRATOR|The poison blocks the signal that tells your muscles to relax. So every muscle pulls at once.
-i01|NARRATOR|Number three. Smallpox.
+i01|NARRATOR|Number three. Small pox.
 i02|NARRATOR|Fever, backache, then blisters everywhere. Your face, your mouth, your palms.
 i03|NARRATOR|In eighteen thirty seven, a steamboat carried it up the Missouri River.
 i04|NARRATOR|The Mandan people had no immunity. Within months, about nine in ten of them were dead.
@@ -65,7 +65,7 @@ j07|NARRATOR|It never worked. Once symptoms start, rabies is almost always fatal
 j08|NARRATOR|The vaccine came in eighteen eighty five. It works, but only if you get it before the symptoms.
 k01|NARRATOR|And number one. The worst of them all. Cholera.
 k02|NARRATOR|Eighteen forty nine. Cholera rides the wagon trains west, through shared water and shared camps.
-k03|NARRATOR|In the morning, you feel fine. By noon, the diarrhoea starts. Pale, like rice water. Gallons of it.
+k03|NARRATOR|In the morning, you feel fine. By noon, the diarrhoea starts. It's pale, like rice water. Gallons of it.
 k04|NARRATOR|You can lose a fifth of your body's water in a day. Your blood thickens like syrup.
 k05|NARRATOR|Your eyes sink. Your skin turns blue-grey. Your fingers wrinkle like a washerwoman's. Your voice is just a whisper.
 k06|NARRATOR|And then cramps. So violent, they twist your whole body.

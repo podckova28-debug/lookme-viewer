@@ -86,7 +86,7 @@ L = [
  ('h07',N,"The poison blocks the signal that tells your muscles to relax. So every muscle pulls at once.", "a simple anatomy-book drawing of a flexed arm muscle with tight lines and little lightning bolts; objects only", '', ''),
 
  # ---- i: #3 smallpox ----
- ('i01',N,"Number three. Smallpox.", RANK(3, 'SMALLPOX'), '', ''),
+ ('i01',N,"Number three. Small pox.", RANK(3, 'SMALLPOX'), '', ''),
  ('i02',N,"Fever, backache, then blisters everywhere. Your face, your mouth, your palms.", YOU+"in bed with many small red spots on his round head and arms, miserable, a wet cloth on his forehead", '', ''),
  ('i03',N,"In eighteen thirty seven, a steamboat carried it up the Missouri River.", "an 1830s paddle steamboat with a tall smokestack on a wide river; no people", '1837', 'the steamboat'),
  ('i04',N,"The Mandan people had no immunity. Within months, about nine in ten of them were dead.", "ten small simple wooden figures in a row, nine of them tipped over, one still standing; objects only", '9 in 10', 'the fallen figures'),
@@ -105,7 +105,7 @@ L = [
  # ---- k: #1 cholera ----
  ('k01',N,"And number one. The worst of them all. Cholera.", RANK(1, 'CHOLERA'), '', ''),
  ('k02',N,"Eighteen forty nine. Cholera rides the wagon trains west, through shared water and shared camps.", "a long line of covered wagons along a river, a faint green cloud drifting over the camp; no people", '', ''),
- ('k03',N,"In the morning, you feel fine. By noon, the diarrhoea starts. Pale, like rice water. Gallons of it.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; sitting on the ground leaning against a wagon wheel, both legs stretched out in front of him from the hips, both mitten hands on his stomach, pale, a small sun above him", '', ''),
+ ('k03',N,"In the morning, you feel fine. By noon, the diarrhoea starts. It's pale, like rice water. Gallons of it.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; sitting on the ground leaning against a wagon wheel, both legs stretched out in front of him from the hips, both mitten hands on his stomach, pale, a small sun above him", '', ''),
  ('k04',N,"You can lose a fifth of your body's water in a day. Your blood thickens like syrup.", "a simple glass jar of water with one fifth of it drained away, a drop falling; objects only", '', ''),
  ('k05',N,"Your eyes sink. Your skin turns blue-grey. Your fingers wrinkle like a washerwoman's. Your voice is just a whisper.", YOU+"with sunken eyes and a pale blue-grey face, holding up wrinkled mitten hands, whispering", '', ''),
  ('k06',N,"And then cramps. So violent, they twist your whole body.", YOU+"the stick figure has one straight line torso from the neck to the hips, both arms start at the shoulders, both legs start at the hips; thin black stick limbs, curled up on his side on the ground with knees pulled to his chest and arms around his knees, shaking with motion lines, not gory", '', ''),
