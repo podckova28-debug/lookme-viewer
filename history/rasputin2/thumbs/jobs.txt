@@ -4,3 +4,5 @@
 4 aefcddb2-d7ae-421c-a52c-47ca1cfd4fe2 (dracula layout)
 5 ac0b53d4-d920-4618-8444-75e181cb18f3 (REAL RASPUTIN, palace)
 6 bf889f09-b029-4da5-a205-a0d81ff7c7da (REAL RASPUTIN, river)
+7 aac182be-1f2f-4cbb-9aec-0aff7ba21051 (RASPUTIN UNKILLABLE?)
+8 59dfc495-ffd8-4729-bd72-88f309fc66a6 (RASPUTIN NOT a MONK)

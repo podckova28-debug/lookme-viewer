@@ -5,7 +5,7 @@
   - Человечек-«ты» — дворцовый повар, который испёк пирожные для Распутина.
   - Сквозные шутки: «никогда не был монахом», пирожные (яда не нашли).
   - Без зума. Насилие только намёком: без крови и тел.
-- Обложка: `thumbnail_1280x720.jpg` («The REAL RASPUTIN», по схеме «The REAL DRACULA»: замёрзшая река, мост и прорубь за спиной). Запасные: `../thumbs/thumb_3_1280x720.jpg` («He WASN'T a MONK»), `../thumbs/thumb_5_1280x720.jpg` (с дворцом; на фоне собор Василия Блаженного — он в Москве, лучше не использовать).
+- Обложка: `thumbnail_1280x720.jpg` («RASPUTIN UNKILLABLE?», схема как у «The REAL DRACULA»: герой в полный рост, за ним замёрзшая река, мост и прорубь). Запасные: `../thumbs/thumb_8_1280x720.jpg` («RASPUTIN NOT a MONK»), `../thumbs/thumb_3_1280x720.jpg` («He WASN'T a MONK»).
 
 ## Название
 The Entire Life of RASPUTIN (He Wasn't Even a Monk)
