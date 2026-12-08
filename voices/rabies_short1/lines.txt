@@ -1,0 +1,12 @@
+s00|NARRATOR|This is what dying from rabies felt like. And once it starts, there's no way back.
+s01|NARRATOR|A skunk wanders into your camp at night. It doesn't run. It bites your hand.
+s02|NARRATOR|You wrap it up and forget about it. Weeks go by. Even months.
+s03|NARRATOR|Then the old bite starts to tingle. Then it burns.
+s04|NARRATOR|All this time, the virus has been creeping up your nerves, all the way to your brain.
+s05|NARRATOR|Day one. A fever. A headache. You can't sleep. Something feels very wrong.
+s06|NARRATOR|Day three. You're desperately thirsty. But when you try to drink, your throat clamps shut.
+s07|NARRATOR|Soon, even the sight of water sends you into spasms. Even a breeze on your face.
+s08|NARRATOR|You can't swallow your own spit. It drips from your mouth.
+s09|NARRATOR|Your family presses a madstone on the bite. A hairball from a deer's stomach. It does nothing.
+s10|NARRATOR|About a week after the first symptoms, it's over.
+s11|NARRATOR|Even today, once symptoms start, rabies is almost always fatal. But a vaccine right after the bite stops it.

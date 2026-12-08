@@ -77,3 +77,7 @@ voices/wildwest_ketchup/wavs/
 voices/wildwest_ketchup/fast/
 voices/wildwest_ketchup/refs/
 voices/wildwest_ketchup/*.log
+channel/diseases/wildwest_ketchup/short_rabies/upload/*.mp4
+voices/rabies_short1/wavs/
+voices/rabies_short1/fast/
+voices/rabies_short1/*.log
