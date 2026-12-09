@@ -81,3 +81,9 @@ channel/diseases/wildwest_ketchup/short_rabies/upload/*.mp4
 voices/rabies_short1/wavs/
 voices/rabies_short1/fast/
 voices/rabies_short1/*.log
+channel/diseases/sailors_ketchup/raw/
+channel/diseases/sailors_ketchup/fixraw/
+channel/diseases/sailors_ketchup/upload/*.mp4
+voices/sailors_ketchup/wavs/
+voices/sailors_ketchup/fast/
+voices/sailors_ketchup/*.log
