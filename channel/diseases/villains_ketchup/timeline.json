@@ -1,0 +1,1849 @@
+{
+ "base": "channel/diseases/villains_ketchup/f",
+ "fade_in": 0.3,
+ "music": [
+  {
+   "file": "channel/diseases/music/sneaky_theme.mp3",
+   "t0": 0,
+   "t1": "ALL",
+   "gain": 0.2,
+   "fade_in": 1.0,
+   "fade_out": 3
+  }
+ ],
+ "shots": [
+  {
+   "img": "a01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 0.0,
+   "t1": 3.348,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 0.0
+  },
+  {
+   "img": "a02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 3.348,
+   "t1": 8.222,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 1.7
+  },
+  {
+   "img": "a03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 8.222,
+   "t1": 11.954,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 3.4
+  },
+  {
+   "img": "a04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 11.954,
+   "t1": 16.217,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 5.1
+  },
+  {
+   "img": "b01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 16.217,
+   "t1": 19.352,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 6.8
+  },
+  {
+   "img": "b02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 19.352,
+   "t1": 22.435,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 8.5
+  },
+  {
+   "img": "b03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 22.435,
+   "t1": 27.07,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 10.2
+  },
+  {
+   "img": "b04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 27.07,
+   "t1": 31.262,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 11.9
+  },
+  {
+   "img": "b05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 31.262,
+   "t1": 35.107,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 13.6
+  },
+  {
+   "img": "b06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 35.107,
+   "t1": 40.609,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 15.299999999999999
+  },
+  {
+   "img": "b07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 40.609,
+   "t1": 45.445,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 17.0
+  },
+  {
+   "img": "c01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 45.445,
+   "t1": 48.298,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 18.7
+  },
+  {
+   "img": "c02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 48.298,
+   "t1": 51.7,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 20.4
+  },
+  {
+   "img": "c03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 51.7,
+   "t1": 58.301,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 22.099999999999998
+  },
+  {
+   "img": "c04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 58.301,
+   "t1": 64.232,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 23.8
+  },
+  {
+   "img": "c05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 64.232,
+   "t1": 67.642,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 25.5,
+   "wiggle": 0.4
+  },
+  {
+   "img": "c06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 67.642,
+   "t1": 73.295,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 27.2
+  },
+  {
+   "img": "c07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 73.295,
+   "t1": 78.096,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 28.9
+  },
+  {
+   "img": "d01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 78.096,
+   "t1": 80.32,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 30.599999999999998
+  },
+  {
+   "img": "d02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 80.32,
+   "t1": 84.842,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 32.3
+  },
+  {
+   "img": "d03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 84.842,
+   "t1": 89.706,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 34.0
+  },
+  {
+   "img": "d04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 89.706,
+   "t1": 95.165,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 35.699999999999996
+  },
+  {
+   "img": "d05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 95.165,
+   "t1": 101.426,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 37.4
+  },
+  {
+   "img": "d06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 101.426,
+   "t1": 105.37,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 39.1
+  },
+  {
+   "img": "d07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 105.37,
+   "t1": 110.553,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 40.8
+  },
+  {
+   "img": "e01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 110.553,
+   "t1": 113.486,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 42.5
+  },
+  {
+   "img": "e02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 113.486,
+   "t1": 116.414,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 44.199999999999996
+  },
+  {
+   "img": "e03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 116.414,
+   "t1": 121.683,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 45.9
+  },
+  {
+   "img": "e04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 121.683,
+   "t1": 126.667,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 47.6
+  },
+  {
+   "img": "e05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 126.667,
+   "t1": 132.456,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 49.3
+  },
+  {
+   "img": "e06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 132.456,
+   "t1": 137.056,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 51.0
+  },
+  {
+   "img": "e07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 137.056,
+   "t1": 144.078,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 52.699999999999996
+  },
+  {
+   "img": "f01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 144.078,
+   "t1": 146.514,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 54.4
+  },
+  {
+   "img": "f02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 146.514,
+   "t1": 149.284,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 56.1
+  },
+  {
+   "img": "f03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 149.284,
+   "t1": 154.206,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 57.8
+  },
+  {
+   "img": "f04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 154.206,
+   "t1": 158.49,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 59.5
+  },
+  {
+   "img": "f05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 158.49,
+   "t1": 163.819,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 61.199999999999996
+  },
+  {
+   "img": "f06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 163.819,
+   "t1": 169.381,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 62.9
+  },
+  {
+   "img": "f07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 169.381,
+   "t1": 175.495,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 64.6
+  },
+  {
+   "img": "g01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 175.495,
+   "t1": 177.997,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 66.3
+  },
+  {
+   "img": "g02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 177.997,
+   "t1": 180.986,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 68.0
+  },
+  {
+   "img": "g03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 180.986,
+   "t1": 185.532,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 69.7
+  },
+  {
+   "img": "g04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 185.532,
+   "t1": 190.219,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 71.39999999999999
+  },
+  {
+   "img": "g05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 190.219,
+   "t1": 195.801,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 73.1,
+   "wiggle": 0.4
+  },
+  {
+   "img": "g06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 195.801,
+   "t1": 201.441,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 74.8
+  },
+  {
+   "img": "g07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 201.441,
+   "t1": 205.836,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 76.5
+  },
+  {
+   "img": "h01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 205.836,
+   "t1": 208.672,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 78.2
+  },
+  {
+   "img": "h02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 208.672,
+   "t1": 211.994,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 79.89999999999999
+  },
+  {
+   "img": "h03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 211.994,
+   "t1": 216.014,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 81.6
+  },
+  {
+   "img": "h04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 216.014,
+   "t1": 220.824,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 83.3
+  },
+  {
+   "img": "h05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 220.824,
+   "t1": 228.21,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 85.0,
+   "wiggle": 0.4
+  },
+  {
+   "img": "h06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 228.21,
+   "t1": 232.557,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 86.7
+  },
+  {
+   "img": "h07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 232.557,
+   "t1": 239.373,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 88.39999999999999
+  },
+  {
+   "img": "i01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 239.373,
+   "t1": 242.253,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 90.1
+  },
+  {
+   "img": "i02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 242.253,
+   "t1": 245.349,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 91.8
+  },
+  {
+   "img": "i03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 245.349,
+   "t1": 249.93,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 93.5
+  },
+  {
+   "img": "i04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 249.93,
+   "t1": 253.426,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 95.2
+  },
+  {
+   "img": "i05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 253.426,
+   "t1": 259.001,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 96.89999999999999
+  },
+  {
+   "img": "i06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 259.001,
+   "t1": 263.242,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 98.6
+  },
+  {
+   "img": "i07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 263.242,
+   "t1": 267.346,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 100.3
+  },
+  {
+   "img": "i08",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 267.346,
+   "t1": 273.756,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 102.0
+  },
+  {
+   "img": "j01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 273.756,
+   "t1": 276.856,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 103.7
+  },
+  {
+   "img": "j02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 276.856,
+   "t1": 279.491,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 105.39999999999999
+  },
+  {
+   "img": "j03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 279.491,
+   "t1": 283.106,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 107.1
+  },
+  {
+   "img": "j04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 283.106,
+   "t1": 288.859,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 108.8
+  },
+  {
+   "img": "j05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 288.859,
+   "t1": 293.795,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 110.5
+  },
+  {
+   "img": "j06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 293.795,
+   "t1": 299.289,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 112.2
+  },
+  {
+   "img": "j07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 299.289,
+   "t1": 303.674,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 113.89999999999999
+  },
+  {
+   "img": "j08",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 303.674,
+   "t1": 309.856,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 115.6
+  },
+  {
+   "img": "k01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 309.856,
+   "t1": 312.226,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 117.3
+  },
+  {
+   "img": "k02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 312.226,
+   "t1": 314.816,
+   "pop": 0.38,
+   "float": 2.0,
+   "phase": 119.0
+  },
+  {
+   "img": "k03",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 314.816,
+   "t1": 320.224,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 120.7
+  },
+  {
+   "img": "k04",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 320.224,
+   "t1": 325.51,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 122.39999999999999
+  },
+  {
+   "img": "k05",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 325.51,
+   "t1": 331.967,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 124.1
+  },
+  {
+   "img": "k06",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 331.967,
+   "t1": 336.761,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 125.8
+  },
+  {
+   "img": "k07",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 336.761,
+   "t1": 340.82,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 127.5
+  },
+  {
+   "img": "k08",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 340.82,
+   "t1": 346.017,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 129.2,
+   "jolt": [
+    [
+     0.3,
+     4
+    ]
+   ]
+  },
+  {
+   "img": "l01",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 346.017,
+   "t1": 349.807,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 130.9
+  },
+  {
+   "img": "l02",
+   "from": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "settle": 0.25,
+   "t0": 349.807,
+   "t1": 355.885,
+   "pop": 0.38,
+   "float": 1.2,
+   "phase": 132.6,
+   "fade_out": 1.0
+  }
+ ],
+ "texts": [],
+ "vo": [
+  {
+   "file": "voices/villains_ketchup/fast/a01.wav",
+   "t": 0.33
+  },
+  {
+   "file": "voices/villains_ketchup/fast/a02.wav",
+   "t": 3.378
+  },
+  {
+   "file": "voices/villains_ketchup/fast/a03.wav",
+   "t": 8.252
+  },
+  {
+   "file": "voices/villains_ketchup/fast/a04.wav",
+   "t": 11.984
+  },
+  {
+   "file": "voices/villains_ketchup/fast/b01.wav",
+   "t": 16.247
+  },
+  {
+   "file": "voices/villains_ketchup/fast/b02.wav",
+   "t": 19.382
+  },
+  {
+   "file": "voices/villains_ketchup/fast/b03.wav",
+   "t": 22.465
+  },
+  {
+   "file": "voices/villains_ketchup/fast/b04.wav",
+   "t": 27.1
+  },
+  {
+   "file": "voices/villains_ketchup/fast/b05.wav",
+   "t": 31.292
+  },
+  {
+   "file": "voices/villains_ketchup/fast/b06.wav",
+   "t": 35.137
+  },
+  {
+   "file": "voices/villains_ketchup/fast/b07.wav",
+   "t": 40.639
+  },
+  {
+   "file": "voices/villains_ketchup/fast/c01.wav",
+   "t": 45.475
+  },
+  {
+   "file": "voices/villains_ketchup/fast/c02.wav",
+   "t": 48.328
+  },
+  {
+   "file": "voices/villains_ketchup/fast/c03.wav",
+   "t": 51.73
+  },
+  {
+   "file": "voices/villains_ketchup/fast/c04.wav",
+   "t": 58.331
+  },
+  {
+   "file": "voices/villains_ketchup/fast/c05.wav",
+   "t": 64.262
+  },
+  {
+   "file": "voices/villains_ketchup/fast/c06.wav",
+   "t": 67.672
+  },
+  {
+   "file": "voices/villains_ketchup/fast/c07.wav",
+   "t": 73.325
+  },
+  {
+   "file": "voices/villains_ketchup/fast/d01.wav",
+   "t": 78.126
+  },
+  {
+   "file": "voices/villains_ketchup/fast/d02.wav",
+   "t": 80.35
+  },
+  {
+   "file": "voices/villains_ketchup/fast/d03.wav",
+   "t": 84.872
+  },
+  {
+   "file": "voices/villains_ketchup/fast/d04.wav",
+   "t": 89.736
+  },
+  {
+   "file": "voices/villains_ketchup/fast/d05.wav",
+   "t": 95.195
+  },
+  {
+   "file": "voices/villains_ketchup/fast/d06.wav",
+   "t": 101.456
+  },
+  {
+   "file": "voices/villains_ketchup/fast/d07.wav",
+   "t": 105.4
+  },
+  {
+   "file": "voices/villains_ketchup/fast/e01.wav",
+   "t": 110.583
+  },
+  {
+   "file": "voices/villains_ketchup/fast/e02.wav",
+   "t": 113.516
+  },
+  {
+   "file": "voices/villains_ketchup/fast/e03.wav",
+   "t": 116.444
+  },
+  {
+   "file": "voices/villains_ketchup/fast/e04.wav",
+   "t": 121.713
+  },
+  {
+   "file": "voices/villains_ketchup/fast/e05.wav",
+   "t": 126.697
+  },
+  {
+   "file": "voices/villains_ketchup/fast/e06.wav",
+   "t": 132.486
+  },
+  {
+   "file": "voices/villains_ketchup/fast/e07.wav",
+   "t": 137.086
+  },
+  {
+   "file": "voices/villains_ketchup/fast/f01.wav",
+   "t": 144.108
+  },
+  {
+   "file": "voices/villains_ketchup/fast/f02.wav",
+   "t": 146.544
+  },
+  {
+   "file": "voices/villains_ketchup/fast/f03.wav",
+   "t": 149.314
+  },
+  {
+   "file": "voices/villains_ketchup/fast/f04.wav",
+   "t": 154.236
+  },
+  {
+   "file": "voices/villains_ketchup/fast/f05.wav",
+   "t": 158.52
+  },
+  {
+   "file": "voices/villains_ketchup/fast/f06.wav",
+   "t": 163.849
+  },
+  {
+   "file": "voices/villains_ketchup/fast/f07.wav",
+   "t": 169.411
+  },
+  {
+   "file": "voices/villains_ketchup/fast/g01.wav",
+   "t": 175.525
+  },
+  {
+   "file": "voices/villains_ketchup/fast/g02.wav",
+   "t": 178.027
+  },
+  {
+   "file": "voices/villains_ketchup/fast/g03.wav",
+   "t": 181.016
+  },
+  {
+   "file": "voices/villains_ketchup/fast/g04.wav",
+   "t": 185.562
+  },
+  {
+   "file": "voices/villains_ketchup/fast/g05.wav",
+   "t": 190.249
+  },
+  {
+   "file": "voices/villains_ketchup/fast/g06.wav",
+   "t": 195.831
+  },
+  {
+   "file": "voices/villains_ketchup/fast/g07.wav",
+   "t": 201.471
+  },
+  {
+   "file": "voices/villains_ketchup/fast/h01.wav",
+   "t": 205.866
+  },
+  {
+   "file": "voices/villains_ketchup/fast/h02.wav",
+   "t": 208.702
+  },
+  {
+   "file": "voices/villains_ketchup/fast/h03.wav",
+   "t": 212.024
+  },
+  {
+   "file": "voices/villains_ketchup/fast/h04.wav",
+   "t": 216.044
+  },
+  {
+   "file": "voices/villains_ketchup/fast/h05.wav",
+   "t": 220.854
+  },
+  {
+   "file": "voices/villains_ketchup/fast/h06.wav",
+   "t": 228.24
+  },
+  {
+   "file": "voices/villains_ketchup/fast/h07.wav",
+   "t": 232.587
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i01.wav",
+   "t": 239.403
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i02.wav",
+   "t": 242.283
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i03.wav",
+   "t": 245.379
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i04.wav",
+   "t": 249.96
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i05.wav",
+   "t": 253.456
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i06.wav",
+   "t": 259.031
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i07.wav",
+   "t": 263.272
+  },
+  {
+   "file": "voices/villains_ketchup/fast/i08.wav",
+   "t": 267.376
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j01.wav",
+   "t": 273.786
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j02.wav",
+   "t": 276.886
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j03.wav",
+   "t": 279.521
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j04.wav",
+   "t": 283.136
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j05.wav",
+   "t": 288.889
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j06.wav",
+   "t": 293.825
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j07.wav",
+   "t": 299.319
+  },
+  {
+   "file": "voices/villains_ketchup/fast/j08.wav",
+   "t": 303.704
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k01.wav",
+   "t": 309.886
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k02.wav",
+   "t": 312.256
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k03.wav",
+   "t": 314.846
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k04.wav",
+   "t": 320.254
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k05.wav",
+   "t": 325.54
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k06.wav",
+   "t": 331.997
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k07.wav",
+   "t": 336.791
+  },
+  {
+   "file": "voices/villains_ketchup/fast/k08.wav",
+   "t": 340.85
+  },
+  {
+   "file": "voices/villains_ketchup/fast/l01.wav",
+   "t": 346.047
+  },
+  {
+   "file": "voices/villains_ketchup/fast/l02.wav",
+   "t": 349.837
+  }
+ ],
+ "sfx": [],
+ "duration": 355.885,
+ "vignette": 0
+}
