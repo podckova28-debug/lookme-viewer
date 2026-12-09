@@ -34,7 +34,7 @@ e05|NARRATOR|You lose water faster than you can drink it. Cramps, fever, and a v
 e06|NARRATOR|The surgeon's cure? A tot of rum, and a hopeful look.
 f01|NARRATOR|Number six. Ship fever. Today we call it typhus.
 f02|NARRATOR|Below deck, hundreds of men sleep in hammocks, so packed they touch. Perfect for lice.
-f03|NARRATOR|Here's the disgusting part. The louse doesn't give you typhus by biting. It's in the louse's poop.
+f03|NARRATOR|Here's the disgusting part. Lice don't give you typhus by biting. It's in their poop.
 f04|NARRATOR|The bite itches. You scratch. And you rub the germs straight into your own skin.
 f05|NARRATOR|The germs attack the lining of your blood vessels. They leak. A rash spreads over your body. Your brain swells.
 f06|NARRATOR|You sink into a fog, mumbling, staring. The word typhus comes from the Greek for smoke.
@@ -52,7 +52,7 @@ h03|NARRATOR|You're carried below to the surgeon. No painkillers. Just a leather
 h04|NARRATOR|A good surgeon could take off a leg in about a minute. He did not wash his hands. Or the saw.
 h05|NARRATOR|Dirt in the wound carries bacteria that hate air. Deep in damaged flesh, with no blood flow, they feast.
 h06|NARRATOR|The flesh turns black and starts to stink. Some bacteria make gas, so the skin crackles when you touch it.
-h07|NARRATOR|It creeps up the limb, and poisons your blood. The surgeon's answer? Saw higher.
+h07|NARRATOR|It creeps up the limb, and poisons your blood. The surgeon's answer? Cut higher.
 i01|NARRATOR|Number three. The plague ship.
 i02|NARRATOR|Seventeen twenty. A merchant ship sails into Marseille, packed with expensive silk and cotton.
 i03|NARRATOR|Several of the crew have already died at sea. By the rules, the ship should stay in quarantine.
