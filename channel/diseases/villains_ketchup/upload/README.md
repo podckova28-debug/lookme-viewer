@@ -1,7 +1,7 @@
 # If Diseases Were Villains — пакет для загрузки
 
 - Видео: `villains_1080p.mp4` (1920×1080, 5:56).
-- Обложка: `thumbnail_1280x720.jpg` («IF DISEASES WERE VILLAINS», все 10 злодеев в полицейском line-up). Для «Тест и сравнение»: `../thumbs/many_2_1280x720.jpg` («THE BOSS», чума на сырном троне и стикмен с крышкой-щитом), `../thumbs/many_3_1280x720.jpg` («DISEASES = VILLAINS», трио злодеев).
+- Обложка: `thumbnail_1280x720.jpg` («IF DISEASES WERE VILLAINS», все 10 злодеев в line-up). Для «Тест и сравнение»: `../thumbs/many_2_1280x720.jpg` («THE BOSS», чума на сырном троне и стикмен с крышкой-щитом), `../thumbs/many_3_1280x720.jpg` («DISEASES = VILLAINS», трио злодеев).
 - Раскрытие ИИ (Altered or synthetic content) = ДА.
 
 ## Название

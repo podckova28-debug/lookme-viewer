@@ -2,7 +2,7 @@
 import os, sys, re, torch, numpy as np, soundfile as sf
 torch.set_num_threads(os.cpu_count() or 4)
 from chatterbox.tts import ChatterboxTTS
-ROLES = {'NARRATOR': ('refs/kokoro_bm_george.wav', .5, .5, .7), 'LADY': ('refs/role_tb_emma_low.wav', .45, .3, .7), 'SCURVY': ('refs/role_scurvy_santa_low.wav', .55, .3, .7), 'ARISTO': ('refs/role_smallpox_daniel_low.wav', .55, .35, .7), 'JESTER': ('refs/role_measles_jester.wav', .55, .35, .7), 'STATUE': ('refs/role_leprosy_fenrir_monk.wav', .5, .35, .7), 'RABIES': ('refs/role_rabies_onyx.wav', .55, .35, .7), 'CHOLERA': ('refs/role_cholera_daniel.wav', .55, .35, .7), 'GEN': ('refs/role_typhus_echo_general.wav', .55, .35, .7), 'VAMPIRE': ('refs/role_malaria_fable_count.wav', .55, .35, .7), 'BOSS': ('refs/role_plague_low.wav', .55, .35, .7)}
+ROLES = {'NARRATOR': ('refs/kokoro_bm_george.wav', .5, .5, .7), 'LADY': ('refs/role_tb_emma_low.wav', .45, .3, .7), 'SCURVY': ('refs/role_scurvy_santa_low.wav', .55, .3, .7), 'ARISTO': ('refs/role_smallpox_daniel_low.wav', .55, .35, .7), 'JESTER': ('refs/role_measles_jester.wav', .55, .35, .7), 'STATUE': ('refs/role_leprosy_fenrir_monk.wav', .5, .35, .7), 'RABIES': ('refs/role_rabies_onyx.wav', .55, .35, .7), 'CHOLERA': ('refs/role_cholera_daniel.wav', .55, .35, .7), 'GEN': ('refs/role_typhus_echo_general.wav', .55, .35, .7), 'VAMPIRE': ('refs/role_malaria_fable_count.wav', .55, .35, .7), 'BOSS': ('refs/role_plague_m_lewis.wav', .55, .35, .7)}
 lines, out = sys.argv[1], sys.argv[2]; only = set(sys.argv[3:]); seed = int(os.environ.get('SEED', 0))
 m = ChatterboxTTS.from_pretrained(device='cpu'); SR = m.sr; os.makedirs(out, exist_ok=True)
 def trim(x, thr=.008):
