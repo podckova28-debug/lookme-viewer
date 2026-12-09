@@ -61,7 +61,7 @@ P[1] = [
 ]
 P[2] = [
  (f"{JP} walking up to a stone fortress gate where a stick-figure guard with a spear stands", "Vaucouleurs"),
- (f"{CAP} laughing so hard he leans back, holding his belly", "the captain"),
+ (f"{CAP} laughing so hard he leans back, both of his two hands resting on his belly; he has only these two arms", "the captain"),
  (f"{CAP} pointing away down the road while a stick-figure cousin in a peasant tunic and cap leads {JP} away by the hand", "box her ears"),
  (f"{JP} standing at the fortress gate again with arms crossed, {CAP} in the gateway facepalming, tally marks chalked on the wall", "again..."),
  ("an old rolled parchment scroll, half open, with a little drawing of a girl and a fleur-de-lis and wax seal" + OBJ, "prophecy"),
@@ -76,7 +76,7 @@ P[2] = [
 P[3] = [
  ("", ""),
  (f"{CH} looking into an almost empty coin purse, three small coins in his palm, a sweat drop", "broke"),
- (f"a grand throne room: a stick-figure man in a fake crown sitting on the throne, and a crowd of eight stick-figure courtiers in fancy hats, with {CH} half hidden among them peeking out", "find him"),
+ (f"a grand throne room: a stick-figure man in a fake crown sitting on the throne with both hands on the armrests, and five stick-figure courtiers in fancy hats standing in a row in front with their arms simply hanging down at their sides, with {CH} half hidden behind them peeking out", "find him"),
  (f"{JT} kneeling in front of {CH} in the crowd, the stick figure on the throne in a fake crown looking shocked", "found him"),
  (f"{JT} whispering into the ear of {CH}, whose eyes go wide", "secret"),
  ("", ""),
@@ -88,10 +88,10 @@ P[3] = [
  ("", ""),
 ]
 P[4] = [
- (f"{JS} in new shiny armour admiring herself in a tall mirror, a white horse next to her, her white banner reading 'JHESUS MARIA'", "upgrade"),
+ (f"{JS} in new shiny armour with both hands on her hips admiring herself in a tall mirror, a white horse next to her; her white banner reading 'JHESUS MARIA' stands upright in a wooden stand on the ground, nobody holds it", "upgrade"),
  (f"{JS} charging on a white horse holding her banner high, a sheathed sword at her belt", "banner, not sword"),
  ("", ""),
- (f"{JS} hugging her banner happily; the sheathed sword at her belt is covered in cobwebs with a little spider", "never used"),
+ (f"{JS} holding her banner pole happily with one hand, the other hand on her hip; the sheathed sword at her belt is covered in cobwebs with a little spider", "never used"),
  ("", ""),
  ("", ""),
  ("two stone towers at the end of a long stone bridge over a river, stick-figure soldiers with wooden ladders in front of them", "the towers"),
@@ -117,11 +117,11 @@ P[5] = [
  (f"{CHK} on a throne yawning, while a small dark rain cloud hangs over {JS} standing nearby", "uh oh"),
 ]
 P[6] = [
- (f"{CHK} at a table covered in papers chatting with two stick-figure envoys in fancy hats, while {JS} taps her foot impatiently", "talks"),
+ (f"{CHK} sitting at a table covered in papers with two stick-figure envoys in fancy hats, all three with both hands resting flat on the table, chatting; {JS} stands to the side tapping her foot impatiently", "talks"),
  (f"{JS} with stick-figure soldiers with ladders in front of the walls of medieval Paris, the towers of Notre-Dame behind", "Paris"),
- (f"{JS} sitting on the edge of a moat at sunset, arms crossed, stubborn face, a cartoon crossbow bolt stuck in the leg plate of her armour, no blood", "not leaving"),
+ (f"{JS} sitting on the grassy edge of a moat at sunset, arms crossed, stubborn face, her two thin stick legs dangling over the water, a small cartoon crossbow bolt stuck in the flat steel plate on her thigh, no blood", "not leaving"),
  (f"a stick-figure messenger handing {JS} a scroll with the word 'RETREAT'", "retreat"),
- (f"{JS} sitting bored on a velvet cushion in a palace hall, yawning, a scroll with a big gold seal beside her", "promoted"),
+ (f"{JS} sitting bored on a velvet cushion in a palace hall, one hand covering her yawn, the other hand resting in her lap, a scroll with a big gold seal beside her", "promoted"),
  (f"{JS} leading five stick-figure soldiers out of a town gate on horses", "Compiegne"),
  (f"a town gate shut with a big wooden bar, {JS} alone outside knocking on it", "locked out"),
  (f"a stick-figure archer in a yellow tunic pulling the cloak of {JS}, who tumbles comically off her horse", "caught"),
