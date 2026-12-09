@@ -3,10 +3,10 @@
  "fade_in": 0.3,
  "music": [
   {
-   "file": "channel/diseases/music/tavern_bed_90s.mp3",
+   "file": "channel/diseases/music/main_theme.mp3",
    "t0": 0,
    "t1": "ALL",
-   "gain": 0.4,
+   "gain": 0.2,
    "fade_in": 1.0,
    "fade_out": 3
   }
