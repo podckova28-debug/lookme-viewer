@@ -1,0 +1,79 @@
+a01|NARRATOR|Imagine every disease in history was a supervillain.
+a02|NARRATOR|Each one has a superpower. A secret lair. A body count. And one weakness.
+a03|NARRATOR|And you, my friend, are the city they all want to break into.
+a04|NARRATOR|So let's rank them. From the most annoying, to the absolute boss of death.
+b01|NARRATOR|Number ten. The Annoyance. The common cold.
+b02|JESTER|Hello again! Did you miss me? You never really get rid of me.
+b03|NARRATOR|His superpower? Disguises. There are more than a hundred and sixty kinds of rhinovirus.
+b04|NARRATOR|Beat one, and the next one walks right in. That's why there's still no vaccine.
+b05|NARRATOR|He sneaks in through your nose, and sets up camp in the cells lining it.
+b06|NARRATOR|Funny thing. Most of the misery, the stuffy nose and the sore throat, is your own body overreacting.
+b07|NARRATOR|His weakness? Time. About a week later, he gets bored and leaves. For now.
+c01|NARRATOR|Number nine. The Statue Maker. Tetanus.
+c02|STATUE|I don't need a big door. One tiny scratch will do.
+c03|NARRATOR|He lives in soil and dust, as tough little spores. A rusty nail is just his taxi. Any dirty wound will do.
+c04|NARRATOR|Inside, he makes one of the strongest poisons known. It stops your nerves from telling your muscles to relax.
+c05|NARRATOR|First, your jaw locks shut. That's why they call it lockjaw.
+c06|NARRATOR|Then every muscle cramps. Your back arches like a bow, and your face freezes in a creepy grin.
+c07|NARRATOR|His weakness? A booster shot every ten years. Yes, it might be time to check yours.
+d01|NARRATOR|Number eight. The Thief. Scurvy.
+d02|SCURVY|I don't break anything. I just take things. Very small things.
+d03|NARRATOR|He's the only villain here who isn't a germ. He's a missing ingredient. Vitamin C.
+d04|NARRATOR|Your body uses it to make collagen. The glue that holds your gums, skin and blood vessels together.
+d05|NARRATOR|No vitamin C, no glue. Your gums turn purple, your teeth wobble, and you bruise at the lightest touch.
+d06|NARRATOR|The creepiest part? Old wounds you healed years ago can open up again.
+d07|NARRATOR|His weakness? A lemon. Just a lemon. It took the navy about forty years to believe it.
+e01|NARRATOR|Number seven. The Puppet Master. Rabies.
+e02|RABIES|Why break down the door, when I can take over the whole house?
+e03|NARRATOR|He's shaped like a tiny bullet, and he rides in on a bite. From a dog, a fox, or a bat.
+e04|NARRATOR|Then he climbs your nerves, slowly, all the way to the brain. It can take weeks, or even months.
+e05|NARRATOR|Then he pulls the strings. Fear. Rage. And a terror of water, because swallowing feels like choking.
+e06|NARRATOR|Making you bite is part of the plan. That's how he moves into the next house.
+e07|NARRATOR|Once symptoms start, he almost never loses. His weakness? A vaccine right after the bite, before he reaches the brain.
+f01|NARRATOR|Number six. The Poisoner. Cholera.
+f02|CHOLERA|One sip. That's all I ask. One little sip.
+f03|NARRATOR|He's shaped like a comma, and he waits in dirty water. A well, a river, a pump.
+f04|NARRATOR|In your gut, he releases a toxin that turns your intestines into an open tap.
+f05|NARRATOR|You can lose more than ten litres of fluid in a single day. Pale and watery, like rice water.
+f06|NARRATOR|Your blood thickens, your skin wrinkles like a raisin, and your lips turn blue. Within hours.
+f07|NARRATOR|His weakness? Clean water, with a pinch of salt and sugar. That simple drink has saved millions of lives.
+g01|NARRATOR|Number five. The General. Typhus.
+g02|GEN|Battles? I don't fight battles. I win wars.
+g03|NARRATOR|His army is lice. They live in dirty clothes, in camps, prisons, and trenches.
+g04|NARRATOR|The louse poops out his germs. You scratch the itchy bite, and rub them straight in.
+g05|NARRATOR|Then a burning fever, a rash all over, and a confusion so heavy people called it a fog.
+g06|NARRATOR|In eighteen twelve, Napoleon marched into Russia with an enormous army. Lice and typhus helped destroy it.
+g07|NARRATOR|His weakness? Soap and hot water. Later, bug spray and antibiotics.
+h01|NARRATOR|Number four. The Vampire. Malaria.
+h02|VAMPIRE|Good evening. I only come out at night. And I always bring a friend.
+h03|NARRATOR|His friend is the mosquito. She bites at night, and slips him into your blood.
+h04|NARRATOR|First, he hides in your liver, multiplying. Then he invades your red blood cells.
+h05|NARRATOR|Every two or three days, they burst out together. Chills, then burning fever, then soaking sweat. Again and again.
+h06|NARRATOR|He still kills over half a million people every year. Most of them small children.
+h07|NARRATOR|His weakness? A bed net. Medicines like quinine, from the bark of a tree. And now, finally, vaccines.
+i01|NARRATOR|Number three. The Aristocrat. Smallpox.
+i02|ARISTO|Kings, queens, peasants. I never cared about rank.
+i03|NARRATOR|He travels through the air, and on blankets and clothes. Then come the spots.
+i04|NARRATOR|Small blisters cover your face, your hands and your feet, then the whole body.
+i05|NARRATOR|About three in ten people who caught him died. Many survivors were left scarred, and some went blind.
+i06|NARRATOR|In the twentieth century alone, he killed around three hundred million people.
+i07|NARRATOR|His weakness? A cow. The very first vaccine came from cowpox.
+i08|NARRATOR|And in nineteen eighty, smallpox became the only human disease we've ever wiped out completely. Villain retired.
+j01|NARRATOR|Number two. The White Lady. Tuberculosis.
+j02|LADY|I'm patient, darling. I can wait for years.
+j03|NARRATOR|She floats through the air in a cough, and settles deep in your lungs.
+j04|NARRATOR|Her armour is a thick waxy coat. Your immune cells can barely get through it, and most drugs can't either.
+j05|NARRATOR|She can sleep inside you for decades. About a quarter of all people on Earth carry her right now.
+j06|NARRATOR|When she wakes up, it's months of coughing, fever, night sweats, and weight that just melts away.
+j07|NARRATOR|She's still the deadliest infectious killer on Earth. Over a million people every year.
+j08|NARRATOR|Her weakness? Months of antibiotics, every single day. Skip them, and she comes back stronger.
+k01|NARRATOR|Number one. The Boss. The Plague.
+k02|BOSS|You know my name. Everyone knows my name.
+k03|NARRATOR|His henchmen are fleas, and his ride is the rat. When the rats die, the hungry fleas jump onto you.
+k04|NARRATOR|The germs flood into your lymph nodes. They swell into hot, painful lumps called buboes.
+k05|NARRATOR|If he reaches the lungs, you cough him onto everyone around you. Untreated, that version kills almost everyone.
+k06|NARRATOR|In the thirteen forties, the Black Death killed about a third of Europe. Maybe even half.
+k07|NARRATOR|And he isn't gone. Hundreds of people still catch the plague every year.
+k08|NARRATOR|His weakness? Cheap, ordinary antibiotics. The boss of death, beaten by a pill.
+l01|NARRATOR|So, who's your favourite villain? Or the one you'd never want to meet?
+l02|NARRATOR|Tell me in the comments. And check out what dying from every medieval disease felt like.

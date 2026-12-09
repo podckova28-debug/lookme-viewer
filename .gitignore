@@ -90,3 +90,9 @@ voices/sailors_ketchup/*.log
 channel/diseases/sailors_ketchup/fix2raw/
 channel/diseases/sailors_ketchup/fix3raw/
 channel/diseases/sailors_ketchup/sceneraw/
+channel/diseases/villains_ketchup/raw/
+channel/diseases/villains_ketchup/upload/*.mp4
+voices/villains_ketchup/wavs/
+voices/villains_ketchup/fast/
+voices/villains_ketchup/*.log
+channel/diseases/sailors_ketchup/sceneraw/
