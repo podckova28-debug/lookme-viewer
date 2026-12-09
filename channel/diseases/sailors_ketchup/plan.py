@@ -66,7 +66,7 @@ L = [
  # ---- f: #6 ship fever ----
  ('f01',N,"Number six. Ship fever. Today we call it typhus.", RANK(6, 'SHIP FEVER'), '', ''),
  ('f02',N,"Below deck, hundreds of men sleep in hammocks, so packed they touch. Perfect for lice.", "a row of canvas hammocks hanging close together under a wooden ceiling beam, with tiny cartoon lice holding little suitcases hopping between them; objects only", 'lice', 'the tiny bugs'),
- ('f03',N,"Here's the disgusting part. The louse doesn't give you typhus by biting. It's in the louse's poop.", "a tiny cartoon louse looking embarrassed, with a few tiny dots behind it; objects only", '', ''),
+ ('f03',N,"Here's the disgusting part. Lice don't give you typhus by biting. It's in their poop.", "a tiny cartoon louse looking embarrassed, with a few tiny dots behind it; objects only", '', ''),
  ('f04',N,"The bite itches. You scratch. And you rub the germs straight into your own skin.", YOU+"scratching his arm furiously with one mitten hand, eyes closed in bliss", '', ''),
  ('f05',N,"The germs attack the lining of your blood vessels. They leak. A rash spreads over your body. Your brain swells.", "a simple anatomy-book drawing of a small blood vessel with its wall leaking little red drops; objects only", '', ''),
  ('f06',N,"You sink into a fog, mumbling, staring. The word typhus comes from the Greek for smoke.", YOU+"lying in a hammock covered in small red spots, staring blankly with spiral eyes, little grey smoke swirls around his head", 'typhos = smoke', 'the smoke'),
@@ -88,7 +88,7 @@ L = [
  ('h04',N,"A good surgeon could take off a leg in about a minute. He did not wash his hands. Or the saw.", DOC+"holding up a pocket watch in one mitten hand and a bone saw in the other, looking proud, a little cartoon fly buzzing around the saw", '1 minute', 'the watch'),
  ('h05',N,"Dirt in the wound carries bacteria that hate air. Deep in damaged flesh, with no blood flow, they feast.", "a few small cartoon germs having a feast at a tiny table inside a cut-open slice of meat; objects only, not gory", '', ''),
  ('h06',N,"The flesh turns black and starts to stink. Some bacteria make gas, so the skin crackles when you touch it.", "a simple old medical woodcut-style drawing of a lower leg in a bandage with dark discoloured skin, little cartoon smell lines and tiny bubbles; not gory, objects only", '', ''),
- ('h07',N,"It creeps up the limb, and poisons your blood. The surgeon's answer? Saw higher.", DOC+"holding his bone saw and pointing higher up with a hopeful shrug", '', ''),
+ ('h07',N,"It creeps up the limb, and poisons your blood. The surgeon's answer? Cut higher.", DOC+"holding his bone saw and pointing higher up with a hopeful shrug", '', ''),
 
  # ---- i: #3 plague ship ----
  ('i01',N,"Number three. The plague ship.", RANK(3, 'PLAGUE SHIP'), '', ''),
