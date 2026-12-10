@@ -70,7 +70,7 @@ S = {
 112: ("isaac", 1, True, "a printed report titled 'COMMERCIUM EPISTOLICUM' with the line 'Author: ?'" + OBJ, "the report"),
 113: ("and", 1, True, f"{NEWTON} smiling, handing a bag of gold coins to a stick-figure clerk at a counter with a sign 'SOUTH SEA COMPANY'", "invests"),
 116: ("he's", 1, False, "an empty armchair by a cold fireplace with a long light-grey periwig resting on its seat, a candle just blown out" + OBJ, "the end"),
-121: ("he", 1, False, f"{NEWTON} whispering behind his hand to three stick-figure committee men in short brown wigs, winking", "made sure"),
+121: ("he", 2, False, f"{NEWTON} whispering behind his hand to three stick-figure committee men in short brown wigs, winking", "made sure"),
 122: ("how", 1, False, "a simple diagram of the Sun with planets on elliptical orbits, the Moon around the Earth, an apple falling" + OBJ, "orbits"),
 123: ("hunting", 1, False, f"{YOU} running away down a narrow alley in panic, looking back over his shoulder, coins falling from his pocket", "run!"),
 }
