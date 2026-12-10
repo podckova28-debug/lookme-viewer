@@ -9,7 +9,7 @@
 
 ## Описание
 In 1901 lightning hit an absinthe factory in Pontarlier, France. To stop the fire, workers poured a million litres of absinthe into the river. Two days later a spring 20 km away turned cloudy and smelled of anise — proof that the two rivers were connected underground.
-Full story: The Entire History of ABSINTHE (The Drink That Drove Paris Mad?) — on the channel.
+Full story: The Entire History of ABSINTHE (Why the World Banned It) — on the channel.
 #shorts #absinthe #history
 
 ## Теги

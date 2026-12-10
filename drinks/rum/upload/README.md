@@ -38,7 +38,7 @@ rum, history of rum, rum history, navy rum, grog, black tot day, pirates, captai
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
 - Возрастное ограничение не нужно: история напитка, без пропаганды; тема рабства подана прямо и без шуток.
 - Конечная заставка (последние 5–20 с): подписка + ролик про кетчуп (на него ведёт концовка).
-- Закреплённый комментарий: «Would you have drunk your navy ration? Next: the sauce sailors brought home from Asia, and it smelled like fish. Ketchup.»
+- Закреплённый комментарий: «Which surprised you more: the molasses flood, or the admiral in a barrel? Next: the sauce sailors brought home from Asia, and it smelled like fish. Ketchup.»
 
 - При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
 - Ограничение по возрасту: «Нет».

@@ -4,17 +4,17 @@
 - Обложка: `thumbnail_1280x720.jpg` (вариант 2: «the drink that drove Paris MAD?»). Другие варианты — в `../thumbs/`.
 
 ## Название
-The Entire History of ABSINTHE (The Drink That Drove Paris Mad?)
+The Entire History of ABSINTHE (Why the World Banned It)
 
 ## Описание
-Paris, 1890, five o'clock: the green hour. Half the city is dripping ice water over sugar into glasses of bright green liquid. France drinks 36 million litres of it a year. Within 25 years it will be banned almost everywhere, accused of making people mad, blind and violent.
+Paris, 1890, five o'clock: the green hour. Every café terrace in the city is full of glasses of bright green liquid. France drinks 36 million litres of it a year. Within 25 years it will be banned almost everywhere, accused of making people mad, blind and violent.
 
 So what was really in that glass? This is the whole story: a Swiss herbal medicine, French soldiers in Algeria, the bug that killed France's wine, the green fairy of Van Gogh and Oscar Wilde, the doctor who poisoned guinea pigs, the 1905 murders that turned Europe against it, ninety-five years of secret "La Bleue", and the scientists who finally tested the old bottles.
 
 In this video:
 0:00 The green hour
 0:39 A medicine from the mountains
-1:22 Soldiers and the ritual
+1:22 Soldiers and the cloudy glass
 2:06 The bug that made absinthe king
 3:03 The green fairy
 3:46 Absinthism
@@ -37,7 +37,7 @@ absinthe, history of absinthe, absinthe history, green fairy, la fee verte, absi
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
 - Возрастное ограничение не нужно: история напитка без пропаганды; убийство 1905 года рассказано без подробностей.
 - Конечная заставка: на первом ролике нового канала — только «Подписаться» и «Последнее видео»; когда выйдут следующие — ставить их.
-- Закреплённый комментарий: «Would you try absinthe? Next up: coffee, the drink sultans tried to ban.»
+- Закреплённый комментарий: «What surprised you most about absinthe's story? Next up: coffee, the drink sultans tried to ban.»
 
 - При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
 - Ограничение по возрасту: «Нет».
