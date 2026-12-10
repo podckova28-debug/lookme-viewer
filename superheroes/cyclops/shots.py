@@ -55,9 +55,9 @@ S[12] = [("The sci-fi laser cannon resting calmly on a wooden shelf, a small swi
          (f"A bathroom: {SCC('nothing visible below the shoulders behind a shower curtain, a pink shower cap on his head')}, holding a rubber duck, glum." + NOBEAM, "S")]
 S[13] = [("An old computer monitor showing an error window that reads 'KNOWN ISSUE: CANNOT TURN OFF' and below 'STATUS: WON'T FIX'; still life.", ""),
          (f"{SC} reading the error window on an old computer monitor, slumping in his chair." + NOBEAM, "S")]
-S[14] = [("A small propeller plane on fire in the sky; a little boy falls from it under a parachute that is also on fire.", ""),
-         ("A little boy in a tiny parachute harness landed head-first upside down in a bush, legs sticking out, cartoon stars around.", "")]
-S[15] = [("A generic video player frame (no logos) titled 'FAIL COMPILATION #47', showing a little boy's legs sticking out of a bush, a big play button.", ""),
+S[14] = [("A small propeller plane on fire in the sky; a little boy of about ten with messy brown hair, wearing a green jacket, blue shorts and red sneakers falls from it under a parachute that is also on fire.", ""),
+         ("A little boy of about ten with messy brown hair, wearing a green jacket, blue shorts and red sneakers, in a tiny parachute harness, landed head-first upside down in a bush, legs in blue shorts and red sneakers sticking out, cartoon stars around.", "")]
+S[15] = [("A generic video player frame (no logos) titled 'FAIL COMPILATION #47', showing a little boy's legs in blue shorts and red sneakers sticking out of a bush, a big play button.", ""),
          ("Two cartoon doctors looking at a brain X-ray on a light box; one small area of the brain circled in red with a note 'this part. gone.'", "")]
 S[16] = [("A big light switch on a wall, taped in the ON position with lots of grey duct tape. Note with arrow: 'forever'. Still life.", "")]
 S[17] = [(f"A rainy evening: {SC} stands at a window, one hand on the glass, staring out sadly like a sad movie hero." + NOBEAM, "S"),
@@ -131,7 +131,7 @@ EXTRA = [
  (6, 2, f"{SIL} blowing a frosty breath that freezes a pond solid.", ""),
  (8, 0, f"A small crowd of ordinary people pointing and shouting; a speech bubble reads 'LASER!'; {SC} stands at the side shaking his head. Note: 'nope'." + NOBEAM, "S"),
  (12, 1, "The sci-fi laser cannon standing in an umbrella stand by a front door, between two umbrellas. Note with arrow: 'leave it at the door'. Still life.", ""),
- (14, 1, "A little boy falling through the sky, screaming, holding the strings of a burning parachute.", ""),
+ (14, 1, "A little boy of about ten with messy brown hair, wearing a green jacket, blue shorts and red sneakers, falling through the sky, screaming, holding the strings of a burning parachute.", ""),
  (16, 0, "A cartoon diagram of a brain with a dial knob labelled 'BEAMS' whose OFF position is broken off, a crack across it. Note: 'broken'.", ""),
  (18, 0, "A comedian on a small club stage at a microphone telling a joke; a sign behind him reads 'OPEN MIC'.", ""),
  (20, 0, "A suburban house seen from the side; its whole roof flying off into the sky, shingles scattering, cartoon motion lines.", ""),
@@ -155,20 +155,20 @@ EXTRA = [
  (43, 0, "A cinema popcorn bucket next to a film reel with a small red heart on it. Still life.", ""),
  (43, 1, f"{SC} drawn as a pale see-through ghost, floating, arms crossed, sulking." + NOBEAM, "S"),
  (44, 1, f"{SCC('a grey hoodie')}, slumped on a sofa eating ice cream straight from the tub, tissues everywhere." + NOBEAM, "S"),
- (45, 2, "An open comic book with a big red rubber stamp across the page that reads 'REAL'. Still life.", ""),
+ (45, 2, "An open comic book whose panels show clean simple drawings of a boy walking a dog, with a big red rubber stamp across the page that reads 'REAL'. Still life.", ""),
  (46, 0, f"{SCC('a cardigan')}, proudly holding a baby wrapped in a blue blanket." + NOBEAM, "S"),
  (46, 1, "A baby in a blue blanket with one tiny shiny metal robot hand; a cartoon doctor next to the cradle shrugs.", ""),
  (47, 0, "A sunny kids' soccer game; ordinary dads in the stands cheering and holding phones up.", ""),
  (48, 0, f"{JE} stepping out of a glowing golden light, alive and waving cheerfully.", "J"),
  (49, 0, "A framed wedding photo on a mantelpiece: a man in a tuxedo with a narrow red visor and a bride with long red hair. Still life.", "S J"),
- (50, 0, f"{SCC('a cardigan')}, sitting very straight on a sofa with his hands folded on his knees, a calm thought bubble with two people politely shaking hands." + NOBEAM, "S"),
+ (50, 0, f"{SCC('a cardigan')}, sitting very straight on a sofa with both hands resting flat side by side on his knees (fingers not interlaced), a calm thought bubble with two people politely shaking hands." + NOBEAM, "S"),
  (51, 0, "A giant translucent human head drawn like a glass dome; inside it, a bank vault and a security guard with a flashlight looking straight out.", ""),
  (52, 1, f"{LO} in a gym flexing, showing off a big muscular stomach, a spotlight on him.", "L"),
  (53, 0, f"{SC} walking out of the picture to the right edge; only half of him is still visible. Note with arrow: 'bye?'." + NOBEAM, "S"),
  (54, 1, "An empty folding director's chair with a sign taped to it reading 'DEATH SCENE: CANCELLED'. Still life.", ""),
  (55, 0, f"{SC} holding the tiny 'DEMO' box with a sad face." + NOBEAM, "S"),
  (58, 0, "A laptop screen showing a generic social media post that says 'HE WAS RIGHT' with thousands of hearts floating up. No logos.", ""),
- (60, 0, "A generic comment section on a phone screen, many comments with question marks and a big handwritten note 'WHO NEXT?'. No logos.", ""),
+ (60, 0, "A generic comment section on a phone screen, many comments with question marks and a big handwritten note 'WHO NEXT?'. No people. No logos.", ""),
 ]
 S[8] = S[8][::-1]  # thermometer ('not hot') before the punch
 for ln, pos, p, r in sorted(EXTRA, key=lambda e: (e[0], e[1])):
