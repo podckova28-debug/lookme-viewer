@@ -4,3 +4,5 @@
 4 81c2b2c0-001f-4ac0-b0df-661ba1f075f9 (Joan-style: AL CAPONE + TAX BILL)
 5 d9594fe2-2711-42e0-8ecf-e59c74a93c26 (AL CAPONE tied in adding-machine tape)
 6 c37b8d5d-9007-4ee5-8fba-1d7c6ac69fbe (same)
+7 180a8487-179e-4277-a2ac-54f9b5d48432 (Joan-stickman style, tape)
+8 2ca7a8f4-9bb8-4b5b-b7e9-5394ac3438a8 (same)
