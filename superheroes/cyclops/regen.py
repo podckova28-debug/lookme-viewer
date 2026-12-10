@@ -7,7 +7,11 @@ FIX = (" ANATOMY IS CRITICAL: draw every hand carefully and clearly — each vis
 VISOR = (" The red visor glows only at its front lens: no red glow, streak or beam at the sides, temples or back of the head.")
 NOTE = {
     1: " The gloved hand holding the bread clearly shows a thumb and four fingers.",
-    4: " Each grey teammate has exactly two arms and grey gloves on both hands.",
+    4: " Each grey teammate has exactly two arms and grey gloves on both hands with clearly separate fingers; the four figures walk in a staggered line with clear space between them, their feet and boots never overlapping.",
+    34: " The boy has bare hands (no gloves) and wears a small brown parachute harness; his green jacket is zipped closed.",
+    35: " His hands are bare. The parachute lying on the ground beside him is scorched, with burnt holes and a wisp of smoke.",
+    44: " The hand resting on the counter is a clearly drawn yellow glove with one thumb and four fingers.",
+    47: " No red glow anywhere except the front lens of the visor; the back of his head, his ear and his hair show no red at all. The inspector holds his clipboard with both of his own hands and holds no pen; there is no other hand anywhere.",
     8: " No beam at all, the visor just glows softly at the front.",
     49: " His gloves are normal and solid, nothing dripping or melting.",
     73: " The woman under the table has exactly two arms and two hands, both clearly hers.",

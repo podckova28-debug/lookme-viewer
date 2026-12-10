@@ -41,7 +41,7 @@ S[5] = [("A shelf of identical cardboard boxes each labelled 'STARTER PACK', and
 S[6] = [(f"A huge shiny golden box labelled 'DELUXE' bursting open with icons flying out: a pair of wings, a snowflake, x-ray glasses, a flexed arm, a fist; "
          f"next to it {SIL}.", ""),
         (f"{SIL} posing with a perfect wavy quiff. Note with arrow at the hair: 'great hair'.", "")]
-S[7] = [(f"{SC} holding a tiny cardboard box labelled 'DEMO' between two fingers, deeply disappointed." + NOBEAM, "S"),
+S[7] = [(f"{SC} holding up a small plain cardboard box between his thumb and fingers; the box side shows the single word DEMO in large, clean, bold block capital letters, deeply disappointed." + NOBEAM, "S"),
         ("The tiny 'DEMO' box opened on a table: inside, only one small red visor. Note with arrow: '1 feature'. Still life, no people.", "")]
 S[8] = [(f"{SC} looking at a punching bag in a gym; the beam from his visor is shaped like a giant red cartoon fist at its tip and knocks the bag off its chain." + BEAM, "S"),
         (f"{SC} holding a thermometer up to his visor; the thermometer reads cold. Note with arrow: 'not even hot'." + NOBEAM, "S")]
@@ -65,24 +65,24 @@ S[17] = [(f"A rainy evening: {SC} stands at a window, one hand on the glass, sta
 S[18] = [(f"{SC} rolling his head back in annoyance at a bad joke, visor tilted up to the ceiling; the ceiling above him has a round hole, plaster falling on him." + BEAM, "S")]
 S[19] = [(f"A bar: {SC} leans on the counter and winks at a woman holding a cocktail; she is fine, but the brick wall behind her has half collapsed." + NOBEAM, "S"),
          ("Close-up of the woman at the bar with her cocktail, eyebrows raised, bricks falling behind her.", "")]
-S[20] = [(f"A suburban house with the whole top floor missing, smoke-free; {SC} stands in front holding a tissue to his nose; a building inspector with a clipboard writes a ticket." + NOBEAM, "S")]
+S[20] = [(f"A suburban house with the whole top floor missing, smoke-free; {SC} stands in front holding a tissue to his nose; a building inspector sternly reads a ticket on his clipboard." + NOBEAM, "S")]
 S[21] = [(f"An optometrist's office: the eye doctor points with a pointer at a big round hole in the wall where the eye chart used to be; {SC} sits in the patient chair. "
           "Note: 'read the bottom line'." + NOBEAM, "S"),
          ("Close-up of the eye doctor holding the pointer, hair standing on end, glasses askew, through the hole in the wall the street is visible.", "")]
 S[22] = [("REUSE:refs/hero_A_bed.png", ""),
-         (f"A small wedding: {SCC('a black tuxedo')}, next to a bride in a white veil; the priest is sweating nervously and holding his book like a shield." + NOBEAM, "S")]
+         (f"A small wedding: {SCC('a black tuxedo')}, next to a bride in a white veil; the priest is sweating nervously and holding his book like a shield. His visor is a solid red band with a faint soft glow; absolutely no red line, streak, ray or beam leaves the visor, and nothing red is in the air between him and the bride.", "S")]
 S[23] = [(POV + "a city street with houses and people.", ""),
          (f"{SC} crouching and peering through the mail slot of a front door, with exactly the same narrow view." + NOBEAM, "S")]
 S[24] = [(POV + "a beautiful sunset over the sea, only a thin stripe of it visible.", ""),
          (POV + "a football match, only a thin stripe of the pitch and one player's legs visible.", ""),
          (POV + "a smiling girl's face, only a thin stripe across her nose and cheeks visible.", "")]
-S[25] = [(f"A colourful house party with balloons and dancing people; in the middle {SC} stands still, staring only at a sheet of paper labelled 'PLAN' held in front of his visor." + NOBEAM, "S")]
-S[26] = [(f"A classroom: all students turn around in horror as {TE} raises his hand eagerly; the teacher at the blackboard looks surprised.", "T"),
+S[25] = [(f"A colourful house party with balloons; only three dancers, small and far behind him in the background, clearly separate from each other; in the foreground {SC} stands still, staring only at a sheet of paper labelled 'PLAN' held in front of his visor." + NOBEAM, "S")]
+S[26] = [(f"A simple classroom with only four other students at desks, each clearly separate, all turning around in horror as {TE} raises one hand eagerly; the teacher stands at the blackboard looking surprised, with exactly two arms: one hand holds a piece of chalk, the other hangs at her side.", "T"),
          (f"Close-up of {TE} smiling proudly with his hand up. Note with arrow: 'you forgot the homework'.", "T")]
 S[27] = [(f"{SCC('striped pyjamas')}, carefully ironing his navy-blue superhero suit on an ironing board." + NOBEAM, "S"),
          ("A laminated schedule stuck on a fridge with magnets: 'SAVE WORLD 9:00-9:30', 'LUNCH 12:00', 'BED 21:00'. Still life.", "")]
-S[28] = [(f"{SC} at a laptop showing 'INBOX: 0', smiling proudly; in the background {TEAM} play frisbee and laugh." + NOBEAM, "S")]
-S[29] = [(f"A meeting room: {SC} with a marker at a whiteboard titled 'MEETING ABOUT THE MEETING'; {TEAM} sit yawning and slumped." + NOBEAM, "S"),
+S[28] = [(f"{SC} sitting at a desk behind an open laptop, smiling proudly; we see the laptop screen facing us, and the screen shows 'INBOX: 0'; far away in the background, through a big window, {TEAM} stand small on a green lawn playing frisbee and laughing." + NOBEAM, "S")]
+S[29] = [(f"A meeting room: {SC} with a marker at a whiteboard titled 'MEETING ABOUT THE MEETING'; {TEAM} sit at a bare table with only notepads on it (no cups, no mugs), yawning and slumped, clearly separate from each other." + NOBEAM, "S"),
          ("Close-up of one bored hero in a plain grey bodysuit asleep on the meeting table with drool.", "")]
 S[30] = [(f"{SCC('a neat blue shirt and chinos')}, at a front door holding a bouquet of flowers, nervously adjusting his visor." + NOBEAM, "S")]
 S[31] = [(f"A candlelit restaurant table: {JE} leans in smiling romantically; across from her {SCC('a neat blue shirt')} leans in too." + NOBEAM, "S J"),
@@ -113,7 +113,7 @@ S[49] = [(f"{SCC('a cardigan')}, sitting on a sofa with a dreamy smile; a though
 S[50] = [("A laminated schedule on a fridge reading 'AFFAIR: TUE 3:00-3:15' with a small heart. Still life.", "")]
 S[51] = [(f"{JE} standing right behind {SCC('a cardigan')} with arms crossed and a stern face; a light bulb above them reads 'BUSTED'." + NOBEAM, "S J")]
 S[52] = [(f"A movie poster of {LO} flexing his abs, with ten gold stars around him; no title text.", "L")]
-S[53] = [("A dark cinema hall seen from the back rows; on the screen, an empty lake; a small timer in the corner of the screen reads '20:00'.", "")]
+S[53] = [("A dark cinema hall seen from the back rows: rows of seats with the dark silhouettes of a few viewers' heads seen from behind, no hands or arms visible; on the screen, an empty lake; a small timer in the corner of the screen reads '20:00'.", "")]
 S[54] = [(f"A film set: {SC} in the background crowd of extras, wearing a badge 'EXTRA', eating a sandwich." + NOBEAM, "S")]
 S[55] = [("The tiny 'DEMO' box next to the big sci-fi laser cannon, which has a red ribbon bow and a tag 'UPGRADE'. Still life.", "")]
 S[56] = [(f"A comic page with four panels: a red mail-slot view; a toast-shaped hole in a wall; {SC} winking at a bar; a house with the top floor missing." + NOBEAM, "S")]
@@ -132,7 +132,7 @@ EXTRA = [
  (8, 0, f"A small crowd of ordinary people pointing and shouting; a speech bubble reads 'LASER!'; {SC} stands at the side shaking his head. Note: 'nope'." + NOBEAM, "S"),
  (12, 1, "The sci-fi laser cannon standing in an umbrella stand by a front door, between two umbrellas. Note with arrow: 'leave it at the door'. Still life.", ""),
  (14, 1, "A little boy of about ten with messy brown hair, wearing a green jacket, blue shorts and red sneakers, falling through the sky, screaming, holding the strings of a burning parachute.", ""),
- (16, 0, "A cartoon diagram of a brain with a dial knob labelled 'BEAMS' whose OFF position is broken off, a crack across it. Note: 'broken'.", ""),
+ (16, 0, "A cartoon diagram of a brain with one big round dial knob on it. Above the knob, the word BEAMS in large clean block capitals. The knob has two positions: ON (left) and OFF (right), each written once in large clean block capitals; the OFF side of the knob is snapped off with a jagged crack across it. No other text or letters anywhere.", ""),
  (18, 0, "A comedian on a small club stage at a microphone telling a joke; a sign behind him reads 'OPEN MIC'.", ""),
  (20, 0, "A suburban house seen from the side; its whole roof flying off into the sky, shingles scattering, cartoon motion lines.", ""),
  (21, 0, f"An optometrist's office: {SC} sits in the patient chair facing a classic eye chart on the wall; the eye doctor holds a pointer." + NOBEAM, "S"),
@@ -158,7 +158,7 @@ EXTRA = [
  (45, 2, "An open comic book whose panels show clean simple drawings of a boy walking a dog, with a big red rubber stamp across the page that reads 'REAL'. Still life.", ""),
  (46, 0, f"{SCC('a cardigan')}, proudly holding a baby wrapped in a blue blanket." + NOBEAM, "S"),
  (46, 1, "A baby in a blue blanket with one tiny shiny metal robot hand; a cartoon doctor next to the cradle shrugs.", ""),
- (47, 0, "A sunny kids' soccer game; ordinary dads in the stands cheering and holding phones up.", ""),
+ (47, 0, "A sunny kids' soccer game seen from the side of the field: four ordinary dads standing in a row at the sideline, clearly separate, cheering, two of them holding a phone up with one hand; small kids play on the field in the distance.", ""),
  (48, 0, f"{JE} stepping out of a glowing golden light, alive and waving cheerfully.", "J"),
  (49, 0, "A framed wedding photo on a mantelpiece: a man in a tuxedo with a narrow red visor and a bride with long red hair. Still life.", "S J"),
  (50, 0, f"{SCC('a cardigan')}, sitting very straight on a sofa with both hands resting flat side by side on his knees (fingers not interlaced), a calm thought bubble with two people politely shaking hands." + NOBEAM, "S"),
