@@ -18,12 +18,12 @@ def NOTE(n, tgt): return (f" Big bold black brush-pen handwritten note on the wh
                           if n else " No text anywhere.")
 N = 'N'
 L = [
- # ---- a: cold open ----
- ('a01',N,"Nineteen twenty. You just got the best job in town. Good pay, and the work glows in the dark. Literally.", GIRL+"sitting at a small wooden workbench painting tiny numbers on a round watch dial, the paint glowing soft green, a little jar of glowing paint beside her", '1920', 'the glowing paint'),
- ('a02',N,"Your boss promises it's perfectly safe. Remember that line. You'll hear it a lot today.", BOSS+"giving a big thumbs up with a wide confident grin, standing on a small wooden crate", 'perfectly safe!', 'the boss'),
+ # ---- a: cold open (hook first) ----
+ ('a01',N,"Nineteen twenty two. A young woman goes to the dentist with a toothache. He touches her jaw, and a piece of the bone comes away in his hand.", GIRL+"sitting in an old-fashioned dentist's chair holding her cheek, and " + DOC + "standing beside her holding small dental pliers, a little tray of instruments", '1922', 'the dentist'),
+ ('a02',N,"Her job? Painting watch dials, with paint that glows in the dark. And her boss swore it was perfectly safe.", GIRL+"sitting at a small wooden workbench painting tiny numbers on a round watch dial, the paint glowing soft green, a little jar of glowing paint beside her", '', ''),
  ('a03',N,"For most of history, your job didn't just pay the bills. It found its own special way to kill you.", "a small row of old workers' tools on a wooden bench: a hatter's felt hat block, a coal miner's pick and lamp, a chimney sweep's round brush, a box of matches and a watch dial; objects only", '', ''),
- ('a04',N,"Some jobs even got diseases named after them. Weaver's bottom. Hatter's shakes. Phossy jaw.", "three small old apothecary labels pinned to a cork board next to a wooden loom shuttle, a top hat and a matchbox; objects only, the labels blank", '', ''),
- ('a05',N,"So let's rank them, from mildly embarrassing, to the absolute worst. And we'll finish the glowing story at number one.", "a row of ten old cream factory time cards hanging on a long string with wooden clothes pegs, getting bigger from left to right; objects only, no letters", '', ''),
+ ('a04',N,"Hats that drove you mad. Matches that rotted your face. Chimneys that gave five year olds cancer.", YOU+"wearing a tall felt top hat, with wild twitchy eyes and shaking hands, little shake lines around him", '', ''),
+ ('a05',N,"Ten jobs, ranked from mildly embarrassing, to the absolute worst. And at number one, we'll find out what happened to her.", "a row of ten old cream factory time cards hanging on a long string with wooden clothes pegs, getting bigger from left to right; objects only, no letters", '', ''),
  # ---- b: #10 weaver's bottom ----
  ('b01',N,"Number ten. Weaver's bottom.", RANK(10, "WEAVER'S BOTTOM", 'weavers, 1800s'), '', ''),
  ('b02',N,"Yes, that's the real medical name. Weavers sat on hard wooden benches, working the looms twelve hours a day.", YOU+"sitting on a hard wooden bench at a big old wooden weaving loom, looking bored and tired, a small wall clock behind him", '12 hours', 'the clock'),
@@ -108,12 +108,86 @@ L = [
  ('l01',N,"Today, most of these are rare. Thanks to the workers who fought back, went on strike, and went to court.", "a row of small stick-figure workers side by side: a weaver, a hatter in a top hat, a miner with a lamp, a small chimney sweep, a match girl and a radium girl with red bows, all raising their fists proudly", '', ''),
  ('l02',N,"So, which job would you take? Tell me in the comments. And check out what dying from every sailor's disease felt like.", YOU+"waving goodbye, holding a lunch tin, standing in front of a small factory gate", '', ''),
 ]
+
+# second (and third) frames per line: switched on at a pause inside the VO clip -> about one new picture every 2-3 s
+X = {
+ 'a01': [(DOC+"staring in shock at his small dental pliers that hold a tiny piece of bone with a faint green glow, " + GIRL + "with wide frightened eyes in the dentist's chair", '', '')],
+ 'a02': [(BOSS+"giving a big thumbs up with a wide confident grin, standing on a small wooden crate in front of a brick factory", 'perfectly safe!', 'the boss')],
+ 'a03': [(YOU+"cheerfully punching his time card in a big brass factory time clock at the factory gate, a tall chimney behind him puffing a small cloud of smoke shaped like a skull", '', '')],
+ 'a04': [("one small " + STICK + ", a match girl with a red hair bow and a white apron, holding her cheek, her jaw glowing faint green, a box of matches in her other hand", '', ''),
+         ("one very small " + STICK + " covered in black soot with a round chimney brush, peeking out of the top of a brick chimney pot", '', '')],
+ 'a05': [(GIRL+"smiling with glowing green teeth in a dark little vignette, a big hand-drawn question mark beside her", '#1', 'the girl')],
+ 'b02': [("a hard wooden weaver's bench next to a big wall clock whose hands are spinning fast with motion lines; objects only", '', '')],
+ 'b03': [("a cartoon water balloon with an angry face squashed flat under a heavy stack of old books; objects only", '', '')],
+ 'b04': [(YOU+"standing up from the bench, embarrassed, a big round lump like a small balloon showing on the back of his trousers", '', '')],
+ 'b05': [("a big cartoon knee with a round swollen bump like a balloon on the front of it, a scrubbing brush and a bucket next to it; no people", "housemaid's knee", 'the knee')],
+ 'b06': [(YOU+"sitting blissfully on a plump embroidered cushion on the loom bench, eyes closed, little hearts floating above him", '', '')],
+ 'c02': [("a crucible of glowing molten metal with a small ghost-like white smoke cloud rising from it, the smoke cloud has a sly little face; objects only", '', '')],
+ 'c03': [(YOU+"sticking out his tongue with a disgusted face, a small metal spoon and three old coins floating next to his tongue", 'metal taste', 'the tongue')],
+ 'c04': [("a row of five small cartoon faces from left to right going from sick and green to happy and healthy, under five little day boxes of a calendar; no letters", '', '')],
+ 'c05': [("a small cartoon thermometer with a sad face, its red line shooting up again, next to an alarm clock ringing; objects only", 'every Monday', 'the thermometer')],
+ 'c06': [(YOU+"shrugging with a white milk moustache while still shivering in a blanket with a thermometer in his mouth", '', '')],
+ 'd02': [("a hatter's workbench: a felt top hat being shaped on a wooden hat block in a cloud of steam, a brush and an iron next to it; objects only", '', '')],
+ 'd03': [("a small brown glass bottle of orange liquid, thin wavy grey vapour lines rising from it and drifting sideways towards the nose of a stick-figure head; small", 'invisible vapour', 'the vapour')],
+ 'd04': [("a cartoon pink brain with small shiny silver mercury droplets inside it, the brain looking dizzy with spiral eyes; no people", '', '')],
+ 'd05': [(YOU+"snapping angrily at a surprised stick figure who only offered him a cup of tea, a little angry scribble cloud above his head", '', '')],
+ 'd06': [("a messy tea party table with a teapot, cups, a cake and a big crooked felt top hat sitting on an empty chair; objects only", '', '')],
+ 'd07': [(YOU+"in a tall top hat holding up a finished felt hat with calm steady hands, smiling proudly", '', '')],
+ 'e02': [(YOU+"climbing down a long wooden ladder into a dark shaft inside a giant wooden box, carrying a lantern", '', '')],
+ 'e03': [("a big brass pressure gauge with its needle in the red zone, bolted to a wooden wall, a small puff of air escaping; objects only", 'pressure', 'the needle')],
+ 'e04': [("a close-up of a stick-figure arm drawn as a clear tube with tiny dissolved bubbles inside it, like soda; small", '', '')],
+ 'e05': [("a cartoon knee joint and a cartoon spine with fizzy bubbles popping out of them, little red pain lines; no people", '', '')],
+ 'e06': [(YOU+"lying on a stretcher carried by two other stick-figure workers, his body bent like a banana, a grimace", '', '')],
+ 'e07': [("a finished stone suspension bridge with tall Gothic arched towers and thin cables over a river at sunset, tiny flags on top; objects only", '', '')],
+ 'e08': [(YOU+"resting halfway up a tall ladder, sipping a cup of tea, a small wall clock beside him", '', '')],
+ 'f02': [("a small Victorian mill town with tall brick chimneys, and a horse cart piled high with wool bales; small vignette, no people", '', '')],
+ 'f03': [("a big magnifying glass held over a tuft of wool, showing a tiny dark rod-shaped spore with a sinister grin; objects only", '', '')],
+ 'f04': [("a pair of cartoon pink lungs with tiny dark rod-shaped spores floating into them like little paratroopers; no people", '', '')],
+ 'f05': [(YOU+"lying in bed gasping, with a doctor stick figure in a black coat looking very worried beside him", '', '')],
+ 'f06': [("a small cartoon calendar with two days circled in red and a wilting flower in a vase; objects only", '', '')],
+ 'f07': [("a big copper tub on a small conveyor: dirty grey wool bales going in on the left and clean white wool coming out on the right, steam rising; objects only", '', '')],
+ 'g02': [("a fan of shiny new forks and knives laid out on a cloth next to a grinding wheel, a few sparks; objects only", '', '')],
+ 'g03': [("a magnified tiny silica crystal with sharp spikes like a sea urchin and an evil little grin; objects only", '', '')],
+ 'g04': [("a cartoon lung slowly turning into grey stone from the bottom up, with a sad face; no people", '', '')],
+ 'g05': [(YOU+"sitting exhausted at the top of the stairs, coughing into a handkerchief, sweat drops", '', '')],
+ 'g06': [("a simple old gravestone with a fork and a grinding wheel carved on it, a small bunch of flowers; objects only, no letters", '', '')],
+ 'g07': [("a long queue of small stick-figure workers with caps waiting at a factory door, a worried coin purse with a face in front; small figures only", '', '')],
+ 'h02': [("one very small " + STICK + " with a tiny cap, pulling a heavy coal cart by a chain through a low dark tunnel, a small lamp", '', '')],
+ 'h03': [("a close-up of a stick-figure face blackened with coal dust, only the eyes white, breathing in a small dark cloud", '', '')],
+ 'h04': [("a pair of black lungs on one pan of an old balance scale and a lump of coal on the other, exactly the same colour; objects only", '', '')],
+ 'h05': [(YOU+"as an old man with a grey moustache in a rocking chair on a porch, wheezing, a handkerchief in his hand", '', '')],
+ 'h06': [("a tired cartoon heart lying flat on the ground exhausted next to an empty wheelbarrow; no people", '', '')],
+ 'h07': [("a small modern coal mine entrance with a conveyor belt and one small stick-figure miner in a yellow hard hat; small", '', '')],
+ 'i02': [("a brick fireplace with only the small sooty stick legs of a climbing boy dangling out of the chimney, a sweep in a top hat tugging his foot", '', '')],
+ 'i03': [("one small sooty " + STICK + " standing next to a dry empty washtub covered in cobwebs, scratching his head", '', '')],
+ 'i04': [("one small sooty " + STICK + " blushing bright red and covering his face with both hands", '', '')],
+ 'i05': [(DOC+"looking through a magnifying glass with a shocked face", '', '')],
+ 'i06': [("an old leather-bound medical book lying open with an ink drawing of a chimney and a sweep's brush on the page; objects only, no letters", 'first job cancer', 'the book')],
+ 'i07': [("a modern chimney sweep's brush on a long extension rod leaning on a clean fireplace, no child anywhere; objects only", '', '')],
+ 'j02': [("a close-up bunch of wooden matchsticks with pale white tips, thin wavy fumes rising from them; objects only", '', '')],
+ 'j03': [(GIRL+"with one hand on her cheek, thin wavy fumes drifting into her open mouth", '', '')],
+ 'j04': [("a cartoon jawbone drawn like an old anatomy sketch with a dark grey dying patch spreading along it; no people", '', '')],
+ 'j05': [("a dark little vignette with a faint glowing green jaw floating in the darkness, a startled owl on a branch watching; small", '', '')],
+ 'j06': [(GIRL+"with her whole lower face wrapped in bandages, sitting sadly on a small stool", '', '')],
+ 'j07': [("a pile of old matchboxes with a big red X painted over them; objects only", '1910', 'the matchboxes')],
+ 'k02': [("one " + STICK + " happily pouring a glowing green bottle of tonic water into a glass, about to drink it", '', '')],
+ 'k03': [("a close-up of a tiny glowing green paintbrush tip between the lips of a round white stick-figure head", '', '')],
+ 'k04': [("three stick-figure girls with red hair bows at a party in a dim room, all smiling with glowing green teeth and glowing nails", '', '')],
+ 'k05': [("a tiny glowing green particle wearing a small 'calcium' disguise with a fake moustache, sneaking into a cartoon bone through a little door; no people", '', '')],
+ 'k06': [("an old x-ray style picture of a leg bone with a crack in it, glowing faintly green; objects only", '', '')],
+ 'k07': [("a big golden gavel and an open law book next to a small jar of glowing green paint with a red X over it; objects only", '', '')],
+ 'k08': [("a close-up of a vintage Geiger counter dial with the needle swinging into the red, little click lines; objects only", '', '')],
+ 'l01': [("a row of small modern stick-figure workers wearing safety helmets, dust masks and gloves, all smiling and waving", '', '')],
+}
 if __name__ == '__main__':
     here = os.path.dirname(os.path.abspath(__file__))
     voices = os.path.join(here, '../../../voices/jobs_ketchup'); os.makedirs(voices, exist_ok=True)
     with open(os.path.join(voices, 'lines.txt'), 'w') as f:
         for i, r, t, *_ in L: f.write(f"{i}|NARRATOR|{t}\n")
     frames = [{'id': i, 'line': t, 'prompt': ST + p + ('' if p.startswith('an old worn factory clock-in time card') else '.' + NOTE(n, tg))} for i, r, t, p, n, tg in L]
+    for i, xs in X.items():
+        for k, (p, n, tg) in enumerate(xs): frames.append({'id': i + 'xyz'[k], 'line': '', 'prompt': ST + p + '.' + NOTE(n, tg)})
+    assert all(i in {x[0] for x in L} for i in X)
     json.dump(frames, open(os.path.join(here, 'frames.json'), 'w'), indent=1)
     words = sum(len(t.split()) for _, _, t, *_ in L)
     assert len({x[0] for x in L}) == len(L)

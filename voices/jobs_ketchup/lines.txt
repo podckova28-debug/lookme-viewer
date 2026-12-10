@@ -1,8 +1,8 @@
-a01|NARRATOR|Nineteen twenty. You just got the best job in town. Good pay, and the work glows in the dark. Literally.
-a02|NARRATOR|Your boss promises it's perfectly safe. Remember that line. You'll hear it a lot today.
+a01|NARRATOR|Nineteen twenty two. A young woman goes to the dentist with a toothache. He touches her jaw, and a piece of the bone comes away in his hand.
+a02|NARRATOR|Her job? Painting watch dials, with paint that glows in the dark. And her boss swore it was perfectly safe.
 a03|NARRATOR|For most of history, your job didn't just pay the bills. It found its own special way to kill you.
-a04|NARRATOR|Some jobs even got diseases named after them. Weaver's bottom. Hatter's shakes. Phossy jaw.
-a05|NARRATOR|So let's rank them, from mildly embarrassing, to the absolute worst. And we'll finish the glowing story at number one.
+a04|NARRATOR|Hats that drove you mad. Matches that rotted your face. Chimneys that gave five year olds cancer.
+a05|NARRATOR|Ten jobs, ranked from mildly embarrassing, to the absolute worst. And at number one, we'll find out what happened to her.
 b01|NARRATOR|Number ten. Weaver's bottom.
 b02|NARRATOR|Yes, that's the real medical name. Weavers sat on hard wooden benches, working the looms twelve hours a day.
 b03|NARRATOR|Under your sit bones there's a tiny cushion of fluid called a bursa. Squash it all day, and it gets angry.

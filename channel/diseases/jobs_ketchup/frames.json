@@ -1,13 +1,13 @@
 [
  {
   "id": "a01",
-  "line": "Nineteen twenty. You just got the best job in town. Good pay, and the work glows in the dark. Literally.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a young woman worker with a small red hair bow and a little white apron, sitting at a small wooden workbench painting tiny numbers on a round watch dial, the paint glowing soft green, a little jar of glowing paint beside her. Big bold black brush-pen handwritten note on the white space: '1920', with a thick hand-drawn arrow from the note to the glowing paint. No other text."
+  "line": "Nineteen twenty two. A young woman goes to the dentist with a toothache. He touches her jaw, and a piece of the bone comes away in his hand.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a young woman worker with a small red hair bow and a little white apron, sitting in an old-fashioned dentist's chair holding her cheek, and one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs playing a doctor, wearing small round spectacles and a black frock coat, standing beside her holding small dental pliers, a little tray of instruments. Big bold black brush-pen handwritten note on the white space: '1922', with a thick hand-drawn arrow from the note to the dentist. No other text."
  },
  {
   "id": "a02",
-  "line": "Your boss promises it's perfectly safe. Remember that line. You'll hear it a lot today.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs playing the factory boss, wearing a tall black top hat, a small black moustache, a waistcoat with a gold watch chain and a fat cigar, giving a big thumbs up with a wide confident grin, standing on a small wooden crate. Big bold black brush-pen handwritten note on the white space: 'perfectly safe!', with a thick hand-drawn arrow from the note to the boss. No other text."
+  "line": "Her job? Painting watch dials, with paint that glows in the dark. And her boss swore it was perfectly safe.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a young woman worker with a small red hair bow and a little white apron, sitting at a small wooden workbench painting tiny numbers on a round watch dial, the paint glowing soft green, a little jar of glowing paint beside her. No text anywhere."
  },
  {
   "id": "a03",
@@ -16,12 +16,12 @@
  },
  {
   "id": "a04",
-  "line": "Some jobs even got diseases named after them. Weaver's bottom. Hatter's shakes. Phossy jaw.",
-  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. three small old apothecary labels pinned to a cork board next to a wooden loom shuttle, a top hat and a matchbox; objects only, the labels blank. No text anywhere."
+  "line": "Hats that drove you mad. Matches that rotted your face. Chimneys that gave five year olds cancer.",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, wearing a tall felt top hat, with wild twitchy eyes and shaking hands, little shake lines around him. No text anywhere."
  },
  {
   "id": "a05",
-  "line": "So let's rank them, from mildly embarrassing, to the absolute worst. And we'll finish the glowing story at number one.",
+  "line": "Ten jobs, ranked from mildly embarrassing, to the absolute worst. And at number one, we'll find out what happened to her.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a row of ten old cream factory time cards hanging on a long string with wooden clothes pegs, getting bigger from left to right; objects only, no letters. No text anywhere."
  },
  {
@@ -383,5 +383,340 @@
   "id": "l02",
   "line": "So, which job would you take? Tell me in the comments. And check out what dying from every sailor's disease felt like.",
   "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, waving goodbye, holding a lunch tin, standing in front of a small factory gate. No text anywhere."
+ },
+ {
+  "id": "a01x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs playing a doctor, wearing small round spectacles and a black frock coat, staring in shock at his small dental pliers that hold a tiny piece of bone with a faint green glow, one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a young woman worker with a small red hair bow and a little white apron, with wide frightened eyes in the dentist's chair. No text anywhere."
+ },
+ {
+  "id": "a02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs playing the factory boss, wearing a tall black top hat, a small black moustache, a waistcoat with a gold watch chain and a fat cigar, giving a big thumbs up with a wide confident grin, standing on a small wooden crate in front of a brick factory. Big bold black brush-pen handwritten note on the white space: 'perfectly safe!', with a thick hand-drawn arrow from the note to the boss. No other text."
+ },
+ {
+  "id": "a03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, cheerfully punching his time card in a big brass factory time clock at the factory gate, a tall chimney behind him puffing a small cloud of smoke shaped like a skull. No text anywhere."
+ },
+ {
+  "id": "a04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one small simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a match girl with a red hair bow and a white apron, holding her cheek, her jaw glowing faint green, a box of matches in her other hand. No text anywhere."
+ },
+ {
+  "id": "a04y",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one very small simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs covered in black soot with a round chimney brush, peeking out of the top of a brick chimney pot. No text anywhere."
+ },
+ {
+  "id": "a05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a young woman worker with a small red hair bow and a little white apron, smiling with glowing green teeth in a dark little vignette, a big hand-drawn question mark beside her. Big bold black brush-pen handwritten note on the white space: '#1', with a thick hand-drawn arrow from the note to the girl. No other text."
+ },
+ {
+  "id": "b02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a hard wooden weaver's bench next to a big wall clock whose hands are spinning fast with motion lines; objects only. No text anywhere."
+ },
+ {
+  "id": "b03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a cartoon water balloon with an angry face squashed flat under a heavy stack of old books; objects only. No text anywhere."
+ },
+ {
+  "id": "b04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, standing up from the bench, embarrassed, a big round lump like a small balloon showing on the back of his trousers. No text anywhere."
+ },
+ {
+  "id": "b05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a big cartoon knee with a round swollen bump like a balloon on the front of it, a scrubbing brush and a bucket next to it; no people. Big bold black brush-pen handwritten note on the white space: 'housemaid's knee', with a thick hand-drawn arrow from the note to the knee. No other text."
+ },
+ {
+  "id": "b06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, sitting blissfully on a plump embroidered cushion on the loom bench, eyes closed, little hearts floating above him. No text anywhere."
+ },
+ {
+  "id": "c02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a crucible of glowing molten metal with a small ghost-like white smoke cloud rising from it, the smoke cloud has a sly little face; objects only. No text anywhere."
+ },
+ {
+  "id": "c03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, sticking out his tongue with a disgusted face, a small metal spoon and three old coins floating next to his tongue. Big bold black brush-pen handwritten note on the white space: 'metal taste', with a thick hand-drawn arrow from the note to the tongue. No other text."
+ },
+ {
+  "id": "c04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a row of five small cartoon faces from left to right going from sick and green to happy and healthy, under five little day boxes of a calendar; no letters. No text anywhere."
+ },
+ {
+  "id": "c05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a small cartoon thermometer with a sad face, its red line shooting up again, next to an alarm clock ringing; objects only. Big bold black brush-pen handwritten note on the white space: 'every Monday', with a thick hand-drawn arrow from the note to the thermometer. No other text."
+ },
+ {
+  "id": "c06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, shrugging with a white milk moustache while still shivering in a blanket with a thermometer in his mouth. No text anywhere."
+ },
+ {
+  "id": "d02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a hatter's workbench: a felt top hat being shaped on a wooden hat block in a cloud of steam, a brush and an iron next to it; objects only. No text anywhere."
+ },
+ {
+  "id": "d03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a small brown glass bottle of orange liquid, thin wavy grey vapour lines rising from it and drifting sideways towards the nose of a stick-figure head; small. Big bold black brush-pen handwritten note on the white space: 'invisible vapour', with a thick hand-drawn arrow from the note to the vapour. No other text."
+ },
+ {
+  "id": "d04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a cartoon pink brain with small shiny silver mercury droplets inside it, the brain looking dizzy with spiral eyes; no people. No text anywhere."
+ },
+ {
+  "id": "d05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, snapping angrily at a surprised stick figure who only offered him a cup of tea, a little angry scribble cloud above his head. No text anywhere."
+ },
+ {
+  "id": "d06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a messy tea party table with a teapot, cups, a cake and a big crooked felt top hat sitting on an empty chair; objects only. No text anywhere."
+ },
+ {
+  "id": "d07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, in a tall top hat holding up a finished felt hat with calm steady hands, smiling proudly. No text anywhere."
+ },
+ {
+  "id": "e02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, climbing down a long wooden ladder into a dark shaft inside a giant wooden box, carrying a lantern. No text anywhere."
+ },
+ {
+  "id": "e03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a big brass pressure gauge with its needle in the red zone, bolted to a wooden wall, a small puff of air escaping; objects only. Big bold black brush-pen handwritten note on the white space: 'pressure', with a thick hand-drawn arrow from the note to the needle. No other text."
+ },
+ {
+  "id": "e04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a close-up of a stick-figure arm drawn as a clear tube with tiny dissolved bubbles inside it, like soda; small. No text anywhere."
+ },
+ {
+  "id": "e05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a cartoon knee joint and a cartoon spine with fizzy bubbles popping out of them, little red pain lines; no people. No text anywhere."
+ },
+ {
+  "id": "e06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, lying on a stretcher carried by two other stick-figure workers, his body bent like a banana, a grimace. No text anywhere."
+ },
+ {
+  "id": "e07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a finished stone suspension bridge with tall Gothic arched towers and thin cables over a river at sunset, tiny flags on top; objects only. No text anywhere."
+ },
+ {
+  "id": "e08x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, resting halfway up a tall ladder, sipping a cup of tea, a small wall clock beside him. No text anywhere."
+ },
+ {
+  "id": "f02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a small Victorian mill town with tall brick chimneys, and a horse cart piled high with wool bales; small vignette, no people. No text anywhere."
+ },
+ {
+  "id": "f03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a big magnifying glass held over a tuft of wool, showing a tiny dark rod-shaped spore with a sinister grin; objects only. No text anywhere."
+ },
+ {
+  "id": "f04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a pair of cartoon pink lungs with tiny dark rod-shaped spores floating into them like little paratroopers; no people. No text anywhere."
+ },
+ {
+  "id": "f05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, lying in bed gasping, with a doctor stick figure in a black coat looking very worried beside him. No text anywhere."
+ },
+ {
+  "id": "f06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a small cartoon calendar with two days circled in red and a wilting flower in a vase; objects only. No text anywhere."
+ },
+ {
+  "id": "f07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a big copper tub on a small conveyor: dirty grey wool bales going in on the left and clean white wool coming out on the right, steam rising; objects only. No text anywhere."
+ },
+ {
+  "id": "g02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a fan of shiny new forks and knives laid out on a cloth next to a grinding wheel, a few sparks; objects only. No text anywhere."
+ },
+ {
+  "id": "g03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a magnified tiny silica crystal with sharp spikes like a sea urchin and an evil little grin; objects only. No text anywhere."
+ },
+ {
+  "id": "g04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a cartoon lung slowly turning into grey stone from the bottom up, with a sad face; no people. No text anywhere."
+ },
+ {
+  "id": "g05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, sitting exhausted at the top of the stairs, coughing into a handkerchief, sweat drops. No text anywhere."
+ },
+ {
+  "id": "g06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a simple old gravestone with a fork and a grinding wheel carved on it, a small bunch of flowers; objects only, no letters. No text anywhere."
+ },
+ {
+  "id": "g07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a long queue of small stick-figure workers with caps waiting at a factory door, a worried coin purse with a face in front; small figures only. No text anywhere."
+ },
+ {
+  "id": "h02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one very small simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs with a tiny cap, pulling a heavy coal cart by a chain through a low dark tunnel, a small lamp. No text anywhere."
+ },
+ {
+  "id": "h03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a close-up of a stick-figure face blackened with coal dust, only the eyes white, breathing in a small dark cloud. No text anywhere."
+ },
+ {
+  "id": "h04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a pair of black lungs on one pan of an old balance scale and a lump of coal on the other, exactly the same colour; objects only. No text anywhere."
+ },
+ {
+  "id": "h05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, wearing a small grey flat cap and a little brown waistcoat, as an old man with a grey moustache in a rocking chair on a porch, wheezing, a handkerchief in his hand. No text anywhere."
+ },
+ {
+  "id": "h06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a tired cartoon heart lying flat on the ground exhausted next to an empty wheelbarrow; no people. No text anywhere."
+ },
+ {
+  "id": "h07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a small modern coal mine entrance with a conveyor belt and one small stick-figure miner in a yellow hard hat; small. No text anywhere."
+ },
+ {
+  "id": "i02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a brick fireplace with only the small sooty stick legs of a climbing boy dangling out of the chimney, a sweep in a top hat tugging his foot. No text anywhere."
+ },
+ {
+  "id": "i03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one small sooty simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs standing next to a dry empty washtub covered in cobwebs, scratching his head. No text anywhere."
+ },
+ {
+  "id": "i04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one small sooty simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs blushing bright red and covering his face with both hands. No text anywhere."
+ },
+ {
+  "id": "i05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs playing a doctor, wearing small round spectacles and a black frock coat, looking through a magnifying glass with a shocked face. No text anywhere."
+ },
+ {
+  "id": "i06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. an old leather-bound medical book lying open with an ink drawing of a chimney and a sweep's brush on the page; objects only, no letters. Big bold black brush-pen handwritten note on the white space: 'first job cancer', with a thick hand-drawn arrow from the note to the book. No other text."
+ },
+ {
+  "id": "i07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a modern chimney sweep's brush on a long extension rod leaning on a clean fireplace, no child anywhere; objects only. No text anywhere."
+ },
+ {
+  "id": "j02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a close-up bunch of wooden matchsticks with pale white tips, thin wavy fumes rising from them; objects only. No text anywhere."
+ },
+ {
+  "id": "j03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a young woman worker with a small red hair bow and a little white apron, with one hand on her cheek, thin wavy fumes drifting into her open mouth. No text anywhere."
+ },
+ {
+  "id": "j04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a cartoon jawbone drawn like an old anatomy sketch with a dark grey dying patch spreading along it; no people. No text anywhere."
+ },
+ {
+  "id": "j05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a dark little vignette with a faint glowing green jaw floating in the darkness, a startled owl on a branch watching; small. No text anywhere."
+ },
+ {
+  "id": "j06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs, a young woman worker with a small red hair bow and a little white apron, with her whole lower face wrapped in bandages, sitting sadly on a small stool. No text anywhere."
+ },
+ {
+  "id": "j07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a pile of old matchboxes with a big red X painted over them; objects only. Big bold black brush-pen handwritten note on the white space: '1910', with a thick hand-drawn arrow from the note to the matchboxes. No other text."
+ },
+ {
+  "id": "k02x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. one simple hand-drawn stick figure: thin black ink line body, arms and legs, one straight line torso, both arms from the shoulders, both legs from the hips, a round white head with dot eyes and an expressive mouth, simple white mitten hands, exactly two arms and two legs happily pouring a glowing green bottle of tonic water into a glass, about to drink it. No text anywhere."
+ },
+ {
+  "id": "k03x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a close-up of a tiny glowing green paintbrush tip between the lips of a round white stick-figure head. No text anywhere."
+ },
+ {
+  "id": "k04x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. three stick-figure girls with red hair bows at a party in a dim room, all smiling with glowing green teeth and glowing nails. No text anywhere."
+ },
+ {
+  "id": "k05x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a tiny glowing green particle wearing a small 'calcium' disguise with a fake moustache, sneaking into a cartoon bone through a little door; no people. No text anywhere."
+ },
+ {
+  "id": "k06x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. an old x-ray style picture of a leg bone with a crack in it, glowing faintly green; objects only. No text anywhere."
+ },
+ {
+  "id": "k07x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a big golden gavel and an open law book next to a small jar of glowing green paint with a red X over it; objects only. No text anywhere."
+ },
+ {
+  "id": "k08x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a close-up of a vintage Geiger counter dial with the needle swinging into the red, little click lines; objects only. No text anywhere."
+ },
+ {
+  "id": "l01x",
+  "line": "",
+  "prompt": "White background; detailed ink-line illustration, fine cross-hatching, bright soft watercolour; a medium-size illustrated vignette with a few props, filling about the middle two-thirds of the picture, plain white paper all around it; daylight colours. a row of small modern stick-figure workers wearing safety helmets, dust masks and gloves, all smiling and waving. No text anywhere."
  }
 ]
