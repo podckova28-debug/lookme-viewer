@@ -1,0 +1,77 @@
+a01|NARRATOR|Nineteen twenty. You just got the best job in town. Good pay, and the work glows in the dark. Literally.
+a02|NARRATOR|Your boss promises it's perfectly safe. Remember that line. You'll hear it a lot today.
+a03|NARRATOR|For most of history, your job didn't just pay the bills. It found its own special way to kill you.
+a04|NARRATOR|Some jobs even got diseases named after them. Weaver's bottom. Hatter's shakes. Phossy jaw.
+a05|NARRATOR|So let's rank them, from mildly embarrassing, to the absolute worst. And we'll finish the glowing story at number one.
+b01|NARRATOR|Number ten. Weaver's bottom.
+b02|NARRATOR|Yes, that's the real medical name. Weavers sat on hard wooden benches, working the looms twelve hours a day.
+b03|NARRATOR|Under your sit bones there's a tiny cushion of fluid called a bursa. Squash it all day, and it gets angry.
+b04|NARRATOR|It swells into a soft, painful lump, right where you sit. So you sit on it. And it gets worse.
+b05|NARRATOR|Maids had their own version. Scrubbing floors on their knees all day gave them housemaid's knee.
+b06|NARRATOR|The cure? A cushion. A whole industrial revolution, and nobody thought of a cushion.
+c01|NARRATOR|Number nine. Monday fever.
+c02|NARRATOR|You work in a brass foundry, melting copper and zinc. The zinc boils off as a white smoke, and you breathe it in.
+c03|NARRATOR|A few hours later, a sweet metal taste in your mouth. Then chills, aching muscles, and a fever. Like the flu.
+c04|NARRATOR|Here's the weird part. By Friday, the fumes barely bother you. Your body gets used to them.
+c05|NARRATOR|But over the weekend, your body forgets. So every Monday, the fever comes right back.
+c06|NARRATOR|Some workers swore by a cure: drinking lots of milk. It didn't really work. But at least it was milk.
+d01|NARRATOR|Number eight. Mad hatter disease.
+d02|NARRATOR|In the eighteen hundreds, everyone needed a hat. And fancy hats were made of felt, from rabbit fur.
+d03|NARRATOR|To make the fur stick together, it was brushed with an orange mercury solution. Then heated, and the mercury rose as an invisible vapour.
+d04|NARRATOR|Your boss says it's perfectly safe. The mercury goes straight to your brain. First, your hands start to shake.
+d05|NARRATOR|Then the strange part. You get painfully shy. You blush when anyone looks at you, and you snap at people for no reason.
+d06|NARRATOR|Your teeth loosen, your gums bleed. Some say that's where the phrase comes from. Mad as a hatter.
+d07|NARRATOR|Mercury in hat making wasn't banned in most of America until nineteen forty one.
+e01|NARRATOR|Number seven. The bends.
+e02|NARRATOR|Eighteen seventy. You're building the Brooklyn Bridge. Your job is to dig deep under the river, inside a giant wooden box.
+e03|NARRATOR|The box is pumped full of squeezed air to keep the water out. It's hot, it's dark, and the air presses on you like deep water.
+e04|NARRATOR|Under that pressure, extra nitrogen dissolves into your blood. Like the gas in a closed bottle of soda.
+e05|NARRATOR|At the end of the shift, you climb up too fast. Pop. The gas fizzes into bubbles inside your joints and your spine.
+e06|NARRATOR|The pain in your knees and back bends you over. They called it the Grecian bend, after a silly fashion of the time.
+e07|NARRATOR|Even the chief engineer got it. Washington Roebling was left partly paralysed, and watched the rest of his bridge from a window, through a telescope.
+e08|NARRATOR|The fix was simple: come up slowly. It just took everyone a while to figure that out.
+f01|NARRATOR|Number six. Wool-sorter's disease.
+f02|NARRATOR|Bradford, England. The wool capital of the world. Your job: open bales of wool and mohair from far away, and sort them by hand.
+f03|NARRATOR|Some of that wool came from animals that had died of anthrax. And anthrax spores can survive for years in dry fleece.
+f04|NARRATOR|You shake the fleece, the dust flies up, and you breathe the spores deep into your lungs.
+f05|NARRATOR|At first, it feels like a mild cold. Then, suddenly, a high fever, crushing chest pain, and you can't breathe.
+f06|NARRATOR|Before antibiotics, most people with this form of anthrax died. Sometimes within a day or two.
+f07|NARRATOR|A local doctor, John Henry Bell, proved the wool was the killer. Bradford brought in rules, and later started disinfecting the wool.
+g01|NARRATOR|Number five. Grinder's asthma.
+g02|NARRATOR|Sheffield, England. The city of knives and forks. You sit at a spinning sandstone wheel, sharpening steel all day.
+g03|NARRATOR|Every spark comes with a cloud of fine stone dust. Tiny sharp crystals of silica, too small to see.
+g04|NARRATOR|Your lungs try to clean them out, and can't. So they wall them off with scar tissue. Year after year, your lungs turn stiff.
+g05|NARRATOR|You cough. You wheeze. Climbing the stairs feels like running a marathon.
+g06|NARRATOR|Fork grinders, who ground without water, rarely lived past their early thirties. And they knew it.
+g07|NARRATOR|Some even fought against fans and dust masks. Safer work meant more workers, and lower pay.
+h01|NARRATOR|Number four. Black lung.
+h02|NARRATOR|You're a coal miner. Maybe you started young. In the eighteen forties, kids as young as five sat alone in the dark, opening doors for coal carts.
+h03|NARRATOR|Down there, the air is thick with coal dust. Every breath leaves a little bit behind.
+h04|NARRATOR|Over the years, your pink lungs turn black. Literally black, like the coal itself.
+h05|NARRATOR|The dust scars your lungs, and you slowly run out of breath. With a cough that brings up black spit.
+h06|NARRATOR|In bad cases, the lungs fill with big hard lumps. Your heart strains to push blood through them, until it gives out.
+h07|NARRATOR|And it's not just history. Black lung is still around today. In some places, it's even coming back.
+i01|NARRATOR|Number three. Chimney sweep's cancer.
+i02|NARRATOR|London, the seventeen seventies. Chimneys are narrow. So sweeps send up climbing boys. Some only five years old.
+i03|NARRATOR|You climb pushing with your knees and elbows. Covered in soot from head to toe. And you almost never wash.
+i04|NARRATOR|The soot gets trapped in the folds of your skin. Year after year. Especially in one very private place.
+i05|NARRATOR|A small wart appears. Sweeps called it the soot wart. Then it grows, and spreads.
+i06|NARRATOR|In seventeen seventy five, the surgeon Percivall Pott noticed. It was the first time anyone linked a cancer to a job.
+i07|NARRATOR|Climbing boys weren't fully banned in Britain until eighteen seventy five. Exactly a hundred years later.
+j01|NARRATOR|Number two. Phossy jaw.
+j02|NARRATOR|London, the eighteen hundreds. You work in a match factory, dipping little sticks into white phosphorus.
+j03|NARRATOR|Your boss says it's perfectly safe. But the fumes get into your mouth. Through a bad tooth, the phosphorus reaches the bone of your jaw.
+j04|NARRATOR|First, a toothache. Then your gums swell, and the jawbone itself starts to die.
+j05|NARRATOR|It smells terrible. And the dying bone could glow a faint greenish white in the dark.
+j06|NARRATOR|The only real cure was to cut out the jaw. Without that, the infection could spread, and kill you.
+j07|NARRATOR|In eighteen eighty eight, the matchgirls went on strike, and won. White phosphorus was banned in Britain in nineteen ten.
+k01|NARRATOR|Number one. Radium jaw.
+k02|NARRATOR|Back to the glowing paint. Nineteen twenty. Radium is the miracle of the age. They even sell it in toothpaste and health drinks.
+k03|NARRATOR|Your job: paint glowing numbers on watch dials. For a fine tip, you shape the brush between your lips. Lip, dip, paint. Hundreds of times a day.
+k04|NARRATOR|Your boss says radium is perfectly safe. You and your friends even paint your nails and teeth, to glow at parties.
+k05|NARRATOR|But your body mistakes radium for calcium, and builds it into your bones. Where it sits, shooting radiation from the inside.
+k06|NARRATOR|Your teeth fall out. Your jaw crumbles. Your bones get so weak, they can break on their own.
+k07|NARRATOR|The women sued their company, and won. Their case helped create safety rules for people who work with radioactive material. Rules still used today.
+k08|NARRATOR|And the radium is still in their bones. Their remains will stay radioactive for more than a thousand years.
+l01|NARRATOR|Today, most of these are rare. Thanks to the workers who fought back, went on strike, and went to court.
+l02|NARRATOR|So, which job would you take? Tell me in the comments. And check out what dying from every sailor's disease felt like.
