@@ -10,6 +10,7 @@
 | CHAT_3_lifeas.md | Life As |
 | CHAT_4_diseases.md | Болезни (Catching History) |
 | CHAT_5_empires.md | Империи — новый канал, стартовый бриф |
+| CHAT_6_objects.md | История вещей (The Entire History of Stuff) — новый канал, стартовый бриф |
 
 Исходники — `src/` (часть канала + `common.md`). Поменял общее правило — правь `src/common.md` и запусти `sh handoff/src/build.sh`.
 Аватарки каналов — `avatars/`.
