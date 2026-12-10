@@ -2,3 +2,4 @@
 2 f71329f5-c52b-4032-ae5a-6cb05daa8e9a (WANTED poster + apple)
 3 c7b86391-9fc5-433a-9914-88e9c6f67f18 (t1 fixed arms, no dome)
 4 b3b27beb-2d18-4b06-a67d-b1c382289b25 (t2 fixed seal, arms, no dome)
+5 b2c7678c-0285-4218-8be2-6081a81f126a (t4 one hand on poster, other on hip)
