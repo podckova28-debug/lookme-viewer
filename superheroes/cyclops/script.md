@@ -1,8 +1,8 @@
 # Why It Sucks to Be Cyclops — пилот рубрики «Why It Sucks to Be…» (v2, 10.12.2026)
 
 **Название ролика:** «Why It Sucks to Be Cyclops». Запасное — «Cyclops Is Just Superman's Demo Version».
-**Длина:** ~7 мин (≈ 1 100 слов).
-**Кадры:** ≈ 125, 2 кадра на реплику, смена каждые ~3 секунды. Это ≈ 28 кредитов.
+**Длина:** ~7,5 мин (≈ 1 200 слов).
+**Кадры:** ≈ 135, 2 кадра на реплику, смена каждые ~3 секунды. Это ≈ 28 кредитов.
 
 ## Тон (главное отличие от наших документальных каналов)
 - Это не документалка, а **история неудачника, рассказанная другом**: сочувственно, с подколками, как в стендапе.
@@ -21,6 +21,20 @@
 - Чистых «плоских» шуток-фактов — не больше четверти, остальное — эмоция и узнавание.
 - Голос: тёплый, живой, с иронией, не дикторский. Паузы перед добивками.
 
+## Глазами зрителя (правки v3)
+- **Кто смотрит:** обычный зритель, видевший фильмы «Люди Икс», «Дэдпул и Росомаха», сериал X-Men '97. Комиксов он не читал.
+  - Поэтому сначала **Cyclops**: это имя зритель знает. «Scott» вводится в реплике 6.
+- **Первые 15 секунд:** зритель пришёл за «почему отстойно» и должен получить шутку сразу. Начинаем с тоста, а не с «стартового набора».
+  - Сразу объясняем, кто это (реплика 0b), для тех, кто его не помнит.
+  - Даём обещание: «потерял девушку из-за низкого волосатого канадца».
+- **Точки ухода:** середина (клон, сын в будущем) — самая тяжёлая по сюжету.
+  - Упрощаем: «robot virus — yes, that's a thing».
+  - Добавляем **счётчик невезения** (SUCK-O-METER) в углу экрана: после каждого блока стрелка поднимается.
+- **Комментарии фанатов:** без поворота «он тоже не святой» напишут: «а как же Эмма Фрост, он сам изменял».
+  - Поворот T1–T5 делает героя живым и заранее отвечает фанатам.
+  - Мем «Cyclops was right» в финале — подарок фанатам и колбэк к красному миру.
+- **Факт про поцелуи** уточнён: во втором фильме Jean ещё встречалась со Scott, в третьем он уже погиб. Шутка «So... progress?».
+
 ## Правила рисовки (проверено 10.12)
 - Стиль — как у кадра с тостом (`refs/hero_A_toast.png`): тушь, штриховка, акварель, белый фон, рукописные пометки со стрелками.
   - Акцент на **эмоциях лиц**: смущение, ревность, тоска, неловкость.
@@ -31,6 +45,7 @@
 - Эталоны героев (`image_references`):
   - **Scott** — `hero_A_toast.png`, job `280df677-0c0b-45ec-83fa-07380c80c0eb`;
   - **Logan** — `hero_W_airport.png`, job `c427e1b7-f27a-4db9-8cee-3f9fba9582a1`, только гражданское: майка и кожанка.
+- SUCK-O-METER: рисуется кодом при монтаже (полукруглая шкала в углу, стрелка растёт после блоков), не генерировать.
 - Сделать эталоны для остальных героев (по 1 кадру, потом референсом):
   - **Jean** — рыжая, зелёное платье или свитер;
   - **Professor** — лысый мужчина в костюме, в инвалидном кресле;
@@ -43,16 +58,18 @@
 ### COLD OPEN
 | # | Текст | Кадры |
 |---|---|---|
+| 0a | This man has the most dangerous eyes on the planet. And he can't make toast. | Кадр с тостом (`refs/hero_A_toast.png`), тост летит сквозь стену |
+| 0b | Cyclops. Leader of the X-Men. The guy in the red visor who shoots beams out of his face. | Scott в полный рост, рукописные стрелки: «visor», «leader», «face beams» |
 | 1 | Every superhero comes with a starter pack. | Ряд коробок с ярлыками «starter pack», герои-силуэты разбирают |
 | 2 | Superman got the deluxe edition. Flight, super strength, x-ray vision, ice breath, heat vision... and great hair. | Огромная золотая коробка «DELUXE», из неё сыплются способности; силуэт с идеальной причёской |
-| 3 | Scott Summers got the demo version. | Scott держит крошечную коробочку «DEMO» |
+| 3 | Cyclops got the demo version. | Scott держит крошечную коробочку «DEMO» |
 | 4 | One feature. Eye beams. And a bug nobody ever fixed: they don't turn off. | Окно ошибки «Known issue: cannot turn off. Status: won't fix» |
-| 5 | This is the story of a guy who did everything right... and still lost to a short, hairy Canadian. | Scott в костюме смотрит, как Logan уходит с его девушкой и мотоциклом |
+| 5 | And honestly? The toast is the least of his problems. This is the story of a guy who did everything right... and still lost the girl to a short, hairy Canadian. | Scott в костюме смотрит, как Logan уходит с его девушкой и мотоциклом |
 
 ### THE WEIRD KID
 | # | Текст | Кадры |
 |---|---|---|
-| 6 | Scott's life starts with a plane on fire, a mom with one parachute for two kids, and a hard landing. Head first. | Горящий самолёт → мальчик в кустах вверх ногами |
+| 6 | His real name is Scott Summers, and his life starts with a plane on fire, a mom with one parachute for two kids, and a hard landing. Head first. | Горящий самолёт → мальчик в кустах вверх ногами |
 | 7 | He wakes up an orphan with a brain injury. A few years later, his eyes start blowing up buildings. | Подросток в очках, за спиной дымящееся здание; он пожимает плечами |
 | 8 | Picture high school. You're the new kid. And you wear sunglasses indoors. | Класс, все оборачиваются на мальчика в тёмных очках |
 | 9 | Everyone thinks you're trying to look cool. | Девочки закатывают глаза, пометка «try-hard» |
@@ -64,8 +81,8 @@
 ### DAILY LIFE (немного «плоских» шуток из v1)
 | # | Текст | Кадры |
 |---|---|---|
-| D1 | And everyday life? Forget it. Everyone calls it a laser, but it's not even hot. It's pure force. His eyes basically punch things. | Из визора вылетает огромный кулак-луч |
-| D2 | So he can't even make toast. He looks at the toast, and the toast goes through the wall. | Кадр `refs/hero_A_toast.png` / дыра в стене в форме тоста |
+| D1 | So, about that toast. Everyone calls it a laser, but it's not even hot. It's pure force. His eyes basically punch things. | Из визора вылетает огромный кулак-луч |
+| D2 | He looks at the toast, and the toast goes through the wall. | Дыра в стене в форме тоста, сосед заглядывает в неё с той стороны |
 | D3 | At this point, wouldn't it be easier to just buy a laser cannon? One you can put down. One with a safety. One that doesn't follow you into the shower. | Scott у витрины с пушкой; потом Scott в душевой шапочке и визоре |
 | D4 | A sneeze isn't a sneeze for Scott. It's a demolition. | Дом без второго этажа, Scott с салфеткой; пометка «bless you» |
 | D5 | And the eye doctor? Absolutely not. | Окулист: «read the bottom line», вместо таблицы дыра |
@@ -102,7 +119,7 @@
 | 29 | He could end this guy with a single look. | Logan пьёт кофе, на лбу красная точка прицела |
 | 30 | And Logan is the one man on Earth it wouldn't work on. He just heals. | Logan после выстрела, дыра в майке затягивается; он не отрывается от газеты |
 | 31 | The universe gave Scott exactly one weapon. And then sent him the only rival it can't hurt. | Scott смотрит в небо и грозит кулаком |
-| 32 | In the movies, Jean kisses Logan. While still dating Scott. Twice. | Logan и Jean целуются, на стене две зарубки «1» «2» |
+| 32 | In the movies, Jean kisses Logan. Twice. The first time, she was still dating Scott. The second time, Scott was already dead. So... progress? | Logan и Jean целуются, на стене две зарубки «1» «2»; пометка «progress?» |
 | 33 | Scott's out there saving the world, and his girlfriend is kissing a guy with sideburns like hedges. | Сплит: Scott держит падающий мост / поцелуй |
 
 ### MOVING ON (BADLY)
@@ -112,10 +129,19 @@
 | 35 | And Scott does what every heartbroken guy does. He finds someone new... who looks exactly like his ex. | Scott знакомится в баре с рыжей девушкой |
 | 36 | Same red hair. Same face. Same everything. | Две фотографии рядом, одинаковые; пометка «spot the difference» |
 | 37 | Everyone's dated someone who reminded them of their ex. Scott's actually was a copy. A clone, built by a supervillain, just to mess with him. | Злодей в тени хихикает за пробиркой |
-| 38 | They have a baby. The baby gets sick with a techno-virus, and the only cure is two thousand years in the future. | Младенец с металлическими пятнами на руке, врач разводит руками |
+| 38 | They have a baby. The baby catches a robot virus. Yes, that's a thing. And the only cure is two thousand years in the future. | Младенец с металлическими пятнами на руке, врач разводит руками |
 | 39 | So Scott sends his son to the future. Most dads miss a soccer game. Scott missed the whole childhood. And the next twenty centuries. | Портал во времени, люлька уплывает; календарь «year 3990» |
 | 40 | And then, of course... Jean comes back from the dead. | Jean стоит в дверях, Scott роняет кружку |
 | 41 | Picture that dinner. Your ex who died. Your wife who's her clone. And you, in sunglasses, trying very hard not to make eye contact. | Неловкий ужин: две одинаковые рыжие напротив друг друга, Scott посередине |
+
+### TO BE FAIR... (поворот: он не святой — фанаты это знают и иначе напишут в комментариях)
+| # | Текст | Кадры |
+|---|---|---|
+| T1 | Now, to be fair... Scott is not completely innocent. | Scott с нимбом, нимб медленно сползает |
+| T2 | When Jean came back, he left his clone-wife to go back to her. Not great. | Scott на цыпочках уходит из дома с чемоданом; пометка «not great, Scott» |
+| T3 | And later, while married to Jean, he had an affair. With another telepath. In his head. | Scott сидит на диване с закрытыми глазами, над головой облачко мыслей с блондинкой в белом |
+| T4 | That's the most Scott way to cheat. No touching. All thinking. | Пометка крупно: «no touching. all thinking.» |
+| T5 | Also: cheating on a telepath is like robbing a bank while the security guard lives inside your head. | Jean за спиной Scott, скрестив руки; лампочка «BUSTED» |
 
 ### EVEN HOLLYWOOD
 | # | Текст | Кадры |
@@ -133,6 +159,8 @@
 | 48 | He lost the girl to a guy who calls him Slim. | Logan и Jean уезжают на его мотоцикле |
 | 49 | And he can't even take off his glasses to wipe away the tears. | Слеза течёт из-под визора, Scott держит салфетку |
 | 50 | But every morning, Scott still gets up, puts on the visor, and goes to save a world that likes Wolverine better. | Утро, Scott надевает визор у зеркала; за окном фанаты с плакатами Logan |
+| 50a | And years later, the internet finally took his side. "Cyclops was right" became a meme. They even printed it on T-shirts. | Футболки «CYCLOPS WAS RIGHT» на вешалке |
+| 50b | He still can't tell what colour they are. | Те же футболки через красную щель визора — все одного красного цвета |
 | 51 | So next time you see a guy wearing sunglasses indoors... be nice. He might be having a really hard life. | Человек в очках в кафе, ему улыбаются |
 | 52 | Which hero do you think has it worse? Tell me in the comments. Next time: why it sucks to be Wolverine. He says he's fine. He's not. | Logan в аэропорту, рамка пищит — тизер |
 
@@ -144,6 +172,8 @@
 - Logan: рост 5'3" в комиксах, зовёт Скотта «Slim». В фильме 2000 года уезжает на его мотоцикле.
 - В фильмах Jean целует Logan: «Люди Икс 2» и «Последняя битва».
 - Madelyne Pryor — клон Jean, создана Мистером Синистером. Их сын Nathan (Cable) заражён техноорганическим вирусом и отправлен на 2000 лет в будущее.
-- Jean возвращается после смерти.
+- Jean возвращается после смерти; Scott уходит от Madelyne к Jean.
+- Психическая измена: Scott и Emma Frost при живой жене Jean (комиксы New X-Men).
+- «Cyclops was right» — мем фанатов, есть официальные футболки Marvel.
 - Хью Джекман сыграл Россомаху почти в десяти фильмах, считая камео.
 - В «Последней битве» (2006) Циклоп погибает за кадром в начале фильма.
