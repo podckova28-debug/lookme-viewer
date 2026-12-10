@@ -1,6 +1,6 @@
 # The Entire History of GIN — пакет для загрузки на YouTube
 
-- Видео: `The_Entire_History_of_Gin_1080p.mp4` — **версия 2** (формат кетчупа): 1080p, 5:39, 85 МБ, −15 LUFS, мужской голос, фоновая музыка, кадр меняется каждые ~2,4 с, сухой юмор, сквозная шутка «счёт GIN : PARLIAMENT».
+- Видео (10.12, версия без поощрения пьянства, 5:41): `The_Entire_History_of_Gin_1080p.mp4` — **версия 2** (формат кетчупа): 1080p, 5:39, 85 МБ, −15 LUFS, мужской голос, фоновая музыка, кадр меняется каждые ~2,4 с, сухой юмор, сквозная шутка «счёт GIN : PARLIAMENT».
 - Обложка: `thumbnail_1280x720.jpg` («sold by a CAT» — бутылка GIN крупным планом, из-за неё выглядывает кот). Другие варианты — в `../thumbs/` и `thumbs/`.
 - Внутри ролика: отсылка к ролику про кофе (лондонские кофейни, ~1:50) и к абсенту; в конце — затравка на ром.
 
@@ -14,17 +14,17 @@ How did a Dutch medicine become the drink that nearly destroyed London, and then
 
 In this video:
 0:00 A penny's worth in St Giles
-0:34 A Dutch medicine and Dutch courage
-1:12 William of Orange and free distilling
-1:46 The Gin Craze
-2:23 The case that shocked London
-2:47 The Gin Act and the gin-selling cat
-3:32 Hogarth's Gin Lane
-4:09 London Dry, the gin and tonic and Navy Strength
-5:01 From the gutter to the cocktail bar
+0:35 A Dutch medicine and Dutch courage
+1:14 William of Orange and free distilling
+1:48 The Gin Craze
+2:25 The case that shocked London
+2:49 The Gin Act and the gin-selling cat
+3:34 Hogarth's Gin Lane
+4:11 London Dry, the gin and tonic and Navy Strength
+5:03 From the gutter to the cocktail bar
 
 Watch next: Coffee — the drink kings tried to ban (London's coffeehouses).
-Also on the channel: Absinthe — the drink that drove Paris mad? Rum — from trash to the drink of pirates and navies.
+Also on the channel: Absinthe — why the world banned it. Rum — from trash to the drink of pirates and navies.
 
 Sources: Jessica Warner, Craze: Gin and Debauchery in an Age of Reason (2002); Patrick Dillon, Gin: The Much-Lamented Death of Madam Geneva (2002); Richard Barnett, The Dedalus Book of Gin (2011); Proceedings of the Old Bailey (trial of Judith Defour, 1734); William Hogarth, Beer Street and Gin Lane (1751).
 
