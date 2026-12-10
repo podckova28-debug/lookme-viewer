@@ -2,3 +2,5 @@
 Local PIL edits (do not re-download these lines): 3 note 'nobody'; 15 'sue you'; 100 'lucky?'; 104 'furious' (PatrickHand, ink.py); arrows redrawn 25,35(+note moved),52,53,79; 91 tally redrawn = 28.
 Blue notes recoloured to black ink locally (scratchpad blackink.py) on frames: 2 5 8 16 17 27 32 38 41 42 43 48 52 55 59 62 65 67 68 69 70 73 75 76 81 83 84 91 97 99 103 104 107 108 109 111 114 116 117 118 119 120 121 122
 Split frames fNNNb (splits.py), urls in urls_b.txt; local notes: 9b 'uh-oh', 58b 'waiting'. Round 4: 30, 57, 97 (arrow redrawn locally to Chaloner), 103. Line 72 timeline labels erased locally; 25/35/52 arrows local.
+
+Round 5 local edits: 9b note 'uh-oh'; arrows redrawn 16b, 35b, 121b; notes+arrows drawn 70b 'secret notes', 123b 'run!'; 91 board seam softened.
