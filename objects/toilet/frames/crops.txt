@@ -1,0 +1,7 @@
+# local crop fixes (applied once after download): n x0 y0 x1 y1 scale
+105 960 430 1344 705 2.2
+# f105 also: white polygon (120,20)(700,20)(700,140)(480,212)(310,268)(285,300)(275,400)(230,400)(230,20) after crop
+106 1145 400 1335 635 2.6
+# f106 also: white rect 395 40 466 560 after crop
+# f106 also: white rect 460 40 510 145
+# f106 also: yellow pixels -> white in x440-500 y100-620; white rect 505 40 518 128

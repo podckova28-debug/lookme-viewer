@@ -176,6 +176,39 @@ P[8] = [
 NONOTE = {28,2,3,5,8,9,11,13,17,18,21,26,29,30,31,32,33,35,36,38,41,43,44,46,49,52,53,54,56,59,60,62,65,66,73,76,77,78,80,81,84,95,98,99,101,105,106,108,109,110,115,118,121}
 SHOTS = [(p, l, d, n) for p in range(9) for l, (d, n) in enumerate(P[p])]
 SHOTS = [(p, l, d, "" if k in NONOTE else n) for k, (p, l, d, n) in enumerate(SHOTS, 1)]
+# EXTRA: second frame for the 28 longest lines (shown for the second half of the line) -> frames 123..150, in this order
+NOFACE = "; still life, objects only: no people, no human faces, no hands"
+EXTRA = [
+ ((7, 6), "close-up of a single flat sheet of 1850s toilet paper with a man's name printed small and repeated in pale letters reading exactly 'J.C. GAYETTY'" + OBJ, "his name on every sheet"),
+ ((1, 3), "close-up of a small stone-lined drain channel running out from under a thick Stone Age dry-stone wall, a trickle of water in it" + OBJ, ""),
+ ((2, 10), "a small cute cartoon horned demon peeking out of a round hole in a white marble latrine bench, grinning mischievously" + NOFACE, "latrine demon"),
+ ((8, 3), "close-up of a toilet side control panel with many tiny buttons with simple icons, one button with a musical note glowing" + OBJ, "fake flush sound"),
+ ((1, 5), "close-up of a brick seat built into a mud-brick wall with a round clay pipe leading out through the wall" + OBJ, "brick toilet"),
+ ((6, 2), "a Georgian watchmaker's wooden workbench with a small curved S-shaped brass pipe lying among watch gears and tiny tools" + OBJ, "the bend"),
+ ((7, 13), "a cheerful cartoon toilet roll with a little golden halo above it and sparkles around it" + NOFACE, ""),
+ ((4, 1), "view looking straight down through a round hole in a wooden plank floor at a castle moat far below" + OBJ, "the hole"),
+ ((6, 10), "a Victorian gentleman in a frock coat and top hat, visible from the chest up, holding his nose with one hand, eyes watering", ""),
+ ((6, 12), "a big unrolled Victorian engineering plan of London with many branching blue sewer lines drawn on it and a pair of brass compasses lying on top" + OBJ, "1,100 miles"),
+ ((3, 7), "close-up of a scroll of classical Chinese writing with one big red brush-stroke X painted across its corner" + OBJ, ""),
+ ((3, 9), "a Ming palace servant in a blue robe, visible from the waist up, struggling to carry a tall teetering stack of paper sheets in both arms", ""),
+ ((8, 12), "a single small round green dried pea flying through the air toward a closed small window with tiny motion lines" + OBJ, "peas!"),
+ ((5, 1), "a framed portrait of Queen Elizabeth the First as a simple cartoon character, visible from the chest up, with a big white ruff, curly red hair and pearls, raising one eyebrow", "his godmother"),
+ ((6, 6), "close-up of one big old Victorian copper penny coin with a young queen's head in profile" + OBJ, "1 penny"),
+ ((1, 2), "a small lidded clay pot on a mud floor with a cloud of buzzing flies around it and green smell lines" + OBJ, ""),
+ ((8, 4), "a modern shopping trolley piled high with big packs of white toilet rolls" + OBJ, "per person!"),
+ ((5, 3), "an old Tudor book page with the handwritten word 'JAKES' circled in ink" + OBJ, "jakes = toilet"),
+ ((1, 8), "close-up of a painted Minoan clay jug tipping and pouring water into a stone drain hole" + OBJ, "flush!"),
+ ((2, 0), "cut-away drawing of a huge stone-arched sewer tunnel running under a Roman paved street, water flowing inside it" + OBJ, "still works"),
+ ((3, 1), "close-up of a few hand-sized smooth round pottery discs with painted Greek patterns" + OBJ, "pessoi"),
+ ((2, 13), "close-up of a gold Roman coin with an emperor's head on it, little sparkle lines and a small 'sniff' symbol beside it" + OBJ, ""),
+ ((4, 4), "a little clothes moth flying away in panic from a medieval wool robe on a hook, wavy green smell lines rising beside the robe" + OBJ, "bye, moths"),
+ ((8, 2), "a simple pit latrine: a small corrugated-metal hut with its door open showing a plain concrete slab with a hole" + OBJ, ""),
+ ((2, 1), "a private latrine seat in a rich Roman villa: a single marble seat under a painted wall with a small fresco of birds" + OBJ, "rich Romans"),
+ ((5, 2), "close-up of a brass valve with a lever on the bottom of a lead water cistern, water gushing down a pipe" + OBJ, "valve"),
+ ((7, 11), "close-up of a hand-cranked iron 19th-century machine punching a neat row of little holes across a strip of paper" + OBJ, "perforations"),
+ ((5, 0), "an inkpot and a quill on a desk surrounded by a pile of crumpled-up papers" + OBJ, ""),
+]
+SHOTS += [(p, l, d, n) for (p, l), d, n in EXTRA]
 def refs(i):
     d = SHOTS[i - 1][2]; return list(dict.fromkeys(v for k, v in REF.items() if k in d))
 def prompt(i):
@@ -198,4 +231,4 @@ if __name__ == "__main__":
     vo = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vo")
     for p in range(9):
         n = len([l for l in open(f"{vo}/p{p}.txt") if l.strip()]); assert n == len(P[p]), (p, n, len(P[p]))
-    print(len(SHOTS), "shots;", sum(1 for s in SHOTS if "stick-figure" in s[2]), "with you;", sum(1 for s in SHOTS if s[3]), "notes")
+    print(len(SHOTS), "shots (", len(EXTRA), "extra );", sum(1 for s in SHOTS if "stick-figure" in s[2]), "with you;", sum(1 for s in SHOTS if s[3]), "notes")
