@@ -70,7 +70,7 @@ P[3] = [
  (f"{AL} handing a hundred dollar bill to an astonished stick-figure waiter", "$100 tip"),
  (f"{AL} sitting at a desk surrounded by stick-figure reporters with notepads and flash cameras", "businessman"),
  (f"{AL} spreading his arms wide with a big grin, a speech bubble showing a beer mug", "giving the public what it wants"),
- ("a crowd of stick figures cheering and waving hats at a passing shiny black 1920s car", "fans"),
+ ("four stick figures in 1920s clothes cheering at a passing shiny black 1920s car, each with exactly two thin stick arms raised (one waves a hat in one hand), feet on the ground, well spaced, not overlapping", "fans"),
  ("a long queue of stick figures in 1930s coats outside a soup kitchen with a sign 'FREE SOUP, COFFEE AND DOUGHNUTS'", "soup kitchen"),
  ("a dark Chicago street at night with a newspaper on the pavement headlined 'ANOTHER GANG KILLING'; no people", "the dark side"),
 ]
@@ -87,16 +87,16 @@ P[4] = [
  ("a 1929 White House desk with a telephone and a note reading 'GET CAPONE'" + OBJ, "the President"),
 ]
 P[5] = [
- ("", ""),
- (f"two arrows on a map of the USA pointing from Washington to Chicago, one labelled 'AGENTS' and one labelled 'ACCOUNTANTS'" + OBJ, "2 teams"),
+ ("the three small picture frames on the wall: the soldier's helmet crossed out with a red X, the police badge in the middle under a bright spotlight with a big red question mark next to it, and the vault door"+OBJ, "myth #2"),
+ (f"a simple outline map of the USA with two red arrows from Washington to Chicago, one labelled 'AGENTS' and one labelled 'ACCOUNTANTS'; only the labels CHICAGO and WASHINGTON, no title, no dates, no other text, nothing else" + OBJ, "2 teams"),
  (f"{NESS} with four stick-figure agents in trench coats standing in a row with arms crossed", "the Untouchables"),
- (f"{NESS} swinging an axe at a big beer barrel that bursts with foam, a stick-figure photographer with a flash camera", "headlines"),
+ (f"{NESS} (a small badge pinned on his coat) swinging an axe with both hands at a big beer barrel that bursts with foam, a stick-figure photographer with a flash camera", "headlines"),
  (f"{AL} laughing in his office, feet on the desk", "still free"),
  (f"{YOU} and two other accountant stick figures with visors sitting at desks with adding machines", "you"),
  ("a Supreme Court document with the words 'ILLEGAL INCOME IS STILL INCOME' and a gavel" + OBJ, "1927"),
  ("two tax forms side by side: one labelled 'MURDER' crossed out, one labelled 'TAX FORM' circled in red" + OBJ, "the real question"),
  ("a blank, unsigned tax form with cobwebs on it" + OBJ, "he did not"),
- ("", ""),
+ ("an old bank safe-deposit drawer labelled 'EVIDENCE' holding the red notebook, open on a page where the name 'Al' is circled in red"+OBJ, "the notebook"),
 ]
 P[6] = [
  ("the outside of a 1931 federal courthouse with stone columns and a small crowd of five stick-figure reporters in hats holding notepads; small calendar 'OCTOBER 1931'", "the trial"),
@@ -127,17 +127,17 @@ P[8] = [
  ("a 1980s living room TV showing a concrete wall and the words 'LIVE', with a counter '30,000,000 VIEWERS'" + OBJ, "30 million"),
  (f"{YOU} next to two other stick figures in suits holding briefcases labelled 'IRS', waiting by the wall", "tax agents"),
  ("a stick-figure medical examiner in a white coat holding a clipboard, standing nervously by the concrete wall", "just in case"),
- ("a generic stick-figure 1980s TV host with a big moustache and a microphone in front of a concrete wall with a drill, sparks and dust; not resembling any real person", "2 hours"),
+ ("a generic stick-figure 1980s TV host with short neat flat-top hair, round glasses, no moustache and a microphone in front of a concrete wall with a drill, sparks and dust; not resembling any real person", "2 hours"),
  ("a hole in a concrete wall revealing a dusty empty room with dirt and two empty glass bottles" + OBJ, "dirt & bottles"),
  ("the steel vault door picture with a big red stamp 'EMPTY'" + OBJ, "myth #3"),
- ("the generic stick-figure 1980s TV host with a big moustache shrugging awkwardly and walking off stage, a 'LIVE' sign behind him", "failure"),
+ ("the generic stick-figure 1980s TV host with short flat-top hair, round glasses and no moustache shrugging awkwardly and walking off stage, a 'LIVE' sign behind him", "failure"),
  ("the three small picture frames on the wall: soldier's helmet, police badge and vault door, each crossed out with a red X" + OBJ, "3 things"),
  ("", ""),
- (f"{YOU} sitting at his desk with a pencil, the old notebook and a pair of handcuffs on the desk, smiling", "a bookkeeper"),
- (f"{YOU} giving a thumbs up to the viewer", "that's you"),
+ ("an old brass balance scale: on the heavy, lowered side one small yellow pencil, on the raised light side a 1920s tommy gun, a fedora and a pile of cash"+OBJ, "a bookkeeper"),
+ (f"{YOU} leaning back in his office chair with his feet up on a tall stack of ledgers, a pencil in his mouth like a cigar, grinning", "that's you"),
 ]
 
-REUSE = {53: 52, 60: 9, 69: 7, 99: 98}
+REUSE = {53: 52, 99: 98}
 REUSE.update({4: 5, 8: 6, 14: 10, 16: 13, 26: 25, 31: 30, 34: 35, 37: 36, 46: 45, 56: 55, 81: 80, 87: 88, 96: 95})   # cost rule: ~85 frames
 SHOTS = [(p, l, d, n) for p in range(9) for l, (d, n) in enumerate(P[p])]
 SHOTS = [(p, l, "" if i in REUSE else d, "" if i in REUSE else n) for i, (p, l, d, n) in enumerate(SHOTS, 1)]
