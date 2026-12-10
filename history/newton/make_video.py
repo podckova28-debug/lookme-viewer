@@ -25,13 +25,30 @@ for p in PARTS:
 audio.append(np.zeros(int(TAIL * SR), np.float32)); t += TAIL
 sf.write(f"{WORK}/narr_raw.wav", np.concatenate(audio), SR)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{WORK}/narr_raw.wav", "-af", f"atempo={SPEED},aresample=48000", f"{WORK}/narr.wav"], check=True)
+# extra frames inside long lines (splits.py): cut at the anchor word (word timestamps in nw_anchors.json)
+try:
+    from splits import S as SPL
+    ANC = {int(k): v for k, v in json.load(open("health_out/nw_anchors.json")).items()}
+except FileNotFoundError:
+    SPL, ANC = {}, {}
+cuts2 = []
+for a, k in cuts:
+    if k in SPL and ANC.get(k) is not None and os.path.exists(f"{D}/frames/f{k:03d}b.png"):
+        b = a + max(0.3, ANC[k] - 0.06)
+        cuts2 += [(a, f"{k}b"), (b, k)] if SPL[k][2] else [(a, k), (b, f"{k}b")]
+    else:
+        cuts2.append((a, k))
+cuts = cuts2
 total = t / SPEED; cuts = [(a / SPEED, k) for a, k in cuts]
 json.dump({"total": total, "cuts": cuts}, open(f"{WORK}/timeline.json", "w"))
+
+def fname(k):
+    return f"f{int(str(k)[:-1]):03d}b" if str(k).endswith("b") else f"f{k:03d}"
 
 def segment(i, k, n, fade=True):
     k = REUSE.get(k, k)   # merged shot: neighbouring line reuses this picture
     # animated version of this still (image-to-video, upscaled): prefer anim_up/, fall back to anim/
-    anim = next((f for f in (f"{D}/frames/anim_up/f{k:03d}.mp4", f"{D}/frames/anim/f{k:03d}.mp4") if os.path.exists(f)), None)
+    anim = next((f for f in (f"{D}/frames/anim_up/{fname(k)}.mp4", f"{D}/frames/anim/{fname(k)}.mp4") if os.path.exists(f)), None)
     if anim:
         fl = min(4, n // 4) if fade else 0
         # the clip must cover the whole shot (no frozen tail): a shorter clip is slowed down to fit, a longer one is cut
@@ -43,7 +60,7 @@ def segment(i, k, n, fade=True):
         dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", anim, "-vf", vf, "-an", "-frames:v", str(n),
                                 "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         # match colour/contrast to the still: per-channel mean and spread of the first frame -> the still's
-        st = Image.open(f"{D}/frames/f{k:03d}.png").convert("RGB"); sc = min(W / st.width, H / st.height)
+        st = Image.open(f"{D}/frames/{fname(k)}.png").convert("RGB"); sc = min(W / st.width, H / st.height)
         st = st.resize((round(st.width * sc), round(st.height * sc)), Image.LANCZOS)
         ref = Image.new("RGB", (W, H), "white"); ref.paste(st, ((W - st.width) // 2, (H - st.height) // 2))
         ref = np.asarray(ref, np.float32).reshape(-1, 3)
@@ -62,7 +79,7 @@ def segment(i, k, n, fade=True):
         dec.stdout.close(); dec.wait()
         pr.stdin.close(); pr.wait(); assert pr.returncode == 0
         return
-    im = Image.open(f"{D}/frames/f{k:03d}.png").convert("RGBA"); _bg = Image.new("RGBA", im.size, "white"); _bg.alpha_composite(im); im = _bg.convert("RGB")   # transparent PNGs -> white, never black
+    im = Image.open(f"{D}/frames/{fname(k)}.png").convert("RGBA"); _bg = Image.new("RGBA", im.size, "white"); _bg.alpha_composite(im); im = _bg.convert("RGB")   # transparent PNGs -> white, never black
     sc = min(2 * W / im.width, 2 * H / im.height); im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
     src = Image.new("RGB", (2 * W, 2 * H), "white"); src.paste(im, ((2 * W - im.width) // 2, (2 * H - im.height) // 2))
     out = f"{WORK}/seg/s{i:03d}.mp4"
