@@ -6,6 +6,7 @@
 import os
 STYLE = ("White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, warm sand and terracotta palette "
          "with aqua-blue water and sea-sponge yellow accents, playful humorous cartoon tone; cut out on white, lots of white space. "
+         "ONE consistent style for the whole film: flat 2D storybook illustration seen straight from the front or side with only gentle perspective (no isometric view, no 3D model or diorama look), the same medium-weight loose black ink outline everywhere; all people are simple cartoon characters with round faces, small dot eyes, a simple round nose and simple cartoon hands, never realistic or detailed faces. "
          "{ERA}: no modern objects, no smartphones, no plastic, no flags, no gore, no blood, no dead bodies, no excrement shown. ")
 ERA = {0: "Ancient Rome, about 100 AD", 1: "Prehistoric and Bronze Age", 2: "Ancient Rome, about 100 AD",
        3: "Ancient Greece and imperial China", 4: "Medieval Europe", 5: "Tudor England, 1590s", 6: "Georgian and Victorian London",
@@ -41,8 +42,8 @@ P[0] = [  # cold open, Ostia
  (f"{LAT} with a long row of cheerful Roman men in tunics and togas sitting side by side on the bench, all fully clothed, chatting and laughing", "strangers"),
  (f"{YOU(0)} sitting awkwardly on the marble bench of {LAT}, squeezed between two Roman men, knees together, both hands on his knees", "you"),
  (f"{ROM} sitting on the bench turning to {YOU(0)} sitting beside him, the man smiling and gesturing with one hand, 'you' looking embarrassed", "small talk"),
- (f"{YOU(0)} sitting on the bench and looking left and right with a puzzled face, a big question mark above his head", "toilet paper?"),
- ("an empty stone wall niche with a cobweb in it; no people" + OBJ, "nothing"),
+ (f"{YOU(0)} sitting on the bench and looking left and right with a puzzled face, a big question mark above his head; nothing else on the bench, no sponge, no stick, no paper", "toilet paper?"),
+ ("only one empty arched stone wall niche with a cobweb in it and nothing inside it; nothing else in the picture" + OBJ, "nothing"),
  (f"{SPONGE}, drawn big in the centre, with little sparkle lines" + OBJ, "a sponge"),
  (f"{SPONGE} standing upright in a wooden bucket of water with a few salt crystals scattered beside it" + OBJ, "salt water"),
  (f"{YOU(0)} staring in horror at {SPONGE} that a smiling Roman man is politely offering him", "shared"),
@@ -51,7 +52,7 @@ P[0] = [  # cold open, Ostia
 ]
 P[1] = [
  ("a big old leather-bound book open at its first page with a tiny drawing of a cave" + OBJ, "the beginning"),
- ("a wide prehistoric landscape with grass, bushes and a lonely tree, no buildings; no people", "outside"),
+ ("a wide empty prehistoric landscape with grass, bushes and a lonely tree, no buildings; absolutely no people and no animals", "outside"),
  ("a small Neolithic village of round huts, smoke rising from the roofs, a little trail of flies hovering over one spot; no people", "towns"),
  ("a Neolithic stone house half sunk into the ground at Skara Brae, Orkney, with a stone-lined drain channel running out of the wall; no people", "Skara Brae, ~3000 BC"),
  ("a small Stone Age stone cell in a wall with a drain opening at its base, an archaeologist's brush and trowel lying beside it" + OBJ, "first toilet?"),
@@ -171,7 +172,10 @@ P[8] = [
  (f"{YOU(8)} holding {SPONGE} at arm's length with a doubtful face, a speech bubble with a question mark", "would you?"),
  ("an 1800s English street at dawn with a woman in a shawl and a cap blowing a pea shooter at an upstairs window", "next time"),
 ]
-SHOTS = [(p, l, d.replace("{SPONGE}", SPONGE), n) for p in range(9) for l, (d, n) in enumerate(P[p])]
+# frames without a note (keeps notes on ~60 % of frames; punchlines and self-explaining objects stay clean)
+NONOTE = {28,2,3,5,8,9,11,13,17,18,21,26,29,30,31,32,33,35,36,38,41,43,44,46,49,52,53,54,56,59,60,62,65,66,73,76,77,78,80,81,84,95,98,99,101,105,106,108,109,110,115,118,121}
+SHOTS = [(p, l, d, n) for p in range(9) for l, (d, n) in enumerate(P[p])]
+SHOTS = [(p, l, d, "" if k in NONOTE else n) for k, (p, l, d, n) in enumerate(SHOTS, 1)]
 def refs(i):
     d = SHOTS[i - 1][2]; return list(dict.fromkeys(v for k, v in REF.items() if k in d))
 def prompt(i):
