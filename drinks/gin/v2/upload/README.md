@@ -8,12 +8,12 @@
 The Entire History of GIN (The Drink That Nearly Destroyed London)
 
 ## Описание
-London, 1736. Over a cellar door in St Giles hangs a sign: drunk for a penny, dead drunk for twopence, clean straw for nothing. One house in four on this street sells the same drink. Parliament will try to stop it again and again. And yet today, gin is the drink of garden parties and royalty.
+London, 1736. Over a cellar door in St Giles hangs a sign: gin for a penny, and clean straw for nothing. One house in four on this street sells the same drink. Parliament will try to stop it again and again. And yet today, gin is the drink of garden parties and royalty.
 
 How did a Dutch medicine become the drink that nearly destroyed London, and then the gin and tonic? This is the whole story: juniper doctors and "Dutch courage", William of Orange and the free-for-all of distilling, the Gin Craze and Mother's Ruin, the case that shocked the city, the Gin Act that only two people obeyed, the cat that sold gin through a window, Hogarth's Gin Lane, London Dry, quinine and the gin and tonic, Navy Strength, bathtub gin and the cocktail age.
 
 In this video:
-0:00 Drunk for a penny
+0:00 A penny's worth in St Giles
 0:34 A Dutch medicine and Dutch courage
 1:12 William of Orange and free distilling
 1:46 The Gin Craze
@@ -38,4 +38,4 @@ gin, history of gin, gin history, gin craze, mother's ruin, gin lane, hogarth, l
 - Аудитория: не для детей (алкоголь). Возрастное ограничение не нужно: история напитка без пропаганды; дело Джудит Дефур (1734) рассказано без подробностей, насилие не показано.
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
 - Конечная заставка: подписка + ролик про ром (на него ведёт концовка) или кофе.
-- Закреплённый комментарий: «Would you have drunk a penny's worth in Gin Lane? Next: rum, the drink that started as trash and ended up ruling the navy and the pirates.»
+- Закреплённый комментарий: «Would you have survived a year in Gin Lane? Next: rum, the drink that started as trash and ended up ruling the navy and the pirates.»
