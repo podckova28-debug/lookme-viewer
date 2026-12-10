@@ -32,8 +32,11 @@ try:
 except FileNotFoundError:
     SPL, ANC = {}, {}
 cuts2 = []
-for a, k in cuts:
-    if k in SPL and ANC.get(k) is not None and os.path.exists(f"{D}/frames/f{k:03d}b.png"):
+ends = [c[0] for c in cuts[1:]] + [t]
+MIN_PART = 1.4 * SPEED   # user: no picture may flash for a split second -> skip a split that leaves a part shorter than ~1.4 s
+for (a, k), e in zip(cuts, ends):
+    if k in SPL and ANC.get(k) is not None and os.path.exists(f"{D}/frames/f{k:03d}b.png") \
+            and ANC[k] - 0.06 >= MIN_PART and e - (a + ANC[k] - 0.06) >= MIN_PART:
         b = a + max(0.3, ANC[k] - 0.06)
         cuts2 += [(a, f"{k}b"), (b, k)] if SPL[k][2] else [(a, k), (b, f"{k}b")]
     else:

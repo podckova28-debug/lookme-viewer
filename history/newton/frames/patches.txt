@@ -5,3 +5,4 @@ Split frames fNNNb (splits.py), urls in urls_b.txt; local notes: 9b 'uh-oh', 58b
 
 Round 5 local edits: 9b note 'uh-oh'; arrows redrawn 16b, 35b, 121b; notes+arrows drawn 70b 'secret notes', 123b 'run!'; 91 board seam softened.
 100: hip hand redrawn locally as round white hand (497,401) r17
+100: regenerated arms (17feeff8); hip hand redrawn round locally; hand on bag removed locally (bag texture patch)
