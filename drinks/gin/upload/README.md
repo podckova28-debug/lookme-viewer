@@ -39,3 +39,6 @@ gin, history of gin, gin history, gin craze, mother's ruin, gin lane, hogarth, l
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
 - Конечная заставка: подписка + ролик про ром (на него ведёт концовка) или кофе.
 - Закреплённый комментарий: «Would you have drunk a penny's worth in Gin Lane? Next: rum, the drink that started as trash and ended up ruling the navy and the pirates.»
+
+- При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
+- Ограничение по возрасту: «Нет».

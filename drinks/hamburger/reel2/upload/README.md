@@ -30,3 +30,6 @@ Would you try a burger with coffee in it? ☕🍔 And who do YOU think invented 
 
 ## Настройки
 - Раскрытие ИИ: ДА (YouTube: Altered or synthetic content; Instagram: «AI info»).
+
+- При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
+- Ограничение по возрасту: «Нет».

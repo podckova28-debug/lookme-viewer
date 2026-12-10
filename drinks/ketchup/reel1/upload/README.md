@@ -25,3 +25,6 @@ Pinned comment: Which one would you try: mushroom, walnut or beer ketchup?
 
 ## Tags (YouTube Studio → Tags)
 ketchup, history of ketchup, ketchup history, ketchup origin, fish sauce, mushroom ketchup, walnut ketchup, tomato pills, food history, food facts, fun facts, history facts, did you know, weird history, tomato ketchup, shorts
+
+- При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
+- Ограничение по возрасту: «Нет».

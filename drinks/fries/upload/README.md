@@ -38,3 +38,6 @@ french fries, history of french fries, are french fries french, who invented fre
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
 - Конечная заставка: подписка + ролик про гамбургер.
 - Закреплённый комментарий: «France or Belgium — who gets the fries? And would you eat them with ketchup or mayo?»
+
+- При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
+- Ограничение по возрасту: «Нет».

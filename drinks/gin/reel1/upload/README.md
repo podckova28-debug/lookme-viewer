@@ -24,3 +24,6 @@ Would you have whispered? 👇
 Settings: "AI info" label = ON. Cover = cover_reel.jpg.
 
 Pinned comment: What would you call your secret gin: Ladies' Delight or Cuckold's Comfort? 😼
+
+- При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
+- Ограничение по возрасту: «Нет».

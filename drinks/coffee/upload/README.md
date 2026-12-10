@@ -39,3 +39,6 @@ coffee, history of coffee, coffee history, coffee facts, origin of coffee, coffe
 - Тема рабства на плантациях подана прямо и без подробностей насилия.
 - Конечная заставка: подписка + ролик про абсент.
 - Закреплённый комментарий: «Would you have risked the Sultan's sword for a cup of coffee? Next up: gin, the drink that nearly destroyed London.»
+
+- При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
+- Ограничение по возрасту: «Нет».

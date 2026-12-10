@@ -38,3 +38,6 @@ hamburger, history of the hamburger, hamburger history, who invented the hamburg
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
 - Конечная заставка: подписка + ролик про кетчуп.
 - Закреплённый комментарий: «Which inventor gets your vote: Charlie, the Menches brothers, Old Dave, Oscar or Louis? Next food episode: the fries.»
+
+- При загрузке: «Аудитория» → «Нет, это видео не для детей»; «Ограничение по возрасту (расширенные)» → «Нет». Если YouTube сам поставил 18+ — обжаловать в «Контент» → колонка «Ограничения».
+- Ограничение по возрасту: «Нет».
