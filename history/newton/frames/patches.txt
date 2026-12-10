@@ -1,1 +1,2 @@
 92: note 'William Chaloner' (box 140,40,585,300) pasted from previous f092 onto fix 0249fbb9; do not re-download line 92
+Local PIL edits (do not re-download these lines): 3 note 'nobody'; 15 'sue you'; 100 'lucky?'; 104 'furious' (PatrickHand, ink.py); arrows redrawn 25,35(+note moved),52,53,79; 91 tally redrawn = 28.
