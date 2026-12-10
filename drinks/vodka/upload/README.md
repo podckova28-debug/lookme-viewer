@@ -2,14 +2,14 @@
 
 - Видео: `The_ENTIRE_History_of_Vodka_1080p.mp4` — 1080p, 6:34, 90 МБ, −15,2 LUFS, тот же голос, фоновая музыка.
 - Стиль как у рома и медовухи: приглушённая акварель, много белого, все люди — стикмены с костюмными деталями; 195 кадров (смена ≈ раз в 2 с).
-- Сквозные шутки: табло POLAND : RUSSIA со стикменом-судьёй; кубок «Большой Орёл» (опоздал — пей); «no colour, no smell, no taste»; 7-килограммовая чугунная медаль Петра; «ты» вечно опаздываешь.
+- Сквозные шутки: табло POLAND : RUSSIA со стикменом-судьёй; кубок «Большой Орёл» (штраф за опоздание, которого все боятся); «no colour, no smell, no taste»; 7-килограммовая чугунная медаль Петра; «ты» вечно опаздываешь.
 - Обложка: `thumbnail_1280x720.jpg` («it paid for an EMPIRE» — бутылка VODKA в короне, крупный план). Другие варианты — в `../thumbs/`.
 
 ## Название
 The Entire History of VODKA (The Drink That Bought a Navy)
 
 ## Описание
-You're a guest at Peter the Great's court, it's 1722, and you're late. A servant hands you the Great Eagle — a giant goblet of vodka. You have to drink all of it.
+You're a guest at Peter the Great's court, it's 1722, and you're late. A servant walks up with the Great Eagle — a giant silver goblet — and suddenly every other guest is very glad they arrived on time.
 
 Vodka has no colour, almost no smell and almost no taste. And yet it paid for an empire, sank a tsar's budget, crossed the ocean in a refugee's suitcase, and once even bought a navy. So who invented it — Poland or Russia?
 
@@ -32,10 +32,14 @@ Sources: Sandomierz court records (1405); W. Pokhlebkin, "A History of Vodka"; D
 #vodka #history #russia
 
 ## Теги
-vodka, history of vodka, vodka history, who invented vodka, poland vs russia, peter the great, great eagle goblet, smirnoff history, moscow mule, pepsi navy, pepsi soviet submarines, gorbachev anti alcohol, mendeleev vodka myth, russian history, history of alcohol, drink history, animated history, history explained
+vodka, history of vodka, vodka history, who invented vodka, poland vs russia, peter the great, great eagle goblet, polish vodka, smirnoff history, moscow mule, pepsi navy, pepsi soviet submarines, gorbachev anti alcohol, mendeleev vodka myth, russian history, history of alcohol, drink history, animated history, history explained
 
 ## Закреплённый комментарий
-Would you drink the Great Eagle in one go? 🥃 And who gets the point — Poland or Russia?
+Who gets the final point — Poland or Russia? 🇵🇱🇷🇺 Vote in the comments.
+
+## Защита от 18+ (10.12)
+- Убраны сцены и фразы, которые YouTube считает поощрением пьянства: «выпей залпом», герой без сознания, правило «get very, very drunk», вопрос «Would you drink it in one go?». Кубок остаётся как исторический штраф без самого питья.
+- Финальный вопрос зрителям: кто получает последнее очко — Польша или Россия.
 
 ## Настройки
 - Категория: Education (Образование).
