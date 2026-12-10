@@ -81,10 +81,12 @@ def load_still(path):
 if os.environ.get('DRY'):
     card_frame(13, 1.0).save(f'{WORK}/card_preview.png'); print('total', round(total, 1), 'events', len(ev)); raise SystemExit
 acc, segs = 0, []
+ONLY = {int(s) for s in os.environ.get("ONLY", "").split(",") if s}
 for i, (st, kind, x) in enumerate(ev):
     en = ev[i + 1][0] if i + 1 < len(ev) else total
     n = round(en * FPS) - acc; acc += n
     out = f"{WORK}/seg/s{i:03d}.mp4"; segs.append(out)
+    if ONLY and i not in ONLY and os.path.exists(out): continue   # ONLY=4,17 re-renders just those segments
     pr = ff_writer(out); fl = 3
     src = load_still(x) if kind == "img" else None
     for f in range(n):
