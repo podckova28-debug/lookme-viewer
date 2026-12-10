@@ -16,6 +16,8 @@ NOTE = {
     49: " His gloves are normal and solid, nothing dripping or melting.",
     73: " The woman under the table has exactly two arms and two hands, both clearly hers.",
     98: " Both of his hands are in yellow gloves.",
+    59: " Each dancer has exactly two arms; each dancer has both arms raised high above the head, and no other arms or hands near them.",
+    53: " The hero and the bride stand side by side facing the priest, NOT holding hands: the bride holds a small bouquet with both hands, the hero's arms hang at his sides.",
     125: " Every person's hands are clearly drawn with five fingers.",
 }
 out = []
