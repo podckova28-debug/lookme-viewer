@@ -6,3 +6,5 @@
 6 c37b8d5d-9007-4ee5-8fba-1d7c6ac69fbe (same)
 7 180a8487-179e-4277-a2ac-54f9b5d48432 (Joan-stickman style, tape)
 8 2ca7a8f4-9bb8-4b5b-b7e9-5394ac3438a8 (same)
+9 9cc03cd8-f2d9-491f-85f4-e1073997c2f5 (t8 with clean tape numbers)
+10 fe9080ea-6388-42af-82c9-3afccd38d7f4 (t9 with fixed number, no chest tag)
