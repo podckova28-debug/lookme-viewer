@@ -3,7 +3,7 @@
 - Видео: `The_ENTIRE_History_of_Vodka_1080p.mp4` — 1080p, 6:34, 90 МБ, −15,2 LUFS, тот же голос, фоновая музыка.
 - Стиль как у рома и медовухи: приглушённая акварель, много белого, все люди — стикмены с костюмными деталями; 195 кадров (смена ≈ раз в 2 с).
 - Сквозные шутки: табло POLAND : RUSSIA со стикменом-судьёй; кубок «Большой Орёл» (опоздал — пей); «no colour, no smell, no taste»; 7-килограммовая чугунная медаль Петра; «ты» вечно опаздываешь.
-- Обложка: `thumbnail_1280x720.jpg` — выбрать из `../thumbs/` (1 «vodka bought a NAVY», 2 «the tsar's PUNISHMENT», 3 «it paid for an EMPIRE»).
+- Обложка: `thumbnail_1280x720.jpg` («it paid for an EMPIRE» — бутылка VODKA в короне, крупный план). Другие варианты — в `../thumbs/`.
 
 ## Название
 The Entire History of VODKA (The Drink That Bought a Navy)
