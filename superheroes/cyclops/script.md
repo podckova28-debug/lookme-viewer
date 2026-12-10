@@ -1,8 +1,8 @@
 # Why It Sucks to Be Cyclops — пилот рубрики «Why It Sucks to Be…» (v2, 10.12.2026)
 
 **Название ролика:** «Why It Sucks to Be Cyclops». Запасное — «Cyclops Is Just Superman's Demo Version».
-**Длина:** ~6,5 мин (≈ 1 000 слов).
-**Кадры:** ≈ 115, 2 кадра на реплику, смена каждые ~3 секунды. Это ≈ 28 кредитов.
+**Длина:** ~7 мин (≈ 1 100 слов).
+**Кадры:** ≈ 125, 2 кадра на реплику, смена каждые ~3 секунды. Это ≈ 28 кредитов.
 
 ## Тон (главное отличие от наших документальных каналов)
 - Это не документалка, а **история неудачника, рассказанная другом**: сочувственно, с подколками, как в стендапе.
@@ -60,6 +60,15 @@
 | 11 | You can't look anyone in the eye. Not in a shy way. In a legally dangerous way. | Scott смотрит в стену, за ним очередь людей; пометка «safe zone» |
 | 11a | And the visor doesn't help. It's one thin red stripe. Scott sees the whole world through a mail slot. | Вид глазами Scott: мир через узкую красную щель, как через прорезь почтового ящика |
 | 11b | Imagine watching a sunset, a football game and your crush... all through a letterbox. | Три мини-кадра через ту же щель: закат, мяч, девушка (видна только полоска) |
+
+### DAILY LIFE (немного «плоских» шуток из v1)
+| # | Текст | Кадры |
+|---|---|---|
+| D1 | And everyday life? Forget it. Everyone calls it a laser, but it's not even hot. It's pure force. His eyes basically punch things. | Из визора вылетает огромный кулак-луч |
+| D2 | So he can't even make toast. He looks at the toast, and the toast goes through the wall. | Кадр `refs/hero_A_toast.png` / дыра в стене в форме тоста |
+| D3 | At this point, wouldn't it be easier to just buy a laser cannon? One you can put down. One with a safety. One that doesn't follow you into the shower. | Scott у витрины с пушкой; потом Scott в душевой шапочке и визоре |
+| D4 | A sneeze isn't a sneeze for Scott. It's a demolition. | Дом без второго этажа, Scott с салфеткой; пометка «bless you» |
+| D5 | And the eye doctor? Absolutely not. | Окулист: «read the bottom line», вместо таблицы дыра |
 
 ### THE GOOD STUDENT
 | # | Текст | Кадры |
