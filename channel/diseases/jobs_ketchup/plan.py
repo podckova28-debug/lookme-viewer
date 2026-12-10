@@ -96,7 +96,7 @@ L = [
  ('j06',N,"The only real cure was to cut out the jaw. Without that, the infection could spread, and kill you.", DOC+"holding up a pair of old surgical pliers with a nervous smile, a small tray of instruments beside him", '', ''),
  ('j07',N,"In eighteen eighty eight, the matchgirls went on strike, and won. White phosphorus was banned in Britain in nineteen ten.", "a small crowd of stick-figure women with red hair bows marching with a blank banner and raised fists, cheering; small figures only", '1888', 'the crowd'),
  # ---- k: #1 radium jaw ----
- ('k01',N,"Number one. Radium jaw.", RANK(1, 'RADIUM JAW', 'radium girls'), '', ''),
+ ('k01',N,"Number one. The radium jaw.", RANK(1, 'RADIUM JAW', 'radium girls'), '', ''),
  ('k02',N,"Back to the glowing paint. Nineteen twenty. Radium is the miracle of the age. They even sell it in toothpaste and health drinks.", "an old shop shelf with a tube of toothpaste, a bottle of tonic water and a jar of face cream, all glowing soft green; objects only, no letters", '', ''),
  ('k03',N,"Your job: paint glowing numbers on watch dials. For a fine tip, you shape the brush between your lips. Lip, dip, paint. Hundreds of times a day.", GIRL+"putting a tiny paintbrush to her lips, then dipping it into a little jar of glowing green paint, a watch dial in front of her", 'lip, dip, paint', 'the brush'),
  ('k04',N,"Your boss says radium is perfectly safe. You and your friends even paint your nails and teeth, to glow at parties.", BOSS+"with a thumbs up, next to " + GIRL + "smiling with glowing green teeth and glowing fingernails, a little party streamer above", 'perfectly safe!', 'the boss'),

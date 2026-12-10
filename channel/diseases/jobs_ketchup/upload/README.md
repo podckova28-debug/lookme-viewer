@@ -1,6 +1,6 @@
 # What Dying From Every Job Disease Felt Like — пакет для загрузки
 
-- Видео: `jobs_1080p.mp4` (1920×1080).
+- Видео: `jobs_1080p.mp4` (1920×1080, 7:04).
 - Обложка: `thumbnail_1280x720.jpg` («EVERY job disease», 10 рабочих с симптомами). Для «Тест и сравнение»: `../thumbs/many_2_1280x720.jpg` («EVERY deadly job»).
 - Раскрытие ИИ (Altered or synthetic content) = ДА.
 
@@ -21,7 +21,18 @@ Your Job Is Killing You (1800s Edition)
 For most of history, your job didn't just pay the bills — it found its own special way to kill you. Some jobs even got diseases named after them. From weaver's bottom to the Radium Girls, here are ten job diseases ranked from mildly embarrassing to the absolute worst: what you did all day, how it got inside your body, what it did there, and what finally changed. And every time, the boss said it was perfectly safe.
 
 CHAPTERS
-{CHAPTERS}
+0:00 Your job glows in the dark
+0:29 #10 Weaver's bottom
+0:58 #9 Monday fever (metal fume fever)
+1:28 #8 Mad hatter disease (mercury)
+2:06 #7 The bends (Brooklyn Bridge)
+2:51 #6 Wool-sorter's disease (anthrax)
+3:32 #5 Grinder's asthma (silicosis)
+4:10 #4 Black lung
+4:46 #3 Chimney sweep's cancer
+5:26 #2 Phossy jaw (the match girls)
+6:01 #1 Radium jaw (the Radium Girls)
+6:51 The workers who fought back
 
 Watch next: What Dying From Every Sailor's Disease Felt Like — on the channel.
 

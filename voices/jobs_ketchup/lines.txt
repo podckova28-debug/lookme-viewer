@@ -65,7 +65,7 @@ j04|NARRATOR|First, a toothache. Then your gums swell, and the jawbone itself st
 j05|NARRATOR|It smells terrible. And the dying bone could glow a faint greenish white in the dark.
 j06|NARRATOR|The only real cure was to cut out the jaw. Without that, the infection could spread, and kill you.
 j07|NARRATOR|In eighteen eighty eight, the matchgirls went on strike, and won. White phosphorus was banned in Britain in nineteen ten.
-k01|NARRATOR|Number one. Radium jaw.
+k01|NARRATOR|Number one. The radium jaw.
 k02|NARRATOR|Back to the glowing paint. Nineteen twenty. Radium is the miracle of the age. They even sell it in toothpaste and health drinks.
 k03|NARRATOR|Your job: paint glowing numbers on watch dials. For a fine tip, you shape the brush between your lips. Lip, dip, paint. Hundreds of times a day.
 k04|NARRATOR|Your boss says radium is perfectly safe. You and your friends even paint your nails and teeth, to glow at parties.
