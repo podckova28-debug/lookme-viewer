@@ -79,7 +79,11 @@ if a.stage == "video":
     whole = {}   # cut keys that are a whole narration line (may be short: 'He works.')
     for i in range(len(cuts) - 1):
         st, k = cuts[i]; d = cuts[i + 1][0] - st
-        split_part = str(k).endswith("b") or (int(str(k).rstrip("b")) in SPL and any(str(c[1]) == f"{int(str(k).rstrip('b'))}b" for c in cuts))
+        if str(k).startswith("card"): split_part = False
+        elif COMIC:   # a mid-line frame (frac>0), or the frame whose line is split by the next cut
+            nk = cuts[i + 1][1]
+            split_part = SH[int(k) - 1][2] > 0 or (nk is not None and not str(nk).startswith("card") and SH[int(nk) - 1][2] > 0)
+        else: split_part = str(k).endswith("b") or (int(str(k).rstrip("b")) in SPL and any(str(c[1]) == f"{int(str(k).rstrip('b'))}b" for c in cuts))
         if d < 0.5: fails.append(f"cut {i} ({k}): {d:.2f}s - flashes for a split second")
         elif split_part and d < 1.4: fails.append(f"cut {i} ({k}): part of a split line lasts {d:.2f}s (<1.4s) - drop that split")
     def probe(entries, f): return subprocess.run(["ffprobe", "-v", "error", "-show_entries", entries, "-of", "json", f], capture_output=True, text=True).stdout
@@ -97,12 +101,18 @@ if a.stage == "video":
                               "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
         if len(raw) != 480 * 270 * 3: fails.append(f"cut {i}: could not read frame"); continue
         v = np.frombuffer(raw, np.uint8).reshape(270, 480, 3).astype(float)
+        if str(k).startswith("card"): continue   # chapter title cards are built from a frame + title text
         n = f"f{int(str(k)[:-1]):03d}b" if str(k).endswith("b") else f"f{int(k):03d}"
-        im = Image.open(os.path.join(FR, n + ".png")).convert("RGB"); sc = min(1920 / im.width, 1080 / im.height)
-        im = im.resize((round(im.width * sc), round(im.height * sc))); can = Image.new("RGB", (1920, 1080), "white")
-        can.paste(im, ((1920 - im.width) // 2, (1080 - im.height) // 2))
+        im = Image.open(os.path.join(FR, n + ".png")).convert("RGB")
+        if COMIC:   # full-bleed: cover + centre crop (captions add a little difference)
+            sc = max(1920 / im.width, 1080 / im.height); im = im.resize((round(im.width * sc), round(im.height * sc)))
+            can = im.crop(((im.width - 1920) // 2, (im.height - 1080) // 2, (im.width - 1920) // 2 + 1920, (im.height - 1080) // 2 + 1080))
+        else:
+            sc = min(1920 / im.width, 1080 / im.height)
+            im = im.resize((round(im.width * sc), round(im.height * sc))); can = Image.new("RGB", (1920, 1080), "white")
+            can.paste(im, ((1920 - im.width) // 2, (1080 - im.height) // 2))
         diff = np.abs(v - np.asarray(can.resize((480, 270))).astype(float)).mean()
-        if diff > 12: fails.append(f"cut {i} ({k}) at {m:.1f}s does not match {n}.png (diff {diff:.1f})")
+        if diff > (18 if COMIC else 12): fails.append(f"cut {i} ({k}) at {m:.1f}s does not match {n}.png (diff {diff:.1f})")
 
 for w in warns: print("WARN", w)
 for f in fails: print("FAIL", f)
