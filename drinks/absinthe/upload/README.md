@@ -1,7 +1,7 @@
 # The ENTIRE History of Absinthe — пакет для загрузки на YouTube
 
-- Видео: `The_ENTIRE_History_of_Absinthe_1080p.mp4` — 1080p, 6:38, мужской голос (как у рома), фоновая музыка, медленный наезд/отъезд на каждом кадре.
-- Обложка: `thumbnail_1280x720.jpg` (вариант 2: «the drink that drove Paris MAD?»). Другие варианты — в `../thumbs/`.
+- Видео (11.12, переозвучено целиком, без ритуала приготовления и пьяных гэгов): `The_ENTIRE_History_of_Absinthe_1080p.mp4` — 1080p, 6:28, 86 МБ, −15,3 LUFS.
+- Обложка: `thumbnail_1280x720.jpg` («BANNED for 95 YEARS» — бутылка ABSINTHE крупным планом со штампом BANNED). Вариант 2 — `../thumbs/new_2_1280x720.jpg`.
 
 ## Название
 The Entire History of ABSINTHE (Why the World Banned It)
@@ -13,14 +13,14 @@ So what was really in that glass? This is the whole story: a Swiss herbal medici
 
 In this video:
 0:00 The green hour
-0:39 A medicine from the mountains
+0:40 A medicine from the mountains
 1:22 Soldiers and the cloudy glass
-2:06 The bug that made absinthe king
-3:03 The green fairy
-3:46 Absinthism
-4:34 The absinthe murders and the bans
-5:17 Pastis and La Bleue
-5:51 The comeback
+2:04 The bug that made absinthe king
+2:58 The green fairy
+3:37 Absinthism
+4:23 The absinthe murders and the bans
+5:07 Pastis and La Bleue
+5:40 The comeback
 
 Next episode: Coffee — the drink that kings and sultans tried to ban.
 
