@@ -1,6 +1,6 @@
 # The ENTIRE History of Absinthe — пакет для загрузки на YouTube
 
-- Видео (11.12, переозвучено целиком, без ритуала приготовления и пьяных гэгов): `The_ENTIRE_History_of_Absinthe_1080p.mp4` — 1080p, 6:28, 86 МБ, −15,3 LUFS.
+- Видео (11.12, переозвучено целиком, без ритуала приготовления и пьяных гэгов): `The_ENTIRE_History_of_Absinthe_1080p.mp4` — 1080p, 6:28, без обрезки краёв зумом, −15,3 LUFS.
 - Обложка: `thumbnail_1280x720.jpg` («BANNED for 95 YEARS» — бутылка ABSINTHE крупным планом со штампом BANNED). Вариант 2 — `../thumbs/new_2_1280x720.jpg`.
 
 ## Название
