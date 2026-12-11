@@ -148,6 +148,38 @@ S = [
  ("c09",23,0,f"{BB} standing on the deck in smoke, watching a merchant ship lower its flag"),
  ("c09",24,0,f"{BB} as a silhouette in the smoke at the bow of his ship, a black flag above him, sunset"),
 ]
+
+# G3 review fixes: frame number -> corrected description (the original stays in S above for history)
+HG = "Benjamin Hornigold (stocky pirate captain of about 40, short grey hair, grey stubble, faded brown coat, no black beard, no hat)"
+FIXES = {
+ 44: f"{YT} at the helm of a sloop sailing out of Nassau harbour at dawn with a cheering crew, a plain black flag on the mast, the ruined fort with no flag",
+ 45: "a rough pirate sloop meeting an elegant freshly painted sloop on a calm sea, no flags on either ship, both crews in plain shirts and sailor clothes looking at each other",
+ 48: f"{SB} paying a shipbuilder in a plain shirt and knitted cap a bag of coins at a Barbados dock, a new single-masted sloop with the name 'REVENGE' painted on its stern, no flags",
+ 50: "a small single-masted sloop with torn sails escaping from a big dark Spanish warship in the distance, cannon smoke, no flags anywhere, no bodies",
+ 51: f"{SB} with a bandaged arm sitting on a barrel on the deck of his sloop, sulking, while three of his sailors wave with relief at an approaching pirate sloop",
+ 53: f"{SB} strolling on the deck of a ship in a loose emerald green silk dressing gown and soft slippers, reading a book, pirates working around him",
+ 55: "a pirate sloop chasing a big three-masted merchant ship near a green volcanic island, Martinique, no flags on the big ship",
+ 56: "a large three-masted merchant ship named La Concorde at sea, seen from a distance, no flags, no people visible on deck",
+ 57: "a small pirate sloop and a big three-masted ship anchored off a small green island, small boats rowing toward the beach, seen from far away, no flags",
+ 58: "pirates hoisting a heavy cannon in the air with ropes and pulleys onto the deck of a big ship, rows of gun ports, ropes clearly separate from the men",
+ 60: f"{YT} standing alone at the high bow of a large three-masted ship, looking at the horizon",
+ 61: "merchant sailors whispering to each other on a wooden dock, pointing at a big dark ship with black sails on the horizon, no flags anywhere",
+ 64: f"{BB} lighting slow-burning fuses tucked under his black tricorn hat with a glowing slow-match cord, grey smoke curling around his face, plain sky",
+ 65: f"{BB} on deck, three-quarter view, his leather sling across his chest carrying six flintlock pistols in three pairs, one hand resting on a pistol grip",
+ 67: f"{BB} smiling slightly and calmly, grey smoke from the fuses under his hat curling around his face",
+ 68: "a merchant captain in a brown coat with no hat lowering his ship's red flag while pirates climb aboard peacefully, nobody fighting",
+ 70: "several merchant ships with no flags and slack sails, pirates rowing toward them in small boats",
+ 72: "a fleet of four pirate ships with white sails and black flags approaching a flat low coastline, a small town with one church spire in the distance",
+ 73: "a merchant ship being stopped by a pirate sloop with a black flag at the mouth of a harbour on a flat, low coast, wharves and a church spire on the flat shore, no other flags",
+ 75: "three pirates rowing a small boat with a white flag toward wooden wharves on a flat shore with a church spire, no other flags",
+ 76: "close-up of a wooden medicine chest with brass corners opened on a table, glass bottles and small paper packets, no people, no emblems",
+ 78: "sick pirates lying in hammocks below deck in a dim ship's hold, a ship's surgeon in a plain brown coat and no hat holding a small bottle labelled 'MERCURY'",
+ 79: "Governor Robert Johnson, a man of about 40 in a brown wig and grey coat, sitting at his desk with his head in his hand, bookshelves behind him, no flags",
+ 80: "two colonial men in brown coats carrying a plain wooden medicine chest with brass corners along a wharf toward a rowing boat with two short-bearded sailors in bandanas, no emblems",
+ 84: "a narrow inlet with sandbars and low dunes in North Carolina, pirate ships with black flags entering it",
+ 86: "the big ship Queen Anne's Revenge tilted on a sandbar, and right beside her a second, smaller single-masted sloop also heeled over and stuck on the same sandbar, waves around both hulls",
+}
+for _k, _v in FIXES.items(): S[_k - 1] = S[_k - 1][:3] + (_v,)
 STYLE_REFS = ["5d5f0d40-6d72-4644-b3e1-0f824c81becb", "8e1e1260-e11b-4083-a4d6-5f15a0a4008c"]
 PREF = {"Blackbeard": "64ab2696-2fee-48bc-b502-ec9a39854ea2", "young Edward Teach": "70cd1c4f-fd75-4dd8-b6f7-7c8542d32bdc",
         "Stede Bonnet": "dcd3af9f-42b6-4423-b70c-a2ddb585bf0c", "Robert Maynard": "596869cc-5b66-494d-a55a-e80d3a703993"}   # chars/*.png
@@ -158,6 +190,11 @@ LOOK = {"Blackbeard": "tall man of about 37, very long thick black beard to the 
 STYLE = ("Use reference images 1 and 2 ONLY for drawing style: clean editorial comic illustration, even medium-weight black outlines, "
          "flat muted colours, minimal cel shading, calm simple backgrounds, period-accurate Caribbean and American colonies around 1700-1718. "
          "Do not copy any person or scene from them. ")
+# Rules added after the G3 review (modern Union Jacks, tricolours, a red-cross chest and Maynard look-alikes slipped in)
+RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirates, the old British red ensign "
+         "(red flag, small canton with the red cross of St George over the white saltire of St Andrew on blue, NO red diagonal cross) for British ships, "
+         "plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
+         "no matches, no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
 def request(i):
     p, l, frac, desc = S[i - 1]
     medias = [{"role": "image_references", "value": v} for v in STYLE_REFS]
@@ -169,7 +206,7 @@ def request(i):
     if char: char += "Each named person appears ONCE; nobody else in the scene may look like them. "
     suffix = "Any words or numbers written in the scene must be exactly as given." if re.search(r"'[A-Z0-9][^']*'", desc) else "No text, no captions, no title, no letters anywhere."
     return {"index": i, "params": {"model": "gpt_image_2_5", "variant": "flare", "quality": "low", "aspect_ratio": "16:9", "use_unlim": False, "medias": medias,
-            "prompt": STYLE + char + "Every person has exactly two arms, two hands and two legs; hands attached to arms. No gore, no blood, no dead bodies, no wounds. SCENE (16:9): " + desc + ". " + suffix}}
+            "prompt": STYLE + char + "Every person has exactly two arms, two hands and two legs; hands attached to arms. No gore, no blood, no dead bodies, no wounds. " + RULES + "SCENE (16:9): " + desc + ". " + suffix}}
 if __name__ == "__main__":
     import glob, os
     D = os.path.dirname(os.path.abspath(__file__))
