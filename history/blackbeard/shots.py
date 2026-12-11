@@ -327,6 +327,19 @@ for _p, _l, _a, _d in EXTRA:
     assert _a in _t, (_p, _l, _a)
     S.append((_p, _l, round(_t.index(_a) / len(_t), 3), _d))
 
+# review fixes for the extra frames
+XFIX = {
+ 130: "a merchant ship turning back in alarm at the mouth of a harbour, exactly four pirate ships with black flags blocking the way in the distance",
+ 135: f"{HG} shaking hands on deck with a tall newcomer seen from behind, black hair tied back, plain blue sailor jacket, pirates watching",
+ 137: f"{SB} on a dock handing a coin to the first of a line of rough sailors in plain shirts, each sailor with exactly two arms, the first one holding out one open palm",
+ 144: "a busy colonial wharf around 1718 with merchants in tricorns and long coats, barrels and bales, low timber warehouses, merchant ships with white sails at the docks, no flags",
+ 148: f"{BB} standing at the gangway of a small sloop at night watching a few dozen pirates carry chests aboard by lantern light, a low pine-forested shore behind, no palm trees",
+ 149: "a pardon document with a red wax seal on a wooden desk next to a goose-feather quill and an inkwell, the window shows a quiet river town with wooden houses and pine trees, no palms",
+ 151: "sailors in plain shirts and knitted caps carrying muskets boarding two small decked single-masted sloops at a wooden dock at dawn, pine and oak trees on the shore, no palms, no flags",
+ 153: "sailors ducking low behind the rail of a small sloop in thick cannon smoke under torn sails, a small single-masted sloop with a black flag firing at them through the smoke, no blood",
+}
+for _k, _v in XFIX.items(): S[_k - 1] = S[_k - 1][:3] + (_v,)
+
 # Rules added after the G3 review (modern Union Jacks, tricolours, a red-cross chest and Maynard look-alikes slipped in)
 RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirate ships (never on navy or merchant ships), a plain red flag for British ships, plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
          "no matches, no lighthouses, no metal pen nibs (quills are plain goose feathers), no glass hurricane or kerosene lamps (only candle lanterns), no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
