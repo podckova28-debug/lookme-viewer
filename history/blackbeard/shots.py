@@ -292,6 +292,41 @@ LOOK = {"Blackbeard": "tall man of about 37, very long thick black beard to the 
 STYLE = ("Use reference images 1 and 2 ONLY for drawing style: clean editorial comic illustration, even medium-weight black outlines, "
          "flat muted colours, minimal cel shading, calm simple backgrounds, period-accurate Caribbean and American colonies around 1700-1718. "
          "Do not copy any person or scene from them. ")
+# Extra frames for pacing (user: more frames for dynamics). (part, line, anchor words where the frame starts, description).
+# frac = character position of the anchor in the line; make_video drops any split that would leave a shot under 1.5 s.
+EXTRA = [
+ ("c00",1,"and nothing","a merchant ship turning back in alarm at the mouth of a harbour, four pirate ships with black flags blocking the way in the distance"),
+ ("c00",4,"give me","close-up of a folded letter sealed with black wax lying on a rough wooden table in a ship's cabin beside a cutlass, candlelight"),
+ ("c00",10,"the pirate who","a pirate ship with black sails and a black flag crossing a stormy sea at sunset, seen from far away"),
+ ("c01",7,"into a family","a respectable colonial family of around 1680 at a dinner table, father in a brown coat, mother in a plain dress and a small boy, books on a shelf"),
+ ("c03",0,"in a ruined","close-up of old cannons half buried in sand under broken stone fort walls on a Bahamas beach, shacks behind"),
+ ("c03",4,"joins his crew","pirates on a deck shaking hands with a tall newcomer seen from behind, black hair tied back, plain blue sailor jacket"),
+ ("c03",10,"toward the biggest","an open sea at sunrise, a lone sloop sailing toward a distant big three-masted ship on the horizon"),
+ ("c04",2,"hires a crew",f"{SB} standing on a dock before a line of rough sailors in plain shirts, handing one of them a coin"),
+ ("c04",5,"and keeps",f"{SB} sitting in a comfortable ship's cabin with a book and a glass of wine, a pirate in a bandana standing at the door"),
+ ("c04",6,"reading books","close-up of a stack of leather-bound books and an empty wooden chair on a ship's deck, the sea behind"),
+ ("c05",0,"Teach captures",f"{YT} leading pirates climbing up the side of a big three-masted ship on ropes, no fighting shown"),
+ ("c05",2,"and keeps the ship",f"{YT} standing on the deck of a big ship with his hand on the rail, looking up at its tall masts"),
+ ("c05",6,"and braids it","close-up of a braid of a long black beard being tied with a small red ribbon"),
+ ("c05",15,"subscribe","a long coastline of the American colonies seen from the sea at dusk, small town lights, a pirate ship with black sails in the foreground"),
+ ("c06",0,"one of the richest","a busy colonial wharf with merchants, barrels and bales, tall brick warehouses and ships at the docks, no flags"),
+ ("c06",6,"and the medicine","close-up of a small brown glass bottle with a label reading 'MERCURY' on a wooden table, candlelight"),
+ ("c06",9,"robbed of","a pile of fine powdered wigs, embroidered coats and purses lying on a pirate ship's deck"),
+ ("c07",0,"in North Carolina","an old map of the Carolina coast with one small inlet circled in red ink, no other marks"),
+ ("c07",5,"with a few dozen",f"{BB} standing at the gangway of a small sloop at night watching a few dozen pirates carry chests aboard by lantern light"),
+ ("c08",1,"and accepts it","a pardon document with a red wax seal lying on a wooden desk next to a goose-feather quill and an inkwell"),
+ ("c09",1,"and he does not ask","Alexander Spotswood (stern man of 42, long brown wig, clean-shaven, dark green coat) alone at his desk by candlelight pressing his seal onto an order, no other people"),
+ ("c09",2,"and sends","sailors in plain shirts and knitted caps boarding two small single-masted sloops at a wooden dock at dawn, carrying muskets, no flags"),
+ ("c09",4,"they find him","a small single-masted sloop at anchor in a misty marsh inlet at dawn, seen from far away through tall marsh grass"),
+ ("c09",6,"and many of","sailors ducking low behind the rail of a small sloop in thick cannon smoke, torn sails above, no blood, no bodies"),
+ ("c09",10,"then fight","close-up of two cutlass blades crossing in thick grey smoke, no hands visible"),
+ ("c09",20,"with a pile","close-up of a pile of old encrusted iron cannons on a sandy sea floor, small fish around, green water"),
+]
+for _p, _l, _a, _d in EXTRA:
+    _t = open(__file__.rsplit("/", 1)[0] + f"/vo/{_p}.txt").read().strip().split("\n")[_l]
+    assert _a in _t, (_p, _l, _a)
+    S.append((_p, _l, round(_t.index(_a) / len(_t), 3), _d))
+
 # Rules added after the G3 review (modern Union Jacks, tricolours, a red-cross chest and Maynard look-alikes slipped in)
 RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirate ships (never on navy or merchant ships), a plain red flag for British ships, plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
          "no matches, no lighthouses, no metal pen nibs (quills are plain goose feathers), no glass hurricane or kerosene lamps (only candle lanterns), no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
