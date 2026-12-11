@@ -262,6 +262,25 @@ FIXES.update({
  28: "a Caribbean sea full of sailing ships with clean canvas sails, seen from high above, turquoise water, no flags",
  44: f"{YT} at the tiller of a sloop sailing out of Nassau harbour at dawn with a cheering crew, a plain black flag on the mast, the ruined fort with no flag",
 })
+FIXES.update({
+ 58: "sailors working a wooden deck crane with a rope and a pulley to lower a big iron cannon onto the deck of a large ship, rows of gun ports, calm sea",
+ 50: "a decked single-masted sloop with torn sails fleeing from a big dark Spanish warship firing cannons in the distance, cannon smoke, no flags, no bodies",
+ 51: f"{SB} with a bandaged arm sitting on a barrel on the deck of his sloop, sulking, while three of his sailors wave with relief at an approaching single-masted sloop",
+ 53: f"{SB} strolling on the deck of a ship in a loose emerald green silk dressing gown and soft slippers, reading a book, two pirates coiling ropes nearby, each with two arms",
+ 57: "a small pirate sloop and a big three-masted ship anchored off a small green island with bare mastheads, small boats rowing toward the beach, seen from very far away",
+ 61: "merchant sailors whispering to each other on a wooden dock, pointing at a big dark ship with black sails on the horizon, bare mastheads, no flags or pennants anywhere",
+ 65: "close-up of a broad leather sling hanging on a wooden peg holding six flintlock pistols in three side-by-side pairs, no person",
+ 67: f"close-up of {BB}'s face with a faint calm smile, grey smoke from the fuses under his hat curling around it, plain smoky background, no flag",
+ 68: "a merchant captain in a brown coat with no hat lowering his ship's red flag while pirates in bandanas and vests, without hats, climb aboard peacefully, nobody fighting",
+ 73: "a merchant ship whose crew wear brown and grey shirts being stopped by a pirate sloop with a black flag at the mouth of a harbour on a flat, low coast, wharves and a church spire on the flat shore, no other flags",
+ 74: "Samuel Wragg, a dignified gentleman of 50 in a grey wig and a brown coat, holding the hand of his small son on a ship's deck, both afraid",
+ 77: "old books and letters spread on a desk with a large question mark drawn in ink over them, candlelight, no people",
+ 78: "sick pirates lying in hammocks below deck in a dim ship's hold, a ship's surgeon in a plain brown coat and no hat holding up a small brown bottle by its neck, its large label clearly reading 'MERCURY'",
+ 79: "Governor Robert Johnson, a man of about 40 in a brown wig and grey coat, sitting at his desk with his head in his hand, bookshelves behind him, no pen, no flags",
+ 86: "the big ship Queen Anne's Revenge tilted on a sandbar, and right beside her a second, smaller single-masted sloop also heeled over and stuck on the same sandbar, waves around both hulls, no flags",
+ 88: "rough pirates in bandanas and vests, no coats, no women, at a long wooden table on a sandy beach with dune grass and grey-blue water, splitting a pile of gold coins into hundreds of tiny coin stacks, no palms",
+ 90: f"{SB} sitting in a small rowing boat, waving goodbye, one sailor pulling two oars, being rowed toward a low sandy coast with pine trees, the pirate ship behind flying a plain black flag, no palms",
+})
 for _k, _v in FIXES.items(): S[_k - 1] = S[_k - 1][:3] + (_v,)
 STYLE_REFS = ["5d5f0d40-6d72-4644-b3e1-0f824c81becb", "8e1e1260-e11b-4083-a4d6-5f15a0a4008c"]
 PREF = {"Blackbeard": "64ab2696-2fee-48bc-b502-ec9a39854ea2", "young Edward Teach": "70cd1c4f-fd75-4dd8-b6f7-7c8542d32bdc",
