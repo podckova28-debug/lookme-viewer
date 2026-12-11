@@ -235,6 +235,33 @@ FIXES.update({
  41: f"{HG} raising his hand to stop his men as a big English merchant ship with a plain red flag passes",
  42: "a crew of angry pirates on deck shouting and pointing at a passing big merchant ship with a plain red flag",
 })
+# round 2 (re-review of the regenerated frames)
+FIXES.update({
+ 93: "about seventeen stranded pirates all standing on a tiny bare sandbank, each with two arms and two legs, some waving bare hands, a few waving the hat they took off, nobody sitting or lying, a small single-masted sloop sailing away",
+ 101: f"{BB} sitting on the porch of a small wooden house looking at a quiet river, restless, a pistol on the table, pine and oak trees, no palms",
+ 103: f"{BB} on a wooden wharf in a small river town pointing at an empty merchant ship, spreading his hands innocently, a colonial official in a brown coat and grey wig listening, pine trees, no palms",
+ 106: "Alexander Spotswood (stern man of 42, long brown wig, clean-shaven, dark green coat) tearing up a letter in his study, oak trees and a flat river outside the window, a map of the Virginia coast on the wall, no flags",
+ 109: "two small single-masted sloops with sailors in plain clothes entering a narrow misty inlet at dawn, marsh grass and low dunes on both sides, no flags at all, no buildings",
+ 110: f"{BB} on the deck of his small sloop with a few pirates, waking up, staring at two small single-masted sloops with no flags coming out of the morning mist",
+ 114: "sailors in plain shirts and knitted caps, no coats, bursting up out of a hatch onto a smoky deck with cutlasses, surprise",
+ 115: f"{BB} and {RM} facing each other on a smoky deck, each with only one cutlass in his hand, no second sword anywhere, tense",
+ 118: "dark calm grey water of a sandy marsh inlet closing over a small splash, low dunes and marsh grass on the far shore, one small single-masted sloop with no flag in the distance",
+ 119: "the empty grey water of a marsh inlet around a dark-hulled single-masted wooden sloop at dusk, ripples circling it three times, low dunes and marsh grass on the shore",
+ 121: "an old ship's logbook open on a table, its two pages headed '1717' and '1718', one bold black ink stroke drawn diagonally across both pages, candlelight",
+ 125: "two 1990s scuba divers examining a pile of old encrusted cannons on the sandy sea floor, one diver holds a torch in one hand and touches a cannon with the other, the other diver holds a small matte white plastic dive slate with a pencil on a cord",
+ 127: f"a single black tricorn hat with smoking fuses on top of a wooden costume stand, {BB}'s pistol sling and crimson coat hanging below it, no second hat, no flags",
+})
+FIXES.update({
+ 2: "four pirate sloops with ordinary weathered canvas sails and small plain black flags anchored in a line across the mouth of a harbour, anchor cables going down into the water, a small colonial town of wooden wharves and one white church spire behind, stopped merchant ships with no flags",
+ 6: "a folded and sealed sheet of paper with a black wax seal being handed from a pirate rowing boat to a colonial official on a wooden wharf, no flags",
+ 13: "close-up of an old parchment map of the Atlantic Ocean lying on a table, a large question mark drawn in red ink in the middle of the ocean, no pins, no labels, no people",
+ 18: "an old parchment with the name 'EDWARD' written in brown ink and a squat pewter inkwell beside it, no pen",
+ 19: "a teenage boy in a plain blue wool jacket over a loose white shirt, no collar flap, no neckerchief, bareheaded, reading a folded letter by a pierced-tin candle lantern on a ship's deck at dusk while older sailors play dice on a barrel",
+ 24: "a small fleet of only three warships with plain red flags sailing on a wide empty blue ocean, seen from far away",
+ 26: "a privateer ship firing a warning shot at a Spanish merchant galleon flying only a white flag with a red ragged diagonal cross, white smoke, no damage shown, the gunners in knitted caps",
+ 28: "a Caribbean sea full of sailing ships with clean canvas sails, seen from high above, turquoise water, no flags",
+ 44: f"{YT} at the tiller of a sloop sailing out of Nassau harbour at dawn with a cheering crew, a plain black flag on the mast, the ruined fort with no flag",
+})
 for _k, _v in FIXES.items(): S[_k - 1] = S[_k - 1][:3] + (_v,)
 STYLE_REFS = ["5d5f0d40-6d72-4644-b3e1-0f824c81becb", "8e1e1260-e11b-4083-a4d6-5f15a0a4008c"]
 PREF = {"Blackbeard": "64ab2696-2fee-48bc-b502-ec9a39854ea2", "young Edward Teach": "70cd1c4f-fd75-4dd8-b6f7-7c8542d32bdc",
@@ -247,7 +274,7 @@ STYLE = ("Use reference images 1 and 2 ONLY for drawing style: clean editorial c
          "flat muted colours, minimal cel shading, calm simple backgrounds, period-accurate Caribbean and American colonies around 1700-1718. "
          "Do not copy any person or scene from them. ")
 # Rules added after the G3 review (modern Union Jacks, tricolours, a red-cross chest and Maynard look-alikes slipped in)
-RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirates, a plain red flag for British ships, plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
+RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirate ships (never on navy or merchant ships), a plain red flag for British ships, plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
          "no matches, no lighthouses, no metal pen nibs (quills are plain goose feathers), no glass hurricane or kerosene lamps (only candle lanterns), no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
 def request(i):
     p, l, frac, desc = S[i - 1]

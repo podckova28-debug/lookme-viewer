@@ -1,4 +1,4 @@
-# Automatic, deterministic checks for a Joan-style episode (history/<hero>/ with shots.py, splits.py, frames/).
+# Automatic, deterministic checks for a Joan-style or old-format comic episode (history/<hero>/ with shots.py, splits.py, frames/).
 # Everything a script can measure is checked here, so the AI reviewers only judge what needs eyes.
 # Exit code 1 = at least one FAIL: nothing may be delivered.
 #
@@ -21,7 +21,9 @@ def load(name):
     if not os.path.exists(p): return None
     s = importlib.util.spec_from_file_location(name, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 sh = load("shots"); sp = load("splits")
-SH = sh.SHOTS; SPL = sp.S if sp else {}
+# Joan/stickman episodes define SHOTS (+ splits.py); old-format comic episodes (genghis, blackbeard) define S = (part, line, frac, desc)
+COMIC = not hasattr(sh, "SHOTS")
+SH = sh.S if COMIC else sh.SHOTS; SPL = sp.S if (sp and not COMIC) else {}
 fails, warns = [], []
 
 def frame_names():
@@ -51,6 +53,8 @@ if a.stage == "frames":
         im = Image.open(f).convert("RGB")
         if im.size != (1344, 752): warns.append(f"{n}: size {im.size}")
         L = im.convert("L"); w, h = L.size
+        if ImageStat.Stat(L).stddev[0] < 8: fails.append(f"{n}: blank / empty picture -> regenerate"); continue
+        if COMIC: hashes[n] = ahash(im); continue   # full-bleed comic frames: no white-paper / note-ink checks
         # a vignette/dark background darkens the corners; a drawing that merely touches one edge does not darken 3-4 corners
         corners = [ImageStat.Stat(L.crop(b)).mean[0] for b in [(0, 0, 48, 48), (w - 48, 0, w, 48), (0, h - 48, 48, h), (w - 48, h - 48, w, h)]]
         dark = sum(c < 225 for c in corners)
