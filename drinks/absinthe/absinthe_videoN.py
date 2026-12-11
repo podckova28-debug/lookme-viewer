@@ -58,7 +58,7 @@ for k, (start, frame) in enumerate(timeline):
     out = f"{WORK}/seg_{k:03d}.mp4"
     fd = min(0.12, dur / 4)
     z = f"1+{ZOOM}*on/{n}" if k % 2 == 0 else f"1+{ZOOM}-{ZOOM}*on/{n}"
-    vf = (f"scale=3840:2160:force_original_aspect_ratio=decrease,pad=3840:2160:(ow-iw)/2:(oh-ih)/2:white,"
+    vf = (f"scale=3532:1987:force_original_aspect_ratio=decrease,pad=3840:2160:(ow-iw)/2:(oh-ih)/2:white,"
           f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1920x1080:fps={FPS},"
           f"fade=t=in:st=0:d={fd:.2f}:color=white,format=yuv420p")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-vf", vf,
