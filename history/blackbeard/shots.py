@@ -1,0 +1,176 @@
+# Blackbeard storyboard (old Legends Retold format, like Genghis Khan): (part, line, frac, description).
+# A frame starts at `frac` of its narration line. Recurring people are named "(as in the sheet)" -> their reference image.
+# Rules: no gore, no blood, no bodies, no severed head shown (the head on the bowsprit is told in words, shown as the flag/ship from afar),
+# no enslaved people shown suffering (La Concorde is shown as a ship), period-accurate 1700-1718 Caribbean and Carolinas.
+import re
+BB = "Blackbeard (as in the sheet)"
+YT = "young Edward Teach (as in the sheet)"
+SB = "Stede Bonnet (as in the sheet)"
+RM = "Robert Maynard (as in the sheet)"
+S = [
+ # c00 cold open
+ ("c00",0,0,"Charleston harbour in 1718 seen from the sea: wooden wharves, church steeples, small brick houses, calm water, morning"),
+ ("c00",1,0,"four pirate ships with black flags anchored in a line across the mouth of a harbour, blocking it, merchant ships stopped"),
+ ("c00",2,0,"a small merchant sloop surrounded by pirate rowing boats, its crew raising their hands on deck"),
+ ("c00",3,0,"wealthy colonial gentlemen in powdered wigs and fine coats standing nervously on a pirate ship's deck, guarded by rough pirates"),
+ ("c00",3,.6,f"{BB} looking down at the frightened gentlemen from the quarterdeck, arms crossed"),
+ ("c00",4,0,"a folded letter with a black wax seal being handed from a pirate rowing boat to a colonial official on a wharf"),
+ ("c00",5,0,"a crowd of panicked townspeople in colonial clothes running along a cobbled street, shutters closing"),
+ ("c00",6,0,"a colonial governor in a wig at a desk unfolding a letter, surprised, candlelight"),
+ ("c00",7,0,"close-up of a wooden medicine chest with brass corners, glass bottles and small packets inside, on a table"),
+ ("c00",8,0,f"{BB} standing on the deck in thick smoke, lit fuses smouldering under his hat, staring at the viewer"),
+ ("c00",9,0,"a stack of old court records and logbooks with a quill and an empty page, candlelight"),
+ ("c00",10,0,f"heroic portrait of {BB} on the deck of his ship, black flag behind him, stormy pale sky"),
+ # c01 the name
+ ("c01",0,0,"an old parchment map of the Atlantic with England and Jamaica marked by two red pins and a question mark between them"),
+ ("c01",1,0,"the busy port of Bristol in England around 1680: tall ships, warehouses, a stone bridge"),
+ ("c01",1,.55,"a sunny harbour in Jamaica around 1680 with palm trees, sugar warehouses and sailing ships"),
+ ("c01",2,0,"an old parish register book open on a table with faded handwriting and blank spaces"),
+ ("c01",3,0,"four old documents side by side with the names 'TEACH', 'THATCH', 'THACHE' and 'TACH' written in brown ink"),
+ ("c01",4,0,"an old document with the name 'EDWARD' written in brown ink and a quill beside it"),
+ ("c01",5,0,f"{YT} as a young sailor reading a letter by a lantern on a ship's deck while other sailors play dice"),
+ ("c01",6,0,"a poor street in a 17th-century port town with ragged children, crossed out with a red line"),
+ ("c01",7,0,"a respectable merchant family's house interior around 1690: a table with books, a globe, a writing desk"),
+ ("c01",8,0,"a Royal Navy warship of 1702 under full sail with the English flag, cannon ports open"),
+ # c02 the letter
+ ("c02",0,0,"an old map of Europe with England, France and Spain, crossed swords drawn over it, '1702'"),
+ ("c02",1,0,"a small Royal Navy fleet of only a few warships on a wide empty ocean"),
+ ("c02",2,0,"an official parchment document with a royal seal and red ribbon, titled 'LETTER OF MARQUE'"),
+ ("c02",3,0,"a privateer ship firing a warning shot at a Spanish merchant ship, white smoke, no damage shown"),
+ ("c02",4,0,"sailors carrying crates and barrels from a captured ship onto their own, a man with a ledger counting"),
+ ("c02",4,.6,"a Caribbean sea full of sailing ships, privateers and merchants, seen from above, turquoise water"),
+ ("c02",5,0,"a town crier reading a proclamation in a colonial square, the word 'PEACE 1713' on a poster"),
+ ("c02",6,0,"a letter of marque torn in half lying on a tavern floor"),
+ ("c02",6,.55,"unemployed sailors sitting idle on a dock with their sea bags, empty ships behind them"),
+ ("c02",7,0,f"{YT} and other sailors looking at a passing rich merchant ship from a small sloop"),
+ ("c02",8,0,"a black pirate flag being raised on the mast of a small sloop"),
+ # c03 nassau
+ ("c03",0,0,"a ruined town of Nassau on New Providence island in the Bahamas: broken fort walls, tents and shacks on the beach, ships in the harbour"),
+ ("c03",1,0,"an empty governor's chair in a ruined colonial house with a cracked portrait of the king on the wall"),
+ ("c03",2,0,"a crowded beach camp of pirates with tents, campfires and barrels, many ships anchored offshore, sunset"),
+ ("c03",3,0,"Benjamin Hornigold, an older pirate captain in his 40s with a grey-streaked short beard, brown coat and tricorn, at a table with a map"),
+ ("c03",4,0,f"{YT} climbing aboard a pirate sloop from a rowing boat, tall and strong, Hornigold watching"),
+ ("c03",5,0,f"close-up of {YT}, confident, wind in his hair, the sea behind him"),
+ ("c03",6,0,f"Benjamin Hornigold pointing at a small sloop and handing {YT} a captain's hat"),
+ ("c03",7,0,"Benjamin Hornigold raising his hand to stop his men as an English merchant ship with the English flag passes"),
+ ("c03",8,0,"a crew of angry pirates on deck shouting and pointing at the passing English ship"),
+ ("c03",9,0,"pirates on a deck raising their hands in a vote while Benjamin Hornigold stands apart, alone"),
+ ("c03",10,0,f"{YT} at the helm of a sloop sailing out of Nassau harbour at dawn with a cheering crew"),
+ # c04 the fuses
+ ("c04",0,0,"a pirate sloop chasing a big three-masted French merchant ship near a green volcanic island, Martinique, 1717"),
+ ("c04",1,0,"a large French three-masted ship named La Concorde at sea, seen from a distance, no people visible on deck"),
+ ("c04",2,0,"a small sloop and the big French ship anchored off a green island, small boats rowing toward the beach"),
+ ("c04",3,0,"pirates hoisting heavy cannons onto the deck of a big ship with ropes and pulleys, rows of gun ports"),
+ ("c04",3,.55,"the big warship Queen Anne's Revenge under full sail with forty cannons and a black flag, sunset"),
+ ("c04",4,0,f"{BB} standing alone at the bow of his big ship, looking at the horizon"),
+ ("c04",5,0,"a black pirate flag with a white horned skeleton holding an hourglass and a spear, waving in the wind"),
+ ("c04",6,0,f"close-up of {BB}'s long black beard reaching his chest, braided with small red ribbons"),
+ ("c04",7,0,f"{BB} lighting slow-burning fuses tucked under his black tricorn hat, grey smoke curling around his face"),
+ ("c04",8,0,f"{BB} standing in his long crimson coat with a sling across his chest holding six pistols"),
+ ("c04",9,0,"the frightened crew of a merchant ship looking at a pirate ship coming out of a cloud of smoke, the dark figure of a bearded man at its bow"),
+ ("c04",10,0,f"{BB} smiling slightly in the smoke, a pistol in his belt, calm"),
+ ("c04",11,0,"a merchant captain lowering his flag while pirates climb aboard peacefully, nobody fighting"),
+ ("c04",12,0,"a merchant ship's cannon being aimed at a pirate ship, the gunners shaking, the pirate ship looming close"),
+ ("c04",13,0,"several merchant ships with their flags lowered, sails slack, pirates rowing toward them"),
+ ("c04",14,0,f"{BB} unrolling a map of the American coast on a table on his ship, his finger on the Carolinas"),
+ # c05 the gentleman
+ ("c05",0,0,"a wealthy sugar plantation in Barbados with a big white house, palm trees and green cane fields"),
+ ("c05",1,0,f"{SB} in his plantation house, at a desk with account books and a portrait of his wife on the wall"),
+ ("c05",2,0,f"{SB} paying a shipbuilder a bag of coins for a new sloop at a Barbados dock"),
+ ("c05",3,0,f"{SB} looking out of a window at the sea, his wife's portrait behind him, a question mark in the air"),
+ ("c05",4,0,f"{SB} on the deck of his sloop, holding a map upside down while sailors roll their eyes"),
+ ("c05",5,0,f"{BB} stepping onto {SB}'s ship while Bonnet's sailors cheer"),
+ ("c05",6,0,f"{SB} walking on deck in an emerald green silk dressing gown with a book, slippers on his feet, while pirates work around him"),
+ ("c05",7,0,f"{BB} standing on his ship's deck with several sloops of his fleet behind him, a crowd of pirates cheering"),
+ # c06 the medicine chest
+ ("c06",0,0,"a fleet of four pirate ships approaching Charleston harbour, the town in the distance"),
+ ("c06",1,0,"a merchant ship being stopped by a pirate sloop at the mouth of the harbour, pirates rowing toward it"),
+ ("c06",2,0,"Samuel Wragg, a dignified gentleman of 50 in a grey wig and dark blue coat, holding the hand of his small son on a ship's deck, both afraid"),
+ ("c06",3,0,"three pirates rowing a small boat toward the Charleston wharves with a white flag"),
+ ("c06",4,0,"a wooden medicine chest with brass corners opened on a table, glass bottles and small packets"),
+ ("c06",5,0,"three historians in a modern library arguing over old books, a question mark above them"),
+ ("c06",6,0,"sick pirates lying in hammocks below deck in a dim ship's hold, a doctor with a small bottle labelled 'MERCURY'"),
+ ("c06",7,0,"the governor of South Carolina in a wig sitting at his desk, head in his hands"),
+ ("c06",8,0,"colonial men carrying a medicine chest along a wharf toward a pirate rowing boat"),
+ ("c06",9,0,"wealthy gentlemen in shirts and stockings, without coats and wigs, being rowed back to the town, relieved"),
+ ("c06",10,0,f"{BB} watching Charleston from his deck, not a single cannon fired, the town untouched"),
+ ("c06",11,0,"pirates on deck looking at each other with suspicion, their captain's cabin door closed"),
+ # c07 the sandbar
+ ("c07",0,0,"a narrow inlet with sandbars and low dunes in North Carolina, ships entering"),
+ ("c07",1,0,"the big ship Queen Anne's Revenge stuck on a sandbar, tilted, waves around her hull"),
+ ("c07",2,0,"a second, smaller sloop stuck on the sand beside the big ship"),
+ ("c07",3,0,f"{BB} standing on the beach looking at his stuck ship, calm, not surprised"),
+ ("c07",4,0,"a pile of coins and goods divided into hundreds of tiny shares on a long table"),
+ ("c07",5,0,"pirates loading chests and barrels from the stuck ship into a small sloop at night by lantern light"),
+ ("c07",6,0,f"{SB} being rowed away toward the coast in a small boat, waving goodbye"),
+ ("c07",7,0,f"{SB} standing on the beach staring at an empty sea where the sloop used to be"),
+ ("c07",8,0,"an empty ship's hold, a single coin on the floor"),
+ ("c07",9,0,"a group of stranded pirates on a tiny bare sandbank in the sea, waving their arms at a ship sailing away"),
+ ("c07",10,0,"a small sloop sailing north along the coast of North Carolina, the sun rising"),
+ ("c07",11,0,f"{BB} without his pistols, in a clean coat, looking at a small colonial town"),
+ # c08 the pardon
+ ("c08",0,0,"a royal proclamation poster nailed to a tavern wall with the words 'ROYAL PARDON' and the royal arms"),
+ ("c08",1,0,f"{BB} bowing before Governor Charles Eden, a calm middle-aged man in a wig, in a small courthouse in Bath, North Carolina"),
+ ("c08",2,0,"a small wooden colonial house with a porch on a quiet river in Bath, North Carolina"),
+ ("c08",3,0,f"a small colonial wedding: {BB} in a clean coat beside a young woman in a plain dress, a preacher, a few guests"),
+ ("c08",4,0,"thirteen empty picture frames on a wall with question marks inside"),
+ ("c08",5,0,f"{BB} sitting on his porch looking at the river, restless, a pistol on the table"),
+ ("c08",6,0,"a small sloop with a black flag stopping a merchant ship at sea, crates being moved"),
+ ("c08",6,.55,f"{BB} talking to a customs official on a wharf, spreading his hands innocently, crates behind him"),
+ ("c08",7,0,"an old map of Virginia and North Carolina with a red line at the border and an angry red cross mark"),
+ # c09 the sloop
+ ("c09",0,0,"Governor Alexander Spotswood of Virginia, a stern man in a long wig and red coat, at a desk with a map of the coast"),
+ ("c09",1,0,"Governor Alexander Spotswood tearing up a letter from North Carolina"),
+ ("c09",2,0,"Governor Alexander Spotswood counting gold coins into a bag on his desk, two small sloops in the window"),
+ ("c09",3,0,f"{RM} on the deck of a small sloop with Royal Navy sailors, saluting"),
+ ("c09",4,0,"two small sloops entering a narrow misty inlet at dawn, Ocracoke, November 1718"),
+ ("c09",5,0,f"{BB} on the deck of his small sloop with a few pirates, waking up, looking at two sails in the mist"),
+ ("c09",6,0,"a broadside of cannon smoke from a pirate sloop toward a navy sloop, the navy sloop's sails torn, sailors ducking, no blood"),
+ ("c09",7,0,f"{RM} pointing down a hatch, sailors hurrying below deck"),
+ ("c09",8,0,f"{BB} and his pirates jumping onto an apparently empty navy sloop deck covered in smoke"),
+ ("c09",9,0,"Royal Navy sailors bursting up out of a hatch onto the deck with swords, surprise"),
+ ("c09",10,0,f"{BB} and {RM} facing each other on a smoky deck, swords raised, pistols smoking"),
+ ("c09",11,0,f"{BB}'s black tricorn hat and broken sword lying on the deck in the smoke, no body"),
+ ("c09",12,0,"a navy sloop sailing away from the inlet, a dark shape hanging from the bowsprit far away, seen from a great distance"),
+ ("c09",13,0,"dark waves closing over a splash in the grey sea"),
+ ("c09",14,0,"the empty grey sea around a sloop at dusk, ripples circling it three times"),
+ ("c09",15,0,f"close-up of {BB} looking older and tired, seen in profile"),
+ ("c09",16,0,"an old calendar page from November 1717 to November 1718 with a black line across it"),
+ ("c09",17,0,"a stack of old court records with a magnifying glass, the page empty"),
+ ("c09",18,0,"a smoky deck after a battle, broken muskets and swords, a torn black flag"),
+ ("c09",19,0,"treasure hunters digging holes on a sandy beach with shovels, empty holes everywhere"),
+ ("c09",20,0,"divers in modern diving gear examining a pile of old cannons on the sandy sea floor, 1996"),
+ ("c09",21,0,"a green old ship's bell lifted from the sea floor, a sign 'QUEEN ANNE'S REVENGE'"),
+ ("c09",22,0,f"{BB}'s black tricorn hat with fuses, a sling of pistols and a crimson coat hanging on a costume stand"),
+ ("c09",23,0,f"{BB} standing on the deck in smoke, watching a merchant ship lower its flag"),
+ ("c09",24,0,f"{BB} as a silhouette in the smoke at the bow of his ship, a black flag above him, sunset"),
+]
+STYLE_REFS = ["5d5f0d40-6d72-4644-b3e1-0f824c81becb", "8e1e1260-e11b-4083-a4d6-5f15a0a4008c"]
+PREF = {"Blackbeard": "64ab2696-2fee-48bc-b502-ec9a39854ea2", "young Edward Teach": "70cd1c4f-fd75-4dd8-b6f7-7c8542d32bdc",
+        "Stede Bonnet": "dcd3af9f-42b6-4423-b70c-a2ddb585bf0c", "Robert Maynard": "596869cc-5b66-494d-a55a-e80d3a703993"}   # chars/*.png
+LOOK = {"Blackbeard": "tall man of about 37, very long thick black beard to the chest braided with small red ribbons, bushy black eyebrows, black tricorn hat, long dark crimson coat, white shirt, black boots, a leather sling across the chest",
+        "young Edward Teach": "tall strong man of about 30, short black beard, black hair tied back, no hat, plain blue sailor jacket and white shirt",
+        "Stede Bonnet": "plump gentleman of about 30, clean-shaven, white powdered wig, EMERALD GREEN silk dressing gown with gold trim over a white waistcoat",
+        "Robert Maynard": "Royal Navy lieutenant of about 30, clean-shaven, own brown hair tied back, dark blue naval coat with gold buttons, white waistcoat, black tricorn"}
+STYLE = ("Use reference images 1 and 2 ONLY for drawing style: clean editorial comic illustration, even medium-weight black outlines, "
+         "flat muted colours, minimal cel shading, calm simple backgrounds, period-accurate Caribbean and American colonies around 1700-1718. "
+         "Do not copy any person or scene from them. ")
+def request(i):
+    p, l, frac, desc = S[i - 1]
+    medias = [{"role": "image_references", "value": v} for v in STYLE_REFS]
+    char = ""
+    for n, mid in PREF.items():
+        if re.search(re.escape(n) + r" \(as in the sheet\)", desc):
+            medias.append({"role": "image_references", "value": mid})
+            char += f"Reference image {len(medias)} shows {n} ({LOOK[n]}): draw him with exactly that face, hair, beard and clothes. "
+    if char: char += "Each named person appears ONCE; nobody else in the scene may look like them. "
+    suffix = "Any words or numbers written in the scene must be exactly as given." if re.search(r"'[A-Z0-9][^']*'", desc) else "No text, no captions, no title, no letters anywhere."
+    return {"index": i, "params": {"model": "gpt_image_2_5", "variant": "flare", "quality": "low", "aspect_ratio": "16:9", "use_unlim": False, "medias": medias,
+            "prompt": STYLE + char + "Every person has exactly two arms, two hands and two legs; hands attached to arms. No gore, no blood, no dead bodies, no wounds. SCENE (16:9): " + desc + ". " + suffix}}
+if __name__ == "__main__":
+    import glob, os
+    D = os.path.dirname(os.path.abspath(__file__))
+    for p in sorted({x[0] for x in S}):
+        n = len([l for l in open(f"{D}/vo/{p}.txt") if l.strip()]); used = {x[1] for x in S if x[0] == p}
+        assert used == set(range(n)), (p, n, sorted(set(range(n)) - used))
+    print(len(S), "frames OK")
