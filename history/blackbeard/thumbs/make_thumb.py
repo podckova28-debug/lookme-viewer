@@ -13,7 +13,7 @@ def layer(text, size, stroke, squeeze):
     ImageDraw.Draw(L).text((2 - b[0], 2 - b[1]), text, font=f, fill="black", stroke_width=stroke, stroke_fill="white")
     return L.resize((int(L.width * squeeze), L.height), Image.LANCZOS)
 T = layer("BLACKBEARD", 300, 12, .78)
-T = T.resize((int(W * .685), int(T.height * W * .685 / T.width)), Image.LANCZOS)
+T = T.resize((int(W * .60), int(T.height * W * .60 / T.width)), Image.LANCZOS)
 Y = layer("1680 – 1718", 200, 10, .80)
 Y = Y.resize((int(Y.width * T.height * .68 / Y.height), int(T.height * .68)), Image.LANCZOS)
 x1 = int(W * .985); ty = int(H * .07)
@@ -26,13 +26,16 @@ def mask(fn):
 white = mask(lambda d: d.ellipse([(cx - r - 9) * S, (cy - r - 9) * S, (cx + r + 9) * S, (cy + r + 9) * S], fill=255))
 black = mask(lambda d: d.ellipse([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], fill=255))
 t = r * .12
-def cr(d):   # white crossed cutlasses
-    import math
-    for ang in (-45, -135):
-        a = math.radians(ang); ux, uy = math.cos(a), math.sin(a); px, py = -uy, ux
-        P = lambda u, v: ((cx + ux * u * r + px * v * r) * S, (cy + uy * u * r + py * v * r) * S)
-        d.polygon([P(-.55, -.06), P(.55, -.06), P(.72, 0), P(.55, .06), P(-.55, .06)], fill=255)   # blade
-        d.polygon([P(-.48, -.22), P(-.40, -.22), P(-.40, .22), P(-.48, .22)], fill=255)            # guard
+def cr(d):   # white flintlock pistol: long slim barrel, lock with hammer, curved grip with round butt
+    P = lambda u, v: ((cx + (u + .06) * r) * S, (cy + (v - .10) * r) * S)
+    d.polygon([P(-.26, -.24), P(.66, -.20), P(.66, -.08), P(-.26, -.04)], fill=255)                  # tapered barrel
+    d.polygon([P(.60, -.25), P(.70, -.25), P(.70, -.03), P(.60, -.03)], fill=255)                     # muzzle ring
+    d.polygon([P(-.48, -.28), P(-.22, -.26), P(-.20, .04), P(-.40, .10)], fill=255)                   # lock plate
+    d.polygon([P(-.48, -.20), P(-.28, .00), P(-.50, .46), P(-.70, .40), P(-.62, .14)], fill=255)      # grip
+    x0, y0 = P(-.62, .44); rr = .14 * r * S
+    d.ellipse([x0 - rr, y0 - rr, x0 + rr, y0 + rr], fill=255)                                         # round butt
+    d.polygon([P(-.44, -.28), P(-.40, -.48), P(-.28, -.46), P(-.32, -.28)], fill=255)                 # hammer
+    d.polygon([P(-.16, .02), P(-.06, .02), P(-.12, .24)], fill=255)                                   # trigger
 cross = mask(cr)
 im.paste((255, 255, 255), mask=white); im.paste((0, 0, 0), mask=black); im.paste((255, 255, 255), mask=cross)
 im.save(out.replace('.jpg', '.png'))
