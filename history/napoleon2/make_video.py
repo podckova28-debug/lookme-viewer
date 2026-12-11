@@ -62,6 +62,14 @@ def segment(i, k, n, fade=True):
         dec.stdout.close(); dec.wait()
         pr.stdin.close(); pr.wait(); assert pr.returncode == 0
         return
+    if ZOOM == 0:   # static still: let ffmpeg encode it (fast); white flash-in over the first frames
+        fl = min(4, n // 4) if fade else 0
+        out = f"{WORK}/seg/s{i:03d}.mp4"
+        vf = (f"scale={W}:{H}:force_original_aspect_ratio=decrease:flags=lanczos,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:white,format=yuv420p"
+              + (f",fade=t=in:st=0:n={fl+1}:color=white" if fl else ""))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", str(FPS), "-i", f"{D}/frames/f{k:03d}.png", "-vf", vf,
+                        "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS), out], check=True)
+        return
     im = Image.open(f"{D}/frames/f{k:03d}.png").convert("RGBA"); _bg = Image.new("RGBA", im.size, "white"); _bg.alpha_composite(im); im = _bg.convert("RGB")   # transparent PNGs -> white, never black
     sc = min(2 * W / im.width, 2 * H / im.height); im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
     src = Image.new("RGB", (2 * W, 2 * H), "white"); src.paste(im, ((2 * W - im.width) // 2, (2 * H - im.height) // 2))
