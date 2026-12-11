@@ -13,13 +13,15 @@ def layer(text, size, stroke, squeeze):
     ImageDraw.Draw(L).text((2 - b[0], 2 - b[1]), text, font=f, fill="black", stroke_width=stroke, stroke_fill="white")
     return L.resize((int(L.width * squeeze), L.height), Image.LANCZOS)
 T = layer("BLACKBEARD", 300, 12, .78)
-T = T.resize((int(W * .60), int(T.height * W * .60 / T.width)), Image.LANCZOS)
+T = T.resize((int(W * .50), int(T.height * W * .50 / T.width)), Image.LANCZOS)
 Y = layer("1680 – 1718", 200, 10, .80)
 Y = Y.resize((int(Y.width * T.height * .68 / Y.height), int(T.height * .68)), Image.LANCZOS)
+# Rasputin layout: big round emblem to the RIGHT of the name (as tall as the letters), years right-aligned under the name
 x1 = int(W * .985); ty = int(H * .07)
-im.paste(T, (x1 - T.width, ty), T)
-yy = ty + T.height + int(H * .02); im.paste(Y, (x1 - Y.width, yy), Y)
-r = int(Y.height * .52); cx = x1 - Y.width - int(W * .02) - r - 10; cy = yy + Y.height // 2
+r = int(T.height * .50); cx = x1 - r - 9; cy = ty + T.height // 2
+tx = cx - r - 9 - int(W * .008) - T.width
+im.paste(T, (tx, ty), T)
+yy = ty + T.height + int(H * .02); im.paste(Y, (tx + T.width - Y.width, yy), Y)
 S = 4
 def mask(fn):
     m = Image.new("L", (W * S, H * S), 0); fn(ImageDraw.Draw(m)); return m.resize((W, H), Image.LANCZOS)
