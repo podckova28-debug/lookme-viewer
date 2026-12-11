@@ -4,9 +4,9 @@
 # Rules: arrows point toward the named thing and stop short; no gore, no blood, no dead bodies, no fire on people; death only by an empty chair.
 import os
 STYLE = ("White background; detailed ink-line illustration, fine cross-hatching, soft muted watercolour, sepia, dark green, navy blue, gold and red accents, "
-         "playful humorous cartoon tone; cut out on white, lots of white space. Historical setting of the late 1700s and early 1800s: no modern objects, "
+         "playful humorous cartoon tone; cut out on white. Rich detail exactly like the reference style: detailed period costumes with braid, buttons, epaulettes, embroidery, folds and fabric textures, detailed furniture, props and a small piece of setting under and around the figures; the main figures are large and fill most of the frame height. Historical setting of the late 1700s and early 1800s: no modern objects, "
          "no gore, no blood, no wounds, no dead bodies. Even night or indoor scenes keep the background pure white paper. "
-         "No flags, banners or ensigns anywhere. No fleur-de-lis or royal lilies, no crowned N, no eagles. Only if the description mentions a parchment card, write that date on a small hand-lettered parchment card (never a ring-bound, flip or tear-off calendar); otherwise draw no date card and no dates at all. No extra props beyond those described (no globes, sextants, compasses, books or maps unless described). "
+         "No flags, banners or ensigns anywhere. No fleur-de-lis or royal lilies, no crowned N, no eagles. Only if the description mentions a parchment card, write that date on a small hand-lettered parchment card (never a ring-bound, flip or tear-off calendar); otherwise draw no date card and no dates at all. Add rich period detail only to the clothes and setting that are described; no extra people, no globes, sextants, compasses or maps unless described. "
          "Every person, including people inside paintings, prints and newspapers, is a stick figure, never a realistic portrait. Any other writing is minimal and spelled exactly as given. ")
 NAP = ("stick-figure NAPOLEON (as in reference image): huge black bicorne hat worn sideways, short dark hair lock on the forehead, "
        "dark-green military coat with red collar and gold buttons, white waistcoat, black boots")
@@ -192,7 +192,7 @@ NEG = " Anatomically correct: every person has exactly two arms, two hands and t
 REF = {"stick-figure NAPOLEON (": "nap", "stick-figure older NAPOLEON (": "nap", "stick-figure young BONAPARTE (": "nap",
        "stick-figure little NAPOLEONE (": "boy", "stick-figure teenage NAPOLEONE (": "boy", "stick-figure 'you'": "you",
        "stick-figure JOSEPHINE (": "jos", "stick-figure GILLRAY (": "gil"}
-JOAN_STYLE = "40f67ca1-8d00-433e-b326-892ad6a2b306"
+JOAN_STYLE = "ff7be593-ec68-4574-9c34-16db87fc0e8b"   # Joan-2 frame 81 (rich detailed stick-figure scene)
 CHAR = {}
 _j = os.path.join(os.path.dirname(os.path.abspath(__file__)), "chars/jobs.txt")
 if os.path.exists(_j): CHAR = {l.split()[0]: l.split()[1] for l in open(_j) if l.strip() and not l.startswith("#")}
@@ -220,8 +220,8 @@ def request(i):
     pr = prompt(i)
     if is_people(i):
         m.append({"role": "image_references", "value": JOAN_STYLE})
-        pr += " The last reference image is ONLY a drawing-style example: copy its stick-figure style, not its girl, armour, banner or scene."
-    q = {"model": "gpt_image_2_5", "variant": "flare", "quality": "low", "aspect_ratio": "16:9", "use_unlim": False, "prompt": pr}
+        pr += " The last reference image is ONLY a drawing-style example: copy its stick-figure drawing style and its level of detail, not its people, objects, emblems or scene."
+    q = {"model": "gpt_image_2_6", "aspect_ratio": "16:9", "use_unlim": False, "prompt": pr}
     if m: q["medias"] = m
     return {"index": i, "params": q}
 if __name__ == "__main__":
