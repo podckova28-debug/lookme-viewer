@@ -6,3 +6,6 @@
 4 64bb7bb0-1104-46f2-9a61-ca23064ef3b4 (gpt_image_2_6, LOST TO RABBITS?)
 5 49b37c26-afcd-464c-aa81-50cdb4dda6fd (NAPOLEON one line, edit of 4)
 6 acb6c3a2-da3a-41fb-bc1d-63a0698a1a9f (NAPOLEON one line, edit of 4)
+7 4680b2b6-8aa9-4e8a-af35-3440457bf3d1 (layout-A)
+8 b7af8bd9-e3c0-47ed-8900-a30660c39879 (layout-B)
+9 fbcabd35-fb0b-4af7-98a5-a1ccdba5c781 (layout-C barrel)
