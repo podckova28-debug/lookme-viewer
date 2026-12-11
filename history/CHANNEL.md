@@ -27,3 +27,9 @@ biography, biography documentary, biographies, life story, biography of famous p
 ## Готовые ролики
 1. The ENTIRE Life of Rasputin — `rasputin/upload/` (видео, обложка, README с описанием и тегами).
 2. The ENTIRE Life of Miyamoto Musashi — `musashi/` (в сборке).
+
+## Решение по формату (11.12.2026)
+- **Legends Retold (@LegendsRetold-y6j)** — только СТАРЫЙ формат: «The ENTIRE Life of X», комикс/графический роман, ~10 мин, серьёзная подача, главы с титрами (как Чингисхан, Жанна v1, Распутин v1; см. FORMAT.md).
+- Новый формат (белый фон, стикмены как Жанна-2, «ты», шутки, ~6–7 мин; см. qc/PIPELINE.md) переносится на ОТДЕЛЬНЫЙ канал.
+- Причина: новая Жанна — 1000 показов, CTR 1,4 %, среднее время 1:14 из 7:06 (17 %).
+- Для обоих форматов: первые 10 с — герой + миф, «ты» не в начале; обещание «что будет» в первые 30 с.
