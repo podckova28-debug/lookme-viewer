@@ -179,6 +179,36 @@ FIXES = {
  84: "a narrow inlet with sandbars and low dunes in North Carolina, pirate ships with black flags entering it",
  86: "the big ship Queen Anne's Revenge tilted on a sandbar, and right beside her a second, smaller single-masted sloop also heeled over and stuck on the same sandbar, waves around both hulls",
 }
+FIXES.update({
+ 88: "rough pirates in bandanas and vests, no coats, no women, at a long wooden table on a beach, splitting a pile of gold coins into hundreds of tiny coin stacks",
+ 90: f"{SB} sitting in a small rowing boat, waving goodbye, one sailor rowing, being rowed away toward the coast, the pirate ship behind flying a plain black flag",
+ 93: "about seventeen stranded pirates crowded on a tiny bare sandbank in the sea, waving their arms at a small single-masted sloop sailing away",
+ 94: "a small single-masted pirate sloop steered by a tiller, a rough pirate crew, sailing north along an empty wild North Carolina shore of dunes and pine woods at sunrise, no buildings",
+ 96: "a royal proclamation poster nailed to a tavern wall with the words 'ROYAL PARDON' and a simple crown above them, no other writing",
+ 97: f"{BB} bowing before Governor Charles Eden, a calm middle-aged man in a grey wig and a plain brown civilian coat, in a plain wooden office",
+ 98: "a small wooden colonial house with a porch on a quiet river in Bath, North Carolina, pine trees, no people",
+ 99: f"a small colonial wedding: {BB} in a clean coat, no sling, no pistols, holding hands with a young woman in a plain everyday colonial dress, a preacher and a few guests, pine trees, no palms",
+ 100: "a long wall covered with many empty old picture frames, each with a question mark inside",
+ 102: "a small pirate sloop beside a big merchant ship with a plain white flag on the open sea near Bermuda, crates being moved between them",
+ 104: "an old map of Virginia and North Carolina with a red line at the border and an angry red cross mark, no people",
+ 105: "Alexander Spotswood (stern man of 42, long brown wig, clean-shaven, dark green coat) at a desk with a map of the Virginia and Carolina coast, oak trees outside the window, no flags",
+ 106: "Alexander Spotswood (stern man of 42, long brown wig, clean-shaven, dark green coat) tearing up a letter in his study, no flags",
+ 107: "Alexander Spotswood (stern man of 42, long brown wig, clean-shaven, dark green coat) counting gold coins into a sailor's hand at a desk, a map of the Virginia coast on the wall",
+ 108: f"{RM} standing at attention on the deck of a small single-masted sloop with sailors in mixed plain clothes, a temperate bay with oak trees behind",
+ 109: "two small single-masted sloops entering a narrow misty inlet at dawn, marsh grass and low dunes on both sides, no buildings, no towers",
+ 110: f"{BB} on the deck of his small sloop with a few pirates, waking up, looking at two small single-masted sloops in the morning mist",
+ 111: "a broadside of cannon smoke from a small pirate sloop toward two small single-masted sloops, their sails torn, sailors ducking, no flags, low marshy shore, no bodies",
+ 115: f"{BB} and {RM} facing each other on a smoky deck, each holding one cutlass, their scabbards empty, tense",
+ 118: "dark calm grey water of an inlet closing over a small splash",
+ 119: "the empty grey water of an inlet around a dark-hulled single-masted wooden sloop at dusk, ripples circling it three times",
+ 120: f"close-up profile of {BB}, older and tired, a few grey streaks in his beard, lined face, tired eyes",
+ 121: "an old ship's logbook open on a table, its two pages headed '1717' and '1718', a black line drawn across them, candlelight",
+ 122: "a stack of old court records with a magnifying glass, the top page empty, candlelight, no flags",
+ 125: "two 1990s scuba divers examining a pile of old encrusted cannons on the sandy sea floor, one diver holds a torch in one hand and touches a cannon with the other, the other diver holds a small white writing slate",
+ 126: "close-up of a 1990s scuba diver in a black wetsuit, mask and regulator holding a green bronze ship's bell underwater in murky green water",
+ 127: f"{BB}'s black tricorn hat with fuses, a sling of pistols and a crimson coat hanging on a wooden costume stand, no flags",
+ 129: f"a dark silhouette of {BB} in the smoke at the bow of his ship, a black flag above him, sunset behind",
+})
 for _k, _v in FIXES.items(): S[_k - 1] = S[_k - 1][:3] + (_v,)
 STYLE_REFS = ["5d5f0d40-6d72-4644-b3e1-0f824c81becb", "8e1e1260-e11b-4083-a4d6-5f15a0a4008c"]
 PREF = {"Blackbeard": "64ab2696-2fee-48bc-b502-ec9a39854ea2", "young Edward Teach": "70cd1c4f-fd75-4dd8-b6f7-7c8542d32bdc",
@@ -194,7 +224,7 @@ STYLE = ("Use reference images 1 and 2 ONLY for drawing style: clean editorial c
 RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirates, the old British red ensign "
          "(red flag, small canton with the red cross of St George over the white saltire of St Andrew on blue, NO red diagonal cross) for British ships, "
          "plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
-         "no matches, no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
+         "no matches, no lighthouses, no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
 def request(i):
     p, l, frac, desc = S[i - 1]
     medias = [{"role": "image_references", "value": v} for v in STYLE_REFS]
