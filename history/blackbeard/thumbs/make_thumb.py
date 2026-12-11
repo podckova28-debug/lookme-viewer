@@ -15,9 +15,9 @@ def layer(text, size, stroke, squeeze):
 T = layer("BLACKBEARD", 300, 12, .78)
 T = T.resize((int(W * .50), int(T.height * W * .50 / T.width)), Image.LANCZOS)
 Y = layer("1680 – 1718", 200, 10, .80)
-Y = Y.resize((int(Y.width * T.height * .68 / Y.height), int(T.height * .68)), Image.LANCZOS)
+Y = Y.resize((int(Y.width * T.height * .85 / Y.height), int(T.height * .85)), Image.LANCZOS)
 # Rasputin layout: big round emblem to the RIGHT of the name (as tall as the letters), years right-aligned under the name
-x1 = int(W * .985); ty = int(H * .07)
+x1 = int(W * .985); ty = int(H * .24)
 r = int(T.height * .50); cx = x1 - r - 9; cy = ty + T.height // 2
 tx = cx - r - 9 - int(W * .008) - T.width
 im.paste(T, (tx, ty), T)
