@@ -1,6 +1,6 @@
 # The ENTIRE History of Rum — пакет для загрузки на YouTube
 
-- Видео: `The_ENTIRE_History_of_Rum_1080p.mp4` — 1080p, 7:29, 81 МБ, мужской голос, фоновая музыка. Концовка (27.11) заменена: затравка теперь на кетчуп, с кадрами из ролика про кетчуп; исправлена обрезка последнего слова.
+- Видео (11.12, переозвучено целиком, без поощрения пьянства): `The_ENTIRE_History_of_Rum_1080p.mp4` — 1080p, 7:28, 54 МБ, −15,2 LUFS, тот же голос, фоновая музыка, концовка — анонс кетчупа.
 - Обложка: `thumbnail_1280x720.jpg` (бутылка рома, «made from TRASH»), исходник `thumbnail.png`. Другие варианты — в `../thumbs/`.
 
 ## Название
@@ -14,15 +14,15 @@ How did the sticky black waste of the sugar trade become the drink of navies, pi
 In this video:
 0:00 You are a sailor
 0:35 Sugar
-1:14 Molasses and kill-devil
-1:56 The drink that was money
-2:42 Old Grog and the Royal Navy
+1:15 Molasses and kill-devil
+1:57 The drink that was money
+2:44 Old Grog and the Royal Navy
 3:51 Pirates and Captain Morgan
 4:31 The triangle trade
 5:07 Revolution, the molasses flood and Rum Row
 6:26 Havana, tiki and Black Tot Day
 
-Also on the channel: Gin — the drink that nearly destroyed London. Absinthe — the drink that drove Paris mad? Coffee — the drink kings tried to ban.
+Also on the channel: Gin — the drink that nearly destroyed London. Absinthe — why the world banned it. Coffee — the drink kings tried to ban.
 Next episode: Ketchup — it was fish first.
 
 Sources: Richard Ligon, A True and Exact History of the Island of Barbadoes (1657); Admiral Vernon's order (1740); R. L. Stevenson, Treasure Island (1883); John Adams to William Tudor (1818); Frederick County poll records (1758); Stephen Puleo, Dark Tide: The Great Boston Molasses Flood of 1919; Wayne Curtis, And a Bottle of Rum (2006).
