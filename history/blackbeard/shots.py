@@ -209,6 +209,32 @@ FIXES.update({
  127: f"{BB}'s black tricorn hat with fuses, a sling of pistols and a crimson coat hanging on a wooden costume stand, no flags",
  129: f"a dark silhouette of {BB} in the smoke at the bow of his ship, a black flag above him, sunset behind",
 })
+FIXES.update({
+ 2: "four pirate ships with plain black flags anchored in a line across the mouth of a harbour, a small colonial town of wooden wharves and one white church spire behind, stopped merchant ships with no flags",
+ 5: f"{BB} on the quarterdeck, arms crossed, looking down at three frightened gentlemen in white powdered wigs and green, blue and maroon coats",
+ 6: "a folded letter with a black wax seal being handed from a pirate rowing boat to a colonial official on a wooden wharf, no flags",
+ 9: "close-up of a wooden medicine chest with brass corners, glass bottles and small packets inside, on a table, no window, no flags",
+ 10: f"{BB} in a slight three-quarter stance on the deck in thick smoke, lit slow-burning fuses tucked under his hat brim smouldering beside his face, staring at the viewer",
+ 11: "a stack of old court records and logbooks with a plain goose-feather quill, an inkwell and an empty page, candlelight",
+ 13: "an old parchment map of the Atlantic Ocean with a large question mark drawn in red ink in the middle of the ocean, no pins, no labels",
+ 14: "the busy port of Bristol in England around 1680: tall ships without flags, warehouses, a stone bridge, small figures far away, no foreground person",
+ 15: "a sunny harbour in Jamaica around 1680 with palm trees, sugar warehouses and sailing ships without flags, small workers far away, no foreground person",
+ 18: "an old document with the name 'EDWARD' written in brown ink, a plain goose-feather quill and an inkwell beside it",
+ 19: "a teenage boy in a blue sailor jacket reading a letter by a small candle lantern made of pierced tin on a ship's deck at dusk, while older sailors play dice on a barrel",
+ 22: "a Royal Navy warship of 1702 under full sail, cannon ports open, a plain red flag at the stern",
+ 24: "a small fleet of only a few warships with plain red flags on a wide empty ocean",
+ 25: "an official parchment document with a royal seal and red ribbon, titled 'LETTER OF MARQUE', on a desk, no flags",
+ 26: "a privateer ship firing a warning shot at a Spanish merchant galleon flying only a white flag with a red ragged diagonal cross, white smoke, no damage shown",
+ 27: "sailors carrying crates and barrels from a captured ship onto their own, a man with a ledger and a feather quill counting, no flags",
+ 28: "a Caribbean sea full of sailing ships, merchants and privateers, seen from high above, turquoise water, no flags, no black flags",
+ 32: f"{YT} and other sailors looking from a small sloop at a passing rich merchant ship with no flags",
+ 34: "a ruined town of Nassau on New Providence island in the Bahamas: broken fort walls with an empty broken flagpole, tents and shacks on the beach, ships in the harbour with no flags",
+ 35: "an empty governor's chair in a ruined colonial house with a cracked portrait of a queen on the wall, dust and broken furniture, no flags",
+ 36: "a crowded beach camp of pirates with tents, campfires, torches and barrels, many ships anchored offshore, sunset",
+ 37: f"{HG} at a table with a map, a ruined fort with no flag behind him",
+ 41: f"{HG} raising his hand to stop his men as a big English merchant ship with a plain red flag passes",
+ 42: "a crew of angry pirates on deck shouting and pointing at a passing big merchant ship with a plain red flag",
+})
 for _k, _v in FIXES.items(): S[_k - 1] = S[_k - 1][:3] + (_v,)
 STYLE_REFS = ["5d5f0d40-6d72-4644-b3e1-0f824c81becb", "8e1e1260-e11b-4083-a4d6-5f15a0a4008c"]
 PREF = {"Blackbeard": "64ab2696-2fee-48bc-b502-ec9a39854ea2", "young Edward Teach": "70cd1c4f-fd75-4dd8-b6f7-7c8542d32bdc",
@@ -221,10 +247,8 @@ STYLE = ("Use reference images 1 and 2 ONLY for drawing style: clean editorial c
          "flat muted colours, minimal cel shading, calm simple backgrounds, period-accurate Caribbean and American colonies around 1700-1718. "
          "Do not copy any person or scene from them. ")
 # Rules added after the G3 review (modern Union Jacks, tricolours, a red-cross chest and Maynard look-alikes slipped in)
-RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirates, the old British red ensign "
-         "(red flag, small canton with the red cross of St George over the white saltire of St Andrew on blue, NO red diagonal cross) for British ships, "
-         "plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
-         "no matches, no lighthouses, no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
+RULES = ("Year 1700-1718: avoid national flags; if a flag is needed use ONLY plain black for pirates, a plain red flag for British ships, plain white for French ships. Never the modern Union Jack, never the French tricolour, never modern Spanish colours, no red-cross emblems, "
+         "no matches, no lighthouses, no metal pen nibs (quills are plain goose feathers), no glass hurricane or kerosene lamps (only candle lanterns), no modern objects. Unnamed men must not wear a dark blue naval coat with gold buttons, and must not have a long black braided beard. ")
 def request(i):
     p, l, frac, desc = S[i - 1]
     medias = [{"role": "image_references", "value": v} for v in STYLE_REFS]
