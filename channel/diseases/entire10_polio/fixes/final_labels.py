@@ -24,10 +24,22 @@ def render(name):
     pts,heads=arrow_pts(a0,a1,b*1.2);w=5*SS
     stroke(d,pts,w,ink);[stroke(d,h,w,ink) for h in heads]
     d.multiline_text((tx*SS,ty*SS),txt,font=f,anchor='mm',align='center',fill=ink,spacing=4*SS)
-    lay=lay.resize((W,H),Image.LANCZOS)
-    a=lay.split()[3].filter(ImageFilter.MaxFilter(11)).filter(ImageFilter.GaussianBlur(8))
-    g=Image.new('RGBA',(W,H),(255,250,236,0));g.putalpha(a.point(lambda v:min(255,int(v*1.0))));im=Image.alpha_composite(im,g)
-    out=Image.alpha_composite(im,lay).convert('RGB');out.save(Lb.SRC+name+'.jpg',quality=95);return out
+    # separate layers for animation: arrow and text, each with its own glow
+    def glowed(L):
+        L=L.resize((W,H),Image.LANCZOS)
+        a=L.split()[3].filter(ImageFilter.MaxFilter(11)).filter(ImageFilter.GaussianBlur(8))
+        g=Image.new('RGBA',(W,H),(255,250,236,0));g.putalpha(a)
+        return Image.alpha_composite(g,L)
+    LA=Image.new('RGBA',(W*SS,H*SS),(0,0,0,0));da=ImageDraw.Draw(LA)
+    stroke(da,pts,w,ink);[stroke(da,h,w,ink) for h in heads]
+    LT=Image.new('RGBA',(W*SS,H*SS),(0,0,0,0));ImageDraw.Draw(LT).multiline_text((tx*SS,ty*SS),txt,font=f,anchor='mm',align='center',fill=ink,spacing=4*SS)
+    GA,GT=glowed(LA),glowed(LT)
+    import os,json;os.makedirs('assets/plague/ep10/ov',exist_ok=True)
+    GA.save(f'assets/plague/ep10/ov/{name}_arrow.png');GT.save(f'assets/plague/ep10/ov/{name}_text.png')
+    meta=json.load(open('assets/plague/ep10/ov/meta.json')) if os.path.exists('assets/plague/ep10/ov/meta.json') else {}
+    meta[name]={'src':src,'a0':list(a0),'a1':list(a1),'tc':[tx,ty],'size':[W,H]}
+    json.dump(meta,open('assets/plague/ep10/ov/meta.json','w'))
+    out=Image.alpha_composite(Image.alpha_composite(im,GA),GT).convert('RGB');out.save(Lb.SRC+name+'.jpg',quality=95);return out
 if __name__=='__main__':
     ims=[render(n) for n in Lb.S]
     for k in range(0,len(ims),6):
