@@ -7,13 +7,22 @@ def short(a0,a1,L=95):
     return a0 if n<=L else a0, (a0[0]+dx*L/n,a0[1]+dy*L/n)
 def render(name):
     src,txt,(tx,ty),a0,a1,b=Lb.S[name]
-    a0,a1=short(a0,a1)
+    f=ImageFont.truetype(Lb.FONT,60*SS)
+    bb=ImageDraw.Draw(Image.new('L',(10,10))).multiline_textbbox((tx*SS,ty*SS),txt,font=f,anchor='mm',align='center',spacing=4*SS)
+    x0,y0,x1,y1=[v/SS for v in bb]
+    # direction from text centre to target
+    dx,dy=a1[0]-tx,a1[1]-ty;n=math.hypot(dx,dy);ux,uy=dx/n,dy/n
+    # leave the text box along that direction, plus a gap
+    t=min((x1-tx)/abs(ux) if ux else 1e9,(y1-ty)/abs(uy) if uy else 1e9)
+    s0=(tx+ux*(t+16),ty+uy*(t+16))
+    rem=math.hypot(a1[0]-s0[0],a1[1]-s0[1])
+    Lr=max(45,min(85,rem-70))      # stop well before the subject
+    a0,a1=s0,(s0[0]+ux*Lr,s0[1]+uy*Lr)
     im=Image.open(Lb.SRC+src+'.jpg').convert('RGBA');W,H=im.size
     ink=(20,18,16,255)
     lay=Image.new('RGBA',(W*SS,H*SS),(0,0,0,0));d=ImageDraw.Draw(lay)
     pts,heads=arrow_pts(a0,a1,b*1.2);w=5*SS
     stroke(d,pts,w,ink);[stroke(d,h,w,ink) for h in heads]
-    f=ImageFont.truetype(Lb.FONT,60*SS)
     d.multiline_text((tx*SS,ty*SS),txt,font=f,anchor='mm',align='center',fill=ink,spacing=4*SS)
     lay=lay.resize((W,H),Image.LANCZOS)
     a=lay.split()[3].filter(ImageFilter.MaxFilter(11)).filter(ImageFilter.GaussianBlur(8))
