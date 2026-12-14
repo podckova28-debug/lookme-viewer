@@ -25,14 +25,14 @@ This is the entire history of polio, told with a little help from Mr. Summer him
 CHAPTERS
 0:00 Summer, 1952
 0:33 Who is polio?
-1:16 Where did he come from?
+1:18 Where did he come from?
 1:49 What he does to you
-2:21 The first epidemics
-2:54 Roosevelt and the March of Dimes
-3:22 The iron lung
+2:23 The first epidemics
+2:57 Roosevelt and the March of Dimes
+3:25 The iron lung
 3:57 Jonas Salk
 4:31 The Cutter disaster
-4:43 Sabin and the sugar cube
+4:44 Sabin and the sugar cube
 5:20 What he leaves behind
 5:49 Polio today
 6:13 Almost gone
