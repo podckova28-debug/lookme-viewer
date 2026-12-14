@@ -1,12 +1,12 @@
 # Эпизод 10 · The ENTIRE History of Polio · пакет для загрузки
 
-- Видео: `polio_ep10_upload.mp4` (1920×1080, 8:15), пересобрано из исходников серии.
+- Видео: `polio_ep10_upload.mp4` (1920×1080, 6:37), пересобрано из исходников серии.
 - Обложки 1280×720 («Тест и сравнение»): главная `thumb_1_summercold.jpg` (злодей «just a summer cold»), ещё `thumb_2_swimmingonce.jpg`, `thumb_3_vacation.jpg`, `thumb_4_dontgoin.jpg`.
 - Раскрытие ИИ (Altered or synthetic content) = ДА.
 
 ## Название
 ```
-The ENTIRE History of Polio in 8 Minutes
+The ENTIRE History of Polio in 7 Minutes
 ```
 Запасные:
 ```
@@ -24,18 +24,18 @@ This is the entire history of polio, told with a little help from Mr. Summer him
 
 CHAPTERS
 0:00 Summer, 1952
-0:43 Who is polio?
-1:36 Where did he come from?
-2:18 What he does to you
-2:59 The first epidemics
-3:40 Roosevelt and the March of Dimes
-4:15 The iron lung
-4:58 Jonas Salk
-5:41 The Cutter disaster
-5:56 Sabin and the sugar cube
-6:41 What he leaves behind
-7:17 Polio today
-7:47 Almost gone
+0:33 Who is polio?
+1:16 Where did he come from?
+1:49 What he does to you
+2:21 The first epidemics
+2:54 Roosevelt and the March of Dimes
+3:22 The iron lung
+3:57 Jonas Salk
+4:31 The Cutter disaster
+4:43 Sabin and the sugar cube
+5:20 What he leaves behind
+5:49 Polio today
+6:13 Almost gone
 
 Sources are listed in the pinned comment.
 
