@@ -1,0 +1,50 @@
+import json,math,sys
+from PIL import Image,ImageDraw,ImageFont,ImageFilter
+FONT='/home/user/lookme-viewer/channel/diseases/fonts/CaveatBrush-Regular.ttf'
+SRC='assets/plague/ep10/frames/'
+# name: (src, text, text_xy(center), arrow_from, arrow_to, bend)
+S={
+ 'c04a_L':('c04a','yes, this is polio',(1010,95),(870,120),(712,170),-.3),
+ 'd02a_L':('d02a','a million of him\nfit across a pin head',(830,640),(660,630),(535,603),-.3),
+ 'c08a_L':('c08a','just visiting',(250,240),(380,250),(565,250),-.3),
+ 'c11a_L':('c11a','clean water',(1110,90),(1080,140),(1010,215),.3),
+ 'c13a_L':('c13a','totally harmless',(1010,110),(860,120),(690,150),-.3),
+ 'c16a_L':('c16a','his big city debut',(380,520),(480,480),(585,360),-.3),
+ 'c19a_L':('c19a','one dime',(1060,120),(950,140),(805,185),.3),
+ 'c24a_L':('c24a','his own dead virus',(1000,60),(1080,110),(1060,470),-.2),
+ 'c27a_L':('c27a','only 1 of 3 types left',(330,100),(470,140),(640,240),-.3),
+ 'c29a_L':('c29a','ramps: thanks, polio',(330,90),(300,140),(240,420),.3),
+ 'c31a_L':('c31a','almost gone',(330,280),(450,270),(640,200),-.3),
+ 'c01c_L':('c01c','millions of children',(330,120),(240,170),(255,330),.3),
+ 'c18b_L':('c18b','millions of dimes',(1050,120),(950,140),(780,220),.3),
+ 'c23a_L':('c23a','beaten by a dead virus',(420,90),(470,130),(600,320),-.3),
+ 'c26a_L':('c26a','two drops',(520,110),(580,150),(745,440),-.3),
+ 'c32a_L':('c32a','not gone yet',(900,560),(880,520),(775,390),.3),
+ 'c33a_L':('c33a','next: typhus',(1000,330),(880,320),(720,330),-.3),
+}
+def arrow(d,p0,p1,bend,w=6):
+    (x0,y0),(x1,y1)=p0,p1; mx,my=(x0+x1)/2,(y0+y1)/2; dx,dy=x1-x0,y1-y0
+    cx,cy=mx-dy*bend,my+dx*bend
+    pts=[((1-t)**2*x0+2*(1-t)*t*cx+t*t*x1,(1-t)**2*y0+2*(1-t)*t*cy+t*t*y1) for t in [i/40 for i in range(41)]]
+    for halo,col in ((w+8,(255,255,255,235)),(w,(20,18,16,255))):
+        d.line(pts,fill=col,width=halo,joint='curve')
+        ang=math.atan2(y1-pts[-4][1],x1-pts[-4][0]);L=24
+        for s in (2.6,-2.6):
+            d.line([(x1,y1),(x1+L*math.cos(ang+s),y1+L*math.sin(ang+s))],fill=col,width=halo)
+def draw(name):
+    src,txt,(tx,ty),a0,a1,b=S[name]
+    im=Image.open(SRC+src+'.jpg').convert('RGBA');W,H=im.size
+    L=Image.new('RGBA',im.size,(0,0,0,0));d=ImageDraw.Draw(L)
+    f=ImageFont.truetype(FONT,58)
+    d.multiline_text((tx,ty),txt,font=f,anchor='mm',align='center',fill=(255,255,255,240),stroke_width=9,stroke_fill=(255,255,255,240),spacing=4)
+    arrow(d,a0,a1,b)
+    d.multiline_text((tx,ty),txt,font=f,anchor='mm',align='center',fill=(20,18,16,255),spacing=4)
+    im=Image.alpha_composite(im,L).convert('RGB');im.save(SRC+name+'.jpg',quality=94);return im
+if __name__=='__main__':
+    names=sys.argv[1:] or list(S)
+    ims=[draw(n) for n in names]
+    from PIL import Image as I
+    for k in range(0,len(ims),4):
+        s=I.new('RGB',(1344*2,752*2),'white')
+        for j,im in enumerate(ims[k:k+4]): s.paste(im,((j%2)*1344,(j//2)*752))
+        s.save(f'qc/lab{k//4}.jpg',quality=85)
