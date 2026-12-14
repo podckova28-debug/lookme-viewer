@@ -22,24 +22,32 @@ S={
  'c32a_L':('c32a','not gone yet',(900,560),(880,520),(775,390),.3),
  'c33a_L':('c33a','next: typhus',(1000,330),(880,320),(720,330),-.3),
 }
-def arrow(d,p0,p1,bend,w=6):
-    (x0,y0),(x1,y1)=p0,p1; mx,my=(x0+x1)/2,(y0+y1)/2; dx,dy=x1-x0,y1-y0
+SS=4
+def _stroke(d,pts,w,col):
+    d.line(pts,fill=col,width=w)
+    r=w/2
+    for x,y in pts: d.ellipse((x-r,y-r,x+r,y+r),fill=col)
+def arrow(d,p0,p1,bend,w=5):
+    (x0,y0),(x1,y1)=[(x*SS,y*SS) for x,y in (p0,p1)]
+    mx,my=(x0+x1)/2,(y0+y1)/2; dx,dy=x1-x0,y1-y0
     cx,cy=mx-dy*bend,my+dx*bend
-    pts=[((1-t)**2*x0+2*(1-t)*t*cx+t*t*x1,(1-t)**2*y0+2*(1-t)*t*cy+t*t*y1) for t in [i/40 for i in range(41)]]
-    for halo,col in ((w+8,(255,255,255,235)),(w,(20,18,16,255))):
-        d.line(pts,fill=col,width=halo,joint='curve')
-        ang=math.atan2(y1-pts[-4][1],x1-pts[-4][0]);L=24
-        for s in (2.6,-2.6):
-            d.line([(x1,y1),(x1+L*math.cos(ang+s),y1+L*math.sin(ang+s))],fill=col,width=halo)
+    pts=[((1-t)**2*x0+2*(1-t)*t*cx+t*t*x1,(1-t)**2*y0+2*(1-t)*t*cy+t*t*y1) for t in [i/120 for i in range(121)]]
+    tx,ty=pts[-1][0]-pts[-6][0],pts[-1][1]-pts[-6][1];ang=math.atan2(ty,tx);L=22*SS
+    heads=[[(x1,y1),(x1-L*math.cos(ang-s),y1-L*math.sin(ang-s))] for s in (0.45,-0.45)]
+    for ww,col in ((w+6,(255,255,255,230)),(w,(20,18,16,255))):
+        _stroke(d,pts,ww*SS,col)
+        for h in heads: _stroke(d,h,ww*SS,col)
 def draw(name):
     src,txt,(tx,ty),a0,a1,b=S[name]
     im=Image.open(SRC+src+'.jpg').convert('RGBA');W,H=im.size
-    L=Image.new('RGBA',im.size,(0,0,0,0));d=ImageDraw.Draw(L)
-    f=ImageFont.truetype(FONT,58)
-    d.multiline_text((tx,ty),txt,font=f,anchor='mm',align='center',fill=(255,255,255,240),stroke_width=9,stroke_fill=(255,255,255,240),spacing=4)
-    arrow(d,a0,a1,b)
-    d.multiline_text((tx,ty),txt,font=f,anchor='mm',align='center',fill=(20,18,16,255),spacing=4)
-    im=Image.alpha_composite(im,L).convert('RGB');im.save(SRC+name+'.jpg',quality=94);return im
+    A=Image.new('RGBA',(W*SS,H*SS),(0,0,0,0));arrow(ImageDraw.Draw(A),a0,a1,b)
+    A=A.resize((W,H),Image.LANCZOS)
+    T=Image.new('RGBA',(W*SS,H*SS),(0,0,0,0));d=ImageDraw.Draw(T)
+    f=ImageFont.truetype(FONT,58*SS)
+    d.multiline_text((tx*SS,ty*SS),txt,font=f,anchor='mm',align='center',fill=(255,255,255,235),stroke_width=7*SS,stroke_fill=(255,255,255,235),spacing=4*SS)
+    d.multiline_text((tx*SS,ty*SS),txt,font=f,anchor='mm',align='center',fill=(20,18,16,255),spacing=4*SS)
+    T=T.resize((W,H),Image.LANCZOS)
+    im=Image.alpha_composite(Image.alpha_composite(im,A),T).convert('RGB');im.save(SRC+name+'.jpg',quality=95);return im
 if __name__=='__main__':
     names=sys.argv[1:] or list(S)
     ims=[draw(n) for n in names]
