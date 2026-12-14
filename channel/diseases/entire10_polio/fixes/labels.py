@@ -4,23 +4,23 @@ FONT='/home/user/lookme-viewer/channel/diseases/fonts/CaveatBrush-Regular.ttf'
 SRC='assets/plague/ep10/frames/'
 # name: (src, text, text_xy(center), arrow_from, arrow_to, bend)
 S={
- 'c04a_L':('c04a','yes, this is polio',(1010,95),(870,120),(712,170),-.3),
+ 'c04a_L':('c04a','yes, this is polio',(417,477),(870,120),(712,170),-.3),
  'd02a_L':('d02a','a million of him\nfit across a pin head',(930,650),(660,630),(535,603),-.3),
- 'c08a_L':('c08a','just visiting',(250,240),(380,250),(565,250),-.3),
- 'c11a_L':('c11a','clean water',(1110,90),(1080,140),(1010,215),.3),
- 'c13a_L':('c13a','totally harmless',(1120,110),(860,120),(690,150),-.3),
- 'c16a_L':('c16a','his big city debut',(380,520),(480,480),(585,360),-.3),
+ 'c08a_L':('c08a','just visiting',(836,580),(380,250),(565,250),-.3),
+ 'c11a_L':('c11a','clean water',(1159,55),(1080,140),(1010,215),.3),
+ 'c13a_L':('c13a','totally harmless',(969,53),(860,120),(690,150),-.3),
+ 'c16a_L':('c16a','his big city debut',(867,53),(480,480),(585,360),-.3),
  'c19a_L':('c19a','one dime',(1060,120),(950,140),(805,185),.3),
- 'c24a_L':('c24a','his own dead virus',(1000,60),(1080,110),(1060,470),-.2),
- 'c27a_L':('c27a','only 1 of 3 types left',(230,80),(470,140),(640,240),-.3),
- 'c29a_L':('c29a','ramps: thanks, polio',(330,90),(300,140),(240,420),.3),
- 'c31a_L':('c31a','almost gone',(230,320),(450,270),(640,200),-.3),
+ 'c24a_L':('c24a','his own dead virus',(1004,632),(1080,110),(1060,470),-.2),
+ 'c27a_L':('c27a','only 1 of 3 types left',(292,134),(470,140),(640,240),-.3),
+ 'c29a_L':('c29a','ramps: thanks, polio',(425,150),(300,140),(240,420),.3),
+ 'c31a_L':('c31a','almost gone',(891,53),(450,270),(640,200),-.3),
  'c01c_L':('c01c','millions of children',(250,60),(240,170),(255,330),.3),
- 'c18b_L':('c18b','millions of dimes',(1050,120),(950,140),(780,220),.3),
- 'c23a_L':('c23a','beaten by a dead virus',(420,90),(470,130),(600,320),-.3),
- 'c26a_L':('c26a','two drops',(320,80),(580,150),(745,440),-.3),
- 'c32a_L':('c32a','not gone yet',(1110,640),(880,520),(775,390),.3),
- 'c33a_L':('c33a','next: typhus',(1000,330),(880,320),(720,330),-.3),
+ 'c18b_L':('c18b','millions of dimes',(378,240),(950,140),(780,220),.3),
+ 'c23a_L':('c23a','beaten by a dead virus',(811,157),(470,130),(600,320),-.3),
+ 'c26a_L':('c26a','two drops',(280,80),(580,150),(745,440),-.3),
+ 'c32a_L':('c32a','not gone yet',(1183,251),(880,520),(775,390),.3),
+ 'c33a_L':('c33a','next: typhus',(900,330),(880,320),(720,330),-.3),
 }
 SS=4
 def _stroke(d,pts,w,col):
