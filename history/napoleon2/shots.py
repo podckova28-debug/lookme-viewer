@@ -235,3 +235,5 @@ if __name__ == "__main__":
     elif len(sys.argv) > 2:
         a, b = int(sys.argv[1]), int(sys.argv[2])
         print(json.dumps([request(i) for i in range(a, b + 1) if i not in REUSE]))
+# Handwritten notes that only repeat a date/number already drawn in the picture are not laid on the paper (user 15.12).
+DROP_NOTES = {8: "all", 17: "all", 27: "all", 130: "all"}   # 4, 59: note removed in the image

@@ -216,3 +216,5 @@ if __name__ == "__main__":
         print(json.dumps([request(i) for i in range(a, b + 1) if i not in REUSE]))
 # punchline rubber stamps (house style): frame -> text
 STAMPS = {}   # stamps removed: they duplicated the handwritten notes (user, 15.12)
+# Handwritten notes that only repeat a date/number/word already drawn in the picture are not laid on the paper (user 15.12).
+DROP_NOTES = {9: "all", 10: "all", 16: "all", 28: "all", 42: "all", 71: "all", 96: "all", 97: "all", 101: "all", 112: "all"}   # 100: note removed in the image
