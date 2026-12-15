@@ -29,8 +29,12 @@ def has_text(k):
     p, l, d, n = SHOTS[k - 1]
     return bool(n and n.strip())
 
+# frames where the note mask also caught eyes/hats, scoreboards or printed text on objects (QA 15.12): no writing effect
+NO_WRITE = {7, 13, 38, 40, 44, 55, 57, 69, 77, 97, 100, 101, 103, 110, 111, 114, 116, 120, 122, 123, 128, 134, 135, 139, 159, 160, 165}
+
 def effect(i, f):
     if f in CLIPS: return "clip"
+    if f in NO_WRITE: return "pop"
     return "write" if has_text(f) else ("pop" if i % 2 else "push")
 
 WRITE_START, WRITE_T = 0.12, 0.7     # handwritten notes and arrows are "written" left to right
