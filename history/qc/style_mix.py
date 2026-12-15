@@ -10,7 +10,7 @@ dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=d
 sfx = json.load(open(f"{WORK}/style/sfx.json"))
 inp = ["-i", V, "-ss", f"{T0:.3f}", "-t", f"{dur:.3f}", "-i", f"{WORK}/narr.wav", "-stream_loop", "-1", "-i", MUSIC]
 fc = ["[1:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[v][key]",
-      "[2:a]aresample=48000,aformat=channel_layouts=stereo,volume=-24dB,afade=t=in:d=1[m0]",
+      "[2:a]aresample=48000,aformat=channel_layouts=stereo,volume=-28dB,afade=t=in:d=1[m0]",
       "[m0][key]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=500[m]"]
 mix = ["[v]", "[m]"]
 for j, (t, f, db) in enumerate(sfx):
