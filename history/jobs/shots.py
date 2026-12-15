@@ -214,3 +214,5 @@ if __name__ == "__main__":
     elif len(sys.argv) > 2:
         a, b = int(sys.argv[1]), int(sys.argv[2])
         print(json.dumps([request(i) for i in range(a, b + 1) if i not in REUSE]))
+# punchline rubber stamps (house style): frame -> text
+STAMPS = {4: "LEGEND", 8: "YOU", 25: "TWO STEVES", 31: "ZZZ...", 39: "NOPE", 65: "FIRED", 74: "NOT BAD", 80: "HIT!", 94: "ALIVE", 96: "AGAIN", 104: "ONE DEVICE", 116: "WOZ DID"}
