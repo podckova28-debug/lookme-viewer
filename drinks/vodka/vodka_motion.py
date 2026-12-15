@@ -9,7 +9,8 @@ import numpy as np
 from PIL import Image, ImageFilter
 sys.path.insert(0, "/home/user/lookme-viewer/drinks/vodka")
 from shots import SHOTS
-from textmask import find_notes
+from textmask import find_notes_ocr
+OCR = {int(k): v for k, v in json.load(open('/home/user/lookme-viewer/drinks/vodka/frames/ocr.json')).items()}
 
 W, H, FPS = 1920, 1080, 30
 FR = "/home/user/lookme-viewer/drinks/vodka/frames"
@@ -74,7 +75,7 @@ def still_frames(i, f, n, kind):
         src = Image.open(f"{FR}/f{f:02d}.png").convert("RGB")
         tw, th = base_size(src); ox, oy = (W - tw) // 2, (H - th) // 2; sx = tw / src.width
         notes = []
-        for m, (x0, y0, x1, y1) in find_notes(src):
+        for m, (x0, y0, x1, y1) in find_notes_ocr(src, OCR.get(f, []), SHOTS[f - 1][3]):
             mm = np.zeros((H, W), bool)
             mm[oy:oy + th, ox:ox + tw] = np.asarray(Image.fromarray(m.astype(np.uint8) * 255).resize((tw, th), Image.NEAREST)) > 127
             mm = nd_dilate(mm)
