@@ -14,6 +14,8 @@ T1 = float(sys.argv[4]) if len(sys.argv) > 4 else None
 sys.path.insert(0, EP)
 import shots
 STAMPS = getattr(shots, "STAMPS", {}); REUSE = getattr(shots, "REUSE", {})
+DROP_NOTES = getattr(shots, "DROP_NOTES", {})   # pic -> "all" or list of note-slip indices (top-to-bottom) not to lay on the paper
+                                                 # (user 15.12: a handwritten date that repeats a date already drawn in the picture)
 PARTS = [p for p, *_ in shots.SHOTS]
 W, H, FPS = 1920, 1080, 30
 FONT = "/home/user/lookme-viewer/history/fonts/BebasNeue-Regular.ttf"
@@ -92,6 +94,11 @@ def prep(k):
             if m.sum() < 150: continue
             c, (x0, y0) = cutout(rgb, nd.binary_dilation(m, iterations=1), seed=k * 31 + g, border=14)
             pieces.append(("note", c, x0, y0))
+    dn = DROP_NOTES.get(k)
+    if dn:
+        notes = sorted([p for p in pieces if p[0] == "note"], key=lambda p: p[3])
+        drop = notes if dn == "all" else [notes[i] for i in dn if i < len(notes)]
+        pieces = [p for p in pieces if not any(p is d for d in drop)]
     ox, oy = (W - im.width) // 2, (H - im.height) // 2
     rng = random.Random(k)
     out = []
