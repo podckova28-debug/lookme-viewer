@@ -1,5 +1,5 @@
 # Motion test for the new production style (first ~24 s of the vodka episode).
-# Effects done in code (no credits): line "boil" (hand-drawn jitter at 8 fps), pop-in with overshoot for object frames,
+# Effects done in code (no credits): pop-in with overshoot for object frames,
 # slow push-in, whip-pan transitions with motion blur; AI image-to-video clips (Grok Lite, 5 cr) where available.
 # Run from the scratchpad: python3 demo_motion.py  -> vodka_demo.mp4
 import json, os, subprocess, random, math, sys
@@ -36,7 +36,7 @@ def still_frames(f, n):
     jit = (0, 0, 0)
     for i in range(n):
         t = i / FPS
-        if i % 4 == 0: jit = (rnd.uniform(-1.2, 1.2), rnd.uniform(-1.2, 1.2), rnd.uniform(-0.18, 0.18))  # boil at ~8 fps
+        # boil removed (user: jitter looks bad)
         z = 1 + 0.035 * i / max(1, n)                                                                       # slow push-in
         if f in POP: z *= 0.80 + 0.20 * ease_back(min(1, t / 0.35))
         im = base.rotate(jit[2], resample=Image.BICUBIC, fillcolor="white")
