@@ -1,7 +1,7 @@
 # Эпизод 10 · The ENTIRE History of Polio · пакет для загрузки
 
 - Видео: `polio_ep10_upload.mp4` (1920×1080, 6:19), пересобрано из исходников серии.
-- Обложка: `thumbnail_1280x720.jpg` (злодей Mr. Summer, бассейн → железное лёгкое, стикманы, POLIO). Для «Тест и сравнение»: `thumb_1_summercold.jpg` («just a summer cold») и `thumb_9_villain_lung.jpg`.
+- Обложка: `thumbnail_1280x720.jpg` (= thumb_15: бассейн → злодей у железного лёгкого, POLIO). Для «Тест и сравнение»: `thumb_16.jpg` (злодей-спасатель, SUMMER 1952) и `thumb_17.jpg` (палата с железными лёгкими).
 - Раскрытие ИИ (Altered or synthetic content) = ДА.
 
 ## Название
