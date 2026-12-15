@@ -1,7 +1,7 @@
 # Эпизод 10 · The ENTIRE History of Polio · пакет для загрузки
 
 - Видео: `polio_ep10_upload.mp4` (1920×1080, 6:19), пересобрано из исходников серии.
-- Обложки 1280×720 («Тест и сравнение»): главная `thumb_1_summercold.jpg` (злодей «just a summer cold»), ещё `thumb_2_swimmingonce.jpg`, `thumb_3_vacation.jpg`, `thumb_4_dontgoin.jpg`.
+- Обложка: `thumbnail_1280x720.jpg` (злодей Mr. Summer, бассейн → железное лёгкое, стикманы, POLIO). Для «Тест и сравнение»: `thumb_1_summercold.jpg` («just a summer cold») и `thumb_9_villain_lung.jpg`.
 - Раскрытие ИИ (Altered or synthetic content) = ДА.
 
 ## Название
