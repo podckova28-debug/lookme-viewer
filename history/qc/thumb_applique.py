@@ -14,6 +14,7 @@ args = [a for a in sys.argv[1:] if not a.startswith("--")]
 ART, OUT, BIG = args[0], args[1], args[2]
 SMALL = args[3] if len(args) > 3 else ""
 RIGHT = "--right" in sys.argv
+BIGART = "--big" in sys.argv   # one large scene piece; title strip overlaps its edge, taped
 BGS = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--bg=")]
 PROPS = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--props=")]   # image with separate objects on white   # scene frames (white bg) laid behind as tilted paper cut-outs
 
@@ -116,14 +117,14 @@ areas = nd.sum(np.ones_like(lab), lab, range(1, n + 1))
 keep = [i + 1 for i, a in enumerate(areas) if a > 0.004 * ink.size]
 mask = nd.binary_fill_holes(np.isin(lab, keep))
 card = cut(rgb, mask, 5, border=14)
-s = min(W * 0.60 / card.width, H * 0.98 / card.height)
+s = min(W * (0.72 if BIGART else 0.60) / card.width, H * (1.0 if BIGART else 0.98) / card.height)
 card = card.resize((int(card.width * s), int(card.height * s)), Image.LANCZOS)
 ax = W - card.width - 18 if RIGHT else 18
 put(base, card, ax, (H - card.height) // 2 + 6, rot=-1.5 if RIGHT else 1.5)
 
 # --- title on a torn white paper strip, optional small line on a red strip
 d0 = ImageDraw.Draw(base)
-zone_l, zone_r = (30, int(W * 0.38)) if RIGHT else (int(W * 0.63), W - 24)
+zone_l, zone_r = (30, int(W * 0.38)) if RIGHT else ((int(W * 0.56), W - 20) if BIGART else (int(W * 0.63), W - 24))
 zw = zone_r - zone_l
 
 def strip(text, size, fg, bgc, seed, pad=(26, 10)):
@@ -143,7 +144,10 @@ while True:
     if big.width <= zw or size < 70: break
     size -= 6
 cy = H // 2 - (40 if SMALL else 0)
-put(base, big, zone_l + (zw - big.width) // 2, cy - big.height // 2, rot=-3)
+bx, by = zone_l + (zw - big.width) // 2, cy - big.height // 2
+put(base, big, bx, by, rot=-3)
+if BIGART:
+    tape(base, bx - 40, by + big.height // 2 - 20, 70)
 if SMALL:
     sm_size = 104
     while True:
