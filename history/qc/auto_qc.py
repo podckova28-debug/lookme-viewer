@@ -82,7 +82,7 @@ if a.stage == "video":
     info = json.loads(probe("format=duration,size:stream=codec_type,width,height", a.video))
     size = int(info["format"]["size"]); dur = float(info["format"]["duration"])
     vs = [s for s in info["streams"] if s["codec_type"] == "video"]; au = [s for s in info["streams"] if s["codec_type"] == "audio"]
-    if size > 100e6: fails.append(f"video {size/1e6:.1f} MB > 100 MB (GitHub limit)")
+    if size > 104.8e6: fails.append(f"video {size/1e6:.1f} MB > 100 MiB (GitHub limit)")
     if not vs or (vs[0]["width"], vs[0]["height"]) != (1920, 1080): fails.append("video is not 1920x1080")
     if not au: fails.append("no audio track")
     if abs(dur - t["total"]) > 1.0: fails.append(f"video {dur:.1f}s vs timeline {t['total']:.1f}s")
