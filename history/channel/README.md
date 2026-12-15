@@ -1,11 +1,15 @@
-# Канал «The Entire Life Of» — пакет для создания (15.12.2026)
+# Канал «Cutout Lives» — пакет для создания (15.12.2026)
 
 Канал создаёте вы, публикуете тоже вы. Здесь всё, что нужно вставить.
 
 ## Название и handle
-- **Название:** The Entire Life Of
-- **Handle:** @TheEntireLifeOf. По vidIQ 15.12.2026 свободен (0 каналов).
-  Если YouTube всё же не даст: @TheEntireLifeOfTV или @EntireLifeOf.
+- **Название:** Cutout Lives. Нейтральное, из двух слов, отсылает к стилю «аппликация».
+- **Handle:** @CutoutLives. По vidIQ на 15.12.2026 канала с таким названием нет.
+- Формула роликов не меняется: «The Entire Life of <ИМЯ> (<интрига>)».
+- Проверено в vidIQ 15.12.2026:
+  - свободны: Cutout Lives, Inked Lives (по-английски «inked» значит «в татуировках»), Lifeprint и Lifeworks (это бренды, их не берём);
+  - заняты: Paper Lives, Whole Lives (уже двое в той же нише), Lifelines, Lifespan, Lifetold, Storied (PBS, 1,1 млн).
+  - The Entire Life Of тоже свободно, но пользователь попросил короче и нейтральнее.
 
 ## Аватар — `avatar_800x800.jpg`
 Стикмен в двууголке выглядывает из золотой рамы на красном акварельном круге. Это тушь с акварелью, как в роликах. Читается и в маленьком кружке на 98 px.
@@ -13,7 +17,7 @@
 
 ## Баннер — `banner_2560x1440.jpg`
 По бокам на ленте времени стоят герои разных эпох: царица, девушка-рыцарь, император на коне, изобретатель, лётчица, парень в водолазке.
-В центре: «THE ENTIRE / LIFE OF» на красном мазке и строка «WHOLE LIVES · ABOUT 7 MINUTES · NEW EVERY WEEK».
+В центре: «CUTOUT LIVES» на красном мазке и строка «WHOLE LIVES · ABOUT 7 MINUTES · NEW EVERY WEEK».
 Название и строка под ним стоят в безопасной зоне 1546×423, поэтому видны на телефоне. Герои по краям видны на компьютере и на ТВ.
 
 ## Описание канала (Настройка канала → Основные сведения)
@@ -30,7 +34,7 @@ Illustrations and narration are made with AI tools; scripts are researched and f
 
 ## Ключевые слова канала (Настройки → Канал → Ключевые слова)
 ```
-biography, biography documentary, life story, entire life, the entire life of, historical figures, famous people in history, history explained, animated history, animated biography, stick figure history, history in minutes, myths debunked, true story, world history, steve jobs, napoleon
+biography, biography documentary, life story, entire life, the entire life of, cutout lives, historical figures, famous people in history, history explained, animated history, animated biography, stick figure history, history in minutes, myths debunked, true story, world history, steve jobs, napoleon
 ```
 
 ## Настройки
@@ -41,7 +45,7 @@ biography, biography documentary, life story, entire life, the entire life of, h
 - Ссылки: не нужны. Личные контакты не указываем.
 
 ## Плейлисты
-1. **The Entire Life Of — Full Biographies** (все длинные ролики)
+1. **Full Biographies** (все длинные ролики)
 2. **Tech & Inventors** (Steve Jobs и дальше)
 3. **Emperors, Kings & Queens** (Napoleon и дальше)
 

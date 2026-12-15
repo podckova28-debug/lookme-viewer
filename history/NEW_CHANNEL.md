@@ -12,7 +12,7 @@
 | ✗ | Stick to History | — | занято: 5+ каналов, в т. ч. стикмен-история 83K |
 | ✗ | You Were There | — | занято: 5+ каналов похожих названий |
 
-Рекомендация: **The Entire Life Of** (@TheEntireLifeOf).
+Рекомендация (15.12.2026, пользователь попросил 1–2 нейтральных слова): **Cutout Lives** (@CutoutLives). Подробности в `channel/README.md`.
 
 ## Описание канала
 Entire lives, start to finish, in about seven minutes.
