@@ -47,21 +47,37 @@ for tx in T['texts']:
     tx['t0'] = round(seg['t0'] + .2, 3); tx['t1'] = round(tx['t0'] + d, 3)
 T['texts'] = [t for t in T['texts'] if t['t1'] > t['t0']]
 # gentle camera like polio: alternate push / pull / drift
-MOV = [((.5, .5, 1.0), (.5, .5, 1.07)), ((.5, .5, 1.07), (.5, .5, 1.0)), ((.47, .5, 1.06), (.53, .5, 1.06)), ((.53, .5, 1.06), (.47, .5, 1.06))]
-for i, s in enumerate(shots): a, b = MOV[i % 4]; s['from'], s['to'] = list(a), list(b); del s['src']
+MOV = [((.5, .5, 1.0), (.5, .5, 1.04)), ((.5, .5, 1.04), (.5, .5, 1.0)), ((.485, .5, 1.035), (.515, .5, 1.035)), ((.515, .5, 1.035), (.485, .5, 1.035))]
+SCHEME = lambda im: im[0] == 'd' or im in ('n05', 'n06', 'n10', 'n32')
+for i, s in enumerate(shots):
+    a, b = MOV[i % 4]
+    if SCHEME(s['img']): a, b = (.5, .5, 1.0), (.5, .5, 1.02)
+    s['from'], s['to'] = list(a), list(b); del s['src']
 ATMO = {
  'snow': 'c01a c01b c02b n01 n02 n03 c05a c17b c17c c22a n26 n27 n30 c26a c30a c31a c04a c13a c22b c23b n25'.split(),
  'sun': 'c02a n08 n11 c14a c17a n17 n16 c20a n22 n23 c20b n33 n34 n35 n36 n37 n38 c25a c12c n31 n24 n28 n29 n04 c03a n13 n12 n19 n20'.split(),
  'embers': 'c01b c04a c09a c14b c17b c10a c20d'.split(), 'rain': ['c14b'],
  'dust': 'c02a c17a n17 c07a c08a c15a n13 n16 c11a c16a c21a'.split(), 'fog': 'n09 c30a c31a n15 c32a'.split(),
 }
-for s in shots: s['fx'] = [k for k, v in ATMO.items() if s['img'] in v]
+for s in shots: s['fx'] = [k for k, v in ATMO.items() if s['img'] in v] + (['frost'] if s['img'] in ATMO['snow'] else [])
+SMOKE = {'c01a': [(.84, .2, 1.1, .6)], 'c02b': [(.88, .3, .8, .6)], 'c09a': [(.12, .62, .7, .5), (.88, .62, .7, .5)], 'c13a': [(.25, .75, 1.2)],
+ 'c14b': [(.5, .6, .9)], 'c18a': [(.72, .5, 1.6, .7)], 'n02': [(.92, .22, .8)], 'n08': [(.62, .68, .9)], 'n11': [(.5, .52, 1.0)],
+ 'c20d': [(.45, .42, 1.0), (.62, .4, .8)], 'c27a': [(.84, .4, 1.1)], 'c12b': [(.3, .25, .6)], 'c24b': [(.9, .62, .6, .5)], 'c22a': [(.36, .62, .7, .4)],
+ 'c26a': [(.86, .72, .8, .5)], 'c04a': [(.83, .8, .9, .3)], 'c01b': [(.5, .82, .8, .3)], 'c17b': [(.83, .85, .6, .3)], 'n06': [(.47, .29, .5, .4)],
+ 'd11a': [(.47, .2, .7)], 'c21a': [(.18, .45, .35)], 'c24a': [(.03, .62, .6, .5)], 'n18': [(.74, .44, .5)], 'c10a': [(.33, .75, .8, .3)]}
+LAB = {'d02a': [('a human cell', .2, .05), ('Rickettsia', .43, .06), ('body louse', .82, .94)],
+ 'n05': [("can't live alone", .36, .13), ('lives inside cells', .84, .13)],
+ 'd03a': [('the bite', .205, .25), ('it moves on', .475, .25), ('droppings', .71, .25), ('scratched in', .80, .36)]}
+for s in shots:
+    if s['img'] in SMOKE: s['smoke'] = [list(e) for e in SMOKE[s['img']]]
+    if s['img'] in LAB: s['labels'] = [{'t': a, 'x': x, 'y': y, 's': 38} for a, x, y in LAB[s['img']]]
 VILLAIN_LINES = {l.split('|')[0] for l in open('tools/plague/ep11_lines.txt') if l.split('|')[1] == 'TYPHUS'}
 lice = []
 for v in T['vo']:
-    if v['file'].split('/')[-1][:-4] in VILLAIN_LINES: lice.append({'t0': v['t'] + .3, 't1': v['t'] + 4.3, 'n': 3, 'seed': len(lice) + 7, 'size': 74})
+    k = v['file'].split('/')[-1][:-4]
+    if k in ('C04', 'L11', 'L14', 'L26', 'T02'): lice.append({'t0': v['t'] + .3, 't1': v['t'] + 4.0, 'n': 1, 'seed': len(lice) + 7, 'size': 74})
 for s in shots:
-    if s['img'] in ('c07a', 'c07b', 'c08b', 'n01', 'n07', 'n22'): lice.append({'t0': s['t0'] + .2, 't1': s['t1'], 'n': 2, 'seed': int(s['t0']) + 3, 'size': 66})
+    if s['img'] == 'c07b': lice.append({'t0': s['t0'] + .2, 't1': s['t1'], 'n': 1, 'seed': 5, 'size': 70})
 T['shots'] = shots; T['lice'] = lice; T['louse_png'] = 'assets/plague/ep11/louse.png'
 T['sfx'] += [{'kind': 'scurry', 't': round(l['t0'], 3), 'args': {'d': 2.0}, 'gain': .45} for l in lice]
 for tx in T['texts']: tx['pop'] = True

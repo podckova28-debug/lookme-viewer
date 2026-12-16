@@ -140,6 +140,7 @@ def render_shot(sh, t):
     for h in spec.get('hits', []):
         if 0 <= t - h < .6:
             amp = 22 * math.exp(-(t - h) / .16) * iw / W; x0 += math.sin((t - h) * 90) * amp; y0 += math.cos((t - h) * 73) * amp * .7
+    global CAM; CAM = (x0, y0, cw, ch, iw, ih)
     M = np.float32([[W / cw, 0, -x0 * W / cw], [0, H / ch, -y0 * H / ch]])
     return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_AREA if cw > W else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
@@ -220,12 +221,88 @@ def lice_layer(img, t):
             img[ya:yb, xa:xb] = (img[ya:yb, xa:xb] * (1 - a) + P[..., :3] * a).astype(np.uint8)
     return img
 
+CAM = (0, 0, 1, 1, 1, 1)
+def to_screen(nx, ny):
+    x0, y0, cw, ch, iw, ih = CAM; return ((nx * iw - x0) * W / cw, (ny * ih - y0) * H / ch, W / cw * iw / 1344)
+
+# ---------------- scheme labels: hand-lettered ink with cream glow, pop in one by one ----------------
+LFONT = os.path.join(ROOT, 'assets/fonts/CaveatBrush-Regular.ttf'); _lab = {}
+def label_sprite(text, size):
+    k = (text, size)
+    if k not in _lab:
+        f = ImageFont.truetype(LFONT, size * 2); bb = ImageDraw.Draw(Image.new('L', (8, 8))).multiline_textbbox((0, 0), text, font=f, align='center', spacing=4)
+        w, h = bb[2] - bb[0] + 60, bb[3] - bb[1] + 60
+        L = Image.new('RGBA', (w, h), (0, 0, 0, 0)); ImageDraw.Draw(L).multiline_text((30 - bb[0], 30 - bb[1]), text, font=f, fill=(24, 20, 16, 255), align='center', spacing=4)
+        L = L.resize((w // 2, h // 2), Image.LANCZOS)
+        a = L.split()[3].filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(5))
+        g = Image.new('RGBA', L.size, (255, 248, 232, 0)); g.putalpha(a.point(lambda v: min(255, int(v * 1.4))))
+        S_ = np.array(Image.alpha_composite(g, L)); _lab[k] = cv2.cvtColor(S_, cv2.COLOR_RGBA2BGRA)
+    return _lab[k]
+def labels_layer(img, sh, t):
+    dt = t - sh['t0']
+    for k, lb in enumerate(sh.get('labels', [])):
+        u = (dt - .35 - .5 * k) / .35
+        if u <= 0: continue
+        u = min(u, 1); sc = .6 + .48 * ease(min(u / .7, 1)) - .08 * ease(max(0, (u - .7) / .3))
+        x, y, z = to_screen(lb['x'], lb['y']); S_ = label_sprite(lb['t'], lb.get('s', 44))
+        S_ = cv2.resize(S_, None, fx=sc * z, fy=sc * z, interpolation=cv2.INTER_LINEAR); hh, ww = S_.shape[:2]
+        x0, y0 = int(x - ww / 2), int(y - hh / 2); xa, ya, xb, yb = max(x0, 0), max(y0, 0), min(x0 + ww, W), min(y0 + hh, H)
+        if xb <= xa or yb <= ya: continue
+        P = S_[ya - y0:yb - y0, xa - x0:xb - x0]; a = P[..., 3:4].astype(np.float32) / 255 * min(1, u * 2.5)
+        img[ya:yb, xa:xb] = (img[ya:yb, xa:xb] * (1 - a) + P[..., :3] * a).astype(np.uint8)
+    return img
+
+# ---------------- smoke: soft puffs rising from emitters placed in picture coordinates ----------------
+def smoke(img, sh, t):
+    em = sh.get('smoke')
+    if not em: return img
+    L = np.zeros((H // 4, W // 4), np.float32); C = np.zeros((H // 4, W // 4), np.float32)
+    for e_i, e in enumerate(em):
+        ex, ey, z = to_screen(e[0], e[1]); sc = e[2] if len(e) > 2 else 1.0; dark = e[3] if len(e) > 3 else .0
+        for p in range(14):
+            life = ((t * .22 + p / 14 + e_i * .37) % 1.0)
+            r = np.random.default_rng(e_i * 100 + p + int(t * .22 + p / 14 + e_i * .37) * 7)
+            jx, sp = r.uniform(-1, 1), r.uniform(.8, 1.2)
+            x = ex + (jx * 14 + 60 * life * math.sin(p) + 90 * life) * sc * z; y = ey - 330 * life * sp * sc * z
+            rad = (22 + 115 * life) * sc * z; a = math.sin(math.pi * min(1, life * 1.3)) * (1 - life) ** .7 * 1.1
+            cv2.circle(L, (int(x / 4), int(y / 4)), max(1, int(rad / 4)), float(a), -1, cv2.LINE_AA)
+            cv2.circle(C, (int(x / 4), int(y / 4)), max(1, int(rad / 4)), float(a * dark), -1, cv2.LINE_AA)
+    L = cv2.GaussianBlur(L, (0, 0), 4); C = cv2.GaussianBlur(C, (0, 0), 4)
+    A = np.clip(cv2.resize(L, (W, H)) * 1.3, 0, .85)[..., None]; D = np.clip(cv2.resize(C, (W, H)) / (cv2.resize(L, (W, H)) + 1e-4), 0, 1)[..., None]
+    col = np.array([214, 222, 228], np.float32) * (1 - D) + np.array([70, 74, 80], np.float32) * D
+    return (img.astype(np.float32) * (1 - A * .8) + col * A * .8).astype(np.uint8)
+
 # ---------------- atmosphere overlays ----------------
 _P = {}
 def _parts(kind, n, seed):
     if kind not in _P:
         r = np.random.default_rng(seed); _P[kind] = r.random((n, 6)).astype(np.float32)
     return _P[kind]
+_frost = None
+def frost_layer():
+    global _frost
+    if _frost is None:
+        r = np.random.default_rng(42); C = np.zeros((H, W), np.float32)
+        def branch(x, y, ang, ln, depth, w):
+            if depth == 0 or ln < 4: return
+            x2, y2 = x + math.cos(ang) * ln, y + math.sin(ang) * ln
+            cv2.line(C, (int(x), int(y)), (int(x2), int(y2)), float(.5 + .1 * depth), w, cv2.LINE_AA)
+            for sgn in (-1, 1):
+                if r.random() < .8: branch(x + (x2 - x) * r.uniform(.3, .8), y + (y2 - y) * r.uniform(.3, .8), ang + sgn * math.radians(r.uniform(45, 70)), ln * r.uniform(.35, .55), depth - 1, max(1, w - 1))
+            branch(x2, y2, ang + math.radians(r.uniform(-18, 18)), ln * r.uniform(.6, .8), depth - 1, max(1, w - 1))
+        for cx, cy in ((0, 0), (W, 0), (0, H), (W, H)):
+            base = math.atan2(H / 2 - cy, W / 2 - cx)
+            for _ in range(60):
+                a = base + math.radians(r.uniform(-75, 75)); d0 = r.uniform(0, 120)
+                branch(cx + math.cos(a) * d0 * .2, cy + math.sin(a) * d0 * .2, a, r.uniform(60, 210), 5, 2)
+        C = np.clip(cv2.GaussianBlur(C, (0, 0), .8), 0, 1)
+        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+        n = cv2.resize(r.random((27, 48)).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC)
+        D = np.min([np.hypot((xx - cx) / W, (yy - cy) / H * .75) for cx, cy in ((0, 0), (W, 0), (0, H), (W, H))], axis=0) + (n - .5) * .08
+        haze = np.clip(1 - D / .33, 0, 1) ** 1.6
+        speck = (r.random((H, W)) > .985).astype(np.float32) * np.clip(1 - D / .34, 0, 1)
+        _frost = (C * np.clip(1 - D / .36, 0, 1) ** .8, haze, speck, D)
+    return _frost
 _fog = None
 def atmo(img, fx, t, dt):
     if not fx: return img
@@ -241,6 +318,22 @@ def atmo(img, fx, t, dt):
                 cv2.circle(L, (int(x), int(y)), max(2, int(1.5 + 4.5 * z)), 0.95, -1, cv2.LINE_AA)
             L = cv2.GaussianBlur(L, (0, 0), 1.1)[..., None] * fade
             f = f * (1 - L * .85) + 250 * L * .85
+        elif kind == 'frost':
+            global _frost
+            if _frost is None:
+                Fr = cv2.imread(os.path.join(ROOT, 'assets/plague/ep11/frost.png'), cv2.IMREAD_UNCHANGED).astype(np.float32)
+                yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+                # uneven corners: each corner its own reach, soft falloff -> no frame look
+                reach = {(0, 0): .30, (W, 0): .21, (0, H): .19, (W, H): .27}
+                Ds = [np.hypot((xx - cx) / W, (yy - cy) / H * .6) / r for (cx, cy), r in reach.items()]
+                D = np.min(Ds, axis=0)
+                fall = np.clip(1 - D, 0, 1) ** 1.3
+                col = Fr[..., :3]; g_ = col.mean(2, keepdims=True); col = g_ + (col - g_) * .55          # less saturated blue
+                col = col * .9 + np.array([200, 196, 190], np.float32) * .1                            # pull toward the warm paper tone
+                _frost = (col, Fr[..., 3] / 255 * fall ** .8 * .78, D)
+            col, al, D = _frost; g = min(1, dt / 1.6)
+            reveal = np.clip((ease(g) * 1.05 - D) / .25, 0, 1)
+            A = (al * reveal)[..., None]; f = f * (1 - A) + col * A
         elif kind == 'rain':
             P = _parts('rain', 260, 5); L = np.zeros((H, W), np.float32)
             for x0, y0, sp, sz, ph, dr in P:
@@ -284,7 +377,9 @@ def compose(t):
     sh = next((s for s in shots if s['t0'] <= t < s['t1']), shots[-1])
     img = render_shot(sh, t)
     if sh.get('ov'): img = apply_ov(img, sh, t)
+    img = smoke(img, sh, t)
     img = atmo(img, sh.get('fx'), t, t - sh['t0'])
+    img = labels_layer(img, sh, t)
     img = lice_layer(img, t)
     fo = sh.get('fade_out')
     if fo and t > sh['t1'] - fo: img = (img * max(0, (sh['t1'] - t) / fo)).astype(np.uint8)
