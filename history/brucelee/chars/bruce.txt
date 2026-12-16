@@ -1,0 +1,3 @@
+# character reference job ids
+bruce 9ab51c28-079a-4245-b4aa-8886255b83ef
+you 7e66cc1c-ad2b-4aca-aa00-b5406041a9ed
