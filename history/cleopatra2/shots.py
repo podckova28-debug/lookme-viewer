@@ -38,7 +38,10 @@ YOU = ("stick-figure 'you' (as in reference image): young Roman legionary with a
        "a big curved rectangular red shield")
 WRITER = ("a stick-figure Roman writer: bald head, smug grin, plain grey tunic, holding a papyrus scroll and a reed pen")
 BOY = "a stick-figure 10-year-old boy king with a short dark fringe, a thin white diadem ribbon and a too-big purple cloak, pouting"
-BOY12 = "a stick-figure bored 12-year-old boy with a short dark fringe, a thin white diadem ribbon and a plain white tunic"
+BOY12 = "a stick-figure bored 12-year-old boy, taller and skinnier, with messy light-brown curly hair, a thin white diadem ribbon and a plain green tunic"
+CAESARION = "a stick-figure toddler with short light-brown curly hair, a tiny white toga with a purple border and a tiny green laurel wreath"
+POETS = "three stick-figure Roman poets with dark curly hair, ivy wreaths and light-blue tunics"
+SOLDIERS = "plain stick-figure soldiers in bronze helmets WITHOUT crests"
 SERV = "a stick-figure Sicilian servant with a curly black beard and a plain brown tunic"
 CARPET = "a rolled-up red rug with a gold border pattern"
 BARGE = "a long golden barge with purple sails and silver oars"
@@ -60,31 +63,31 @@ P[0] = [
  ("four small picture frames in a row: two speech bubbles with Greek and Egyptian letters, " + CARPET + ", a large white pearl in a gold cup, a golden Roman eagle standard" + OBJ, 'the story|the picture frames'),
  (f"{YOU} waving at the viewer with a big friendly grin, the shield in his other hand." + H, 'you|the soldier'),
  (f"{YOU} standing guard on a hot stone quay in Alexandria under a blazing sun, {PHAROS} behind him across the harbour." + H, '30 BC|the soldier'),
- (f"{OCTA} standing triumphantly on a stone dock with arms raised, {YOU} standing behind him holding his shield." + H, 'your boss|Octavian'),
+ (f"{OCTA} standing triumphantly on a stone dock with arms raised, {YOU} standing behind him, holding his own big red shield in front of him, looking tired." + H, 'your boss|Octavian'),
  (f"{WRITER} standing proudly, holding up the scroll and the reed pen." + H, 'his writer|the writer'),
  (f"{WRITER} half buried in a mountain of papyrus scrolls, scribbling furiously with the reed pen." + H, 'busy|the scrolls'),
  (f"{CLEOG} standing on tiptoe trying on a big golden crown that is far too large for her, in front of a bronze mirror." + H, 'how?|the girl'),
 ]
 P[1] = [
  (f"{MAP} half unrolled on a wooden table, Alexandria marked with a small red dot on the Egyptian coast" + OBJ, 'the beginning|the map'),
- (f"a baby in a golden crib with blue cushions on a palace terrace, {PHAROS} and ships in the harbour behind" + OBJ.replace("no faces, ", ""), '69 BC|the baby'),
+ (f"a stick-figure baby girl with a tiny dark tuft of hair asleep in a golden crib with blue cushions on a palace terrace, {PHAROS} and ships in the harbour behind." + H, '69 BC|the baby'),
  ("a long painted family tree on a palace wall: many small round portraits of stick-figure kings and queens in white diadems, connected by gold lines" + OBJ.replace("no faces, ", ""), '300 years|the family tree'),
- ("a row of four stick-figure Ptolemaic royals in Greek chitons and white diadems standing in front of Greek marble columns, each holding a Greek vase." + H, 'Greek|the columns'),
+ ("four stick-figure Ptolemaic royals in Greek chitons and white diadems standing in a row on a palace terrace in Egypt, arms crossed with hands tucked out of sight, a small pyramid far behind them.", 'still Greek|the royals'),
  ("a stick-figure Macedonian general in a bronze Greek helmet with a horsehair crest and a short cloak, carrying a heavy golden throne away under one arm, pyramids far behind." + H, 'Ptolemy|the general'),
  ("a row of five identical stick-figure kings with white diadems and purple cloaks, each with a small name tag reading 'PTOLEMY'." + H, 'all of them|the kings'),
  ("a row of four stick-figure queens with white diadems and coloured chitons, with small name tags reading 'CLEOPATRA', 'BERENICE', 'ARSINOE', 'CLEOPATRA'." + H, ''),
- ("a long banquet table crowded with identical stick-figure royals in white diadems, and a confused stick-figure servant holding a stack of name cards." + H, 'confusing|the servant'),
- (f"{CLEO} as a teenager standing beside a big carved stone plaque with the Roman numeral 'VII'." + H, 'number seven|the plaque'),
+ ("a long banquet table crowded with identical stick-figure royals in white diadems, and a confused stick-figure servant holding a stack of wax tablets by its edge." + H, 'confusing|the servant'),
+ (f"{CLEO} as a teenager standing beside a big carved stone plaque with the Roman numeral 'VII'." + H, 'that\'s her|Cleopatra'),
  ("a stick-figure royal brother and sister, both in white diadems, standing awkwardly side by side at a small palace wedding altar with flowers." + H, 'family|the couple'),
  ("a stick-figure royal brother and sister in white diadems pulling a golden throne in a tug of war, both scowling." + H, 'a lot|the throne'),
  (f"{CLEOG} at a low table studying hieroglyphs on a papyrus sheet with a stick-figure bald Egyptian priest teacher in a white linen robe." + H, 'Egyptian|the hieroglyphs'),
  (f"{CLEO} as a teenager talking, surrounded by five speech bubbles containing Greek letters, Hebrew letters, hieroglyphs and other ancient scripts." + H, 'nine languages|the speech bubbles'),
  ("a stick-figure old Greek writer with a long white beard and a white himation, writing on a papyrus scroll, a lyre leaning beside his desk." + H, 'Plutarch|the writer'),
- (f"{CLEO} standing confidently with her arms crossed, hands tucked out of sight, small speech bubbles floating around her head.", ''),
+ (f"{CLEO} standing confidently with her arms crossed, hands tucked out of sight, while far away across the harbour a big Roman warship with red sails appears.", 'trouble ahead|the warship'),
 ]
 P[2] = [
  ("an empty golden throne in a quiet palace hall with a crown resting on a purple cushion on the seat and two lit oil lamps" + OBJ, '51 BC|the throne'),
- (f"{CLEO} at 18 kneeling while a stick-figure Egyptian priest in white linen ties the white diadem ribbon round her head." + H, '18|Cleopatra'),
+ (f"{CLEO} at 18 kneeling while a stick-figure bald Egyptian priest in white linen holds a white diadem ribbon by both ends above her head." + H, '18|Cleopatra'),
  (f"{SCROLL} unrolled on a table, with two small drawn portraits of a young woman and a small boy side by side on it" + OBJ.replace("no faces, ", ""), 'the will|the scroll'),
  (f"{BOY} sitting on a golden throne far too big for him, feet dangling." + H, 'ten|the boy'),
  (f"{CLEO} rolling her eyes, standing beside {BOY} at a small palace wedding altar with flowers." + H, 'naturally|the couple'),
@@ -94,9 +97,9 @@ P[2] = [
  (f"a large Roman warship with red sails and oars arriving in the harbour of Alexandria, {PHAROS} on the shore" + OBJ, '48 BC|the ship'),
  (f"{CAESAR} stepping off a gangplank onto the quay, waving." + H, 'Caesar|Caesar'),
  (f"{CLEO} with a sudden bright idea: a glowing oil lamp hovering above her head, one finger-less round hand raised." + H, 'idea|the oil lamp'),
- (f"a running race on a dusty track: {CLEO} and {BOY} sprinting side by side toward {CAESAR} who stands at the finish line holding up a laurel wreath." + H, 'the race|the finish line'),
+ (f"a running race on a dusty track: {CLEO} and {BOY} sprinting side by side toward {CAESAR} who stands behind a rope finish line held between two short wooden posts, holding up a laurel wreath." + H, 'the race|the finish line'),
  (f"{CLEO} stopping short with a worried face, hands on her hips." + H, 'one problem|Cleopatra'),
- ("the stone walls of Alexandria lined with many stick-figure soldiers in bronze helmets holding spears and round shields." + H, 'guards|the soldiers'),
+ (f"the stone walls of Alexandria lined with many {SOLDIERS}, white tunics, holding spears and round shields; {BOY} stands on the wall among them, pointing." + H, 'his army|the soldiers'),
 ]
 P[3] = [
  (f"{SERV} rowing a small boat at night under a crescent moon, {CARPET} lying in the boat." + H, 'smuggled|the carpet'),
@@ -109,11 +112,11 @@ P[3] = [
  (f"{CAESAR} and {CLEO} sitting together on a garden bench, little red hearts floating above them." + H, ''),
  (f"{BOY} in oversized bronze armour leading a small army, pointing forward with a wooden sword." + H, 'war|the boy king'),
  ("an empty small wooden boat drifting on the river Nile among tall papyrus reeds, a small golden crown floating on the water beside it" + OBJ, 'the Nile|the crown'),
- (f"{CLEO} sitting on the golden throne, triumphant, holding a crook and flail." + H, 'queen again|Cleopatra'),
+ (f"{CLEO} sitting on the golden throne, triumphant, her round hands resting on the armrests, a golden crown on a cushion beside her." + H, 'queen again|Cleopatra'),
  (f"{CLEO} signing a papyrus document with a reed pen at a table, beside {BOY12} who yawns." + H, 'paperwork|the document'),
  (f"{CLEO} and {BOY12} sitting at opposite ends of a very long stone bench, both bored, looking away from each other." + H, ''),
  (f"{CLEO} holding a swaddled baby, {CAESAR} beside her looking proud." + H, 'Caesarion|the baby'),
- ("a stick-figure toddler in a tiny white toga with a purple border and a tiny green laurel wreath, standing proudly with hands on hips." + H, 'little Caesar|the toddler'),
+ (f"{CAESARION}, standing proudly with hands on hips." + H, 'little Caesar|the toddler'),
 ]
 P[4] = [
  (f"{CLEO} carried on a curtained litter by four stick-figure bearers through a Roman street with temples, stick-figure Romans in togas staring." + H, '46 BC|the litter'),
@@ -124,10 +127,10 @@ P[4] = [
  (f"{YOU} standing guard, bored, beside {STATUE} on its pedestal." + H, 'you|the soldier'),
  ("the Roman Senate hall: an empty curule chair, a fallen green laurel wreath and a white toga with a purple border lying on the marble floor; calm, no blood" + OBJ, '44 BC|the laurel'),
  (f"a stick-figure Roman official in a toga reading out {SCROLL} to a small crowd." + H, 'the will|the scroll'),
- ("the stick-figure toddler in a tiny white toga with a purple border and a tiny green laurel wreath, looking sad, sitting on a step." + H, 'not him|the boy'),
+ (f"{CAESARION}, looking sad, sitting on a step." + H, 'not him|the boy'),
  (f"{OCTA} at 18, holding up {SCROLL} with a smug smile." + H, 'Octavian|Octavian'),
  (f"{CLEO} hurrying up a gangplank onto a ship, servants carrying wooden chests behind her." + H, 'fast|Cleopatra'),
- (f"{CLEO} on the golden throne in Alexandria, with the stick-figure toddler in a tiny laurel wreath on a tiny throne beside her." + H, ''),
+ (f"{CLEO} on the golden throne in Alexandria, with {CAESARION} on a tiny throne beside her." + H, ''),
  (f"{MAP} torn into two halves, west and east, the halves pulled apart" + OBJ, 'split|the map'),
 ]
 P[5] = [
@@ -139,35 +142,35 @@ P[5] = [
  (f"{ANTONY} asleep in a pile of cushions and flower garlands, a sun and a moon drawn above him." + H, 'for days|Antony'),
  (f"{CLEO} and {ANTONY} shaking hands on a bet over a table with tall stacks of gold coins." + H, 'the bet|the coins'),
  (f"{CLEO} dropping a huge white pearl into a golden cup, {ANTONY} staring." + H, 'the pearl|the pearl'),
- ("a modern stick-figure scientist in a white lab coat and safety goggles watching a glass beaker with a pearl in it on a lab bench." + H, 'tested|the beaker'),
- ("the same modern stick-figure scientist in a white lab coat asleep at the lab bench beside the glass beaker with the pearl, cobwebs on the beaker." + H, 'very long|the beaker'),
+ ("THIS ONE SCENE IS MODERN (the only exception to the period rule): a present-day laboratory, modern glass lab beaker and goggles allowed; a modern stick-figure scientist in a white lab coat and safety goggles watching a glass beaker with a pearl in it on a lab bench." + H, 'tested|the beaker'),
+ ("THIS ONE SCENE IS MODERN (the only exception to the period rule): a present-day laboratory, modern glass lab beaker allowed; the same modern stick-figure scientist in a white lab coat asleep at the lab bench beside the glass beaker with the pearl, cobwebs on the beaker." + H, 'very long|the beaker'),
  (f"{CLEO} winking at the viewer, holding the golden cup." + H, ''),
  (f"{ANTONY} rowing a small boat eagerly after {BARGE} which sails away ahead." + H, 'follows|Antony'),
  (f"{CLEO}, {ANTONY} and two stick-figure friends in Greek clothes raising cups together at a feast table." + H, 'the club|the cups'),
  (f"{YOU} standing outside a closed door, holding a tall stack of red shields, music notes coming from behind the door." + H, 'you|the soldier'),
- ("two baby cradles side by side, one with a golden sun painted on it and one with a silver crescent moon painted on it, a baby in each" + OBJ.replace("no faces, ", ""), 'twins|the cradles'),
- (f"{WRITER} in Rome sharpening his reed pen with a small knife, grinning." + H, 'meanwhile|the writer'),
+ ("two baby cradles side by side, one with a golden sun painted on it and one with a silver crescent moon painted on it, a tiny stick-figure baby asleep in each." + H, 'twins|the cradles'),
+ (f"{WRITER} in Rome, Roman columns behind him, holding the reed pen up and admiring its sharp tip, grinning, a small knife lying on the table." + H, 'meanwhile|the writer'),
 ]
 P[6] = [
- (f"{ANTONY} at a Roman wedding with a stick-figure Roman bride with neat braided hair and a white veil, {OCTA} watching, arms crossed." + H, 'Octavia|the bride'),
- (f"{ANTONY} tiptoeing away with a travel bag toward a ship, looking back over his shoulder." + H, 'anyway|Antony'),
- (f"{ANTONY} on a stage in Alexandria handing small golden crowns to {CLEO} and three stick-figure children." + H, '34 BC|the crowns'),
+ (f"{ANTONY} at a Roman wedding with a stick-figure Roman bride with wavy light-brown hair and a flame-orange Roman bridal veil, {OCTA} watching, arms crossed with hands tucked out of sight." + H, 'Octavia|the bride'),
+ (f"{ANTONY} tiptoeing away carrying a small leather sack tied to a stick over his shoulder toward a ship, looking back over his shoulder." + H, 'anyway|Antony'),
+ (f"{ANTONY} on a stage in Alexandria handing small golden crowns to {CLEO} and four stick-figure children: a 13-year-old boy with light-brown curly hair and a small laurel wreath, a boy and girl twin pair, and a toddler." + H, '34 BC|the crowns'),
  (f"{OCTA} rubbing his round hands together with a sly grin." + H, 'perfect|Octavian'),
- (f"{OCTA} on a speaker's platform pointing at a painted poster of {CLEO} drawn as a witch with a pointy hat, a crowd of stick-figure Romans below." + H, 'sorceress|the poster'),
+ (f"{OCTA} on a speaker's platform pointing at a painted wooden board showing {CLEO} drawn as a witch with a pointy hat, a crowd of stick-figure Romans below." + H, 'sorceress|the painted board'),
  (f"{WRITER} writing the word 'EGYPTIAN' in big letters on {SCROLL}." + H, 'again|the scroll'),
  (f"{OCTA} shaking his head at a portrait of {ANTONY} on a wall." + H, ''),
- (f"{OCTA} pointing at Egypt on {MAP}, rows of stick-figure Roman legionaries marching behind him." + H, 'war|Octavian'),
- (f"a big bronze balance scale: on one pan a heavy stick-figure Roman general in armour, on the other pan a small stick-figure queen with a white diadem, the queen's side flying up" + ".", 'easier|the scale'),
- (f"three stick-figure Roman poets in tunics writing on scrolls at a long desk, {WRITER} leading them." + H, 'the poets|the poets'),
- ("the three stick-figure Roman poets proudly holding up a painted poster of a silly crocodile monster wearing a white diadem." + H, 'monster|the poster'),
- ("the three stick-figure Roman poets shrugging, one holding an empty picture frame with a question mark in it." + H, 'never met her|the poets'),
+ (f"{OCTA} pointing at Egypt on {MAP}, rows of {SOLDIERS} marching behind him." + H, 'war|Octavian'),
+ (f"a big bronze balance scale: on one heavy low pan a small {ANTONY}, on the other pan, flying up, a small {CLEO}." + H, 'easier|Cleopatra'),
+ (f"{POETS} writing on scrolls at a long desk, {WRITER} standing at the end directing them." + H, 'the poets|the poets'),
+ (f"{POETS} proudly holding up by its edges a painted wooden board showing a silly crocodile monster wearing a white diadem." + H, 'monster|the painted board'),
+ (f"{POETS} shrugging, one holding an empty picture frame with a question mark in it." + H, 'never met her|the poets'),
 ]
 P[7] = [
  ("two fleets of ancient wooden warships with oars and square sails facing each other on the sea off a rocky Greek coast" + OBJ, 'Actium|the fleets'),
  ("a large ancient warship with purple sails breaking out of the battle line and sailing away, other warships behind" + OBJ, 'away|the ship'),
  (f"{ANTONY} on the deck of a small fast warship, pointing ahead, chasing the ship with purple sails in the distance." + H, 'follows|Antony'),
- ("a line of stick-figure Roman soldiers on a beach laying down their shields and spears on the sand." + H, 'surrender|the soldiers'),
- (f"{YOU} among the surrendering soldiers on the beach, still holding the shield, looking confused." + H, 'you|the soldier'),
+ (f"a line of {SOLDIERS}, brown tunics, on a beach laying down their shields and spears on the sand." + H, 'surrender|the soldiers'),
+ (f"{YOU} (the only one with a red crest) among the surrendering soldiers on the beach, still holding the shield, looking confused." + H, 'you|the soldier'),
  ("three big question marks floating above a calm sea with a few distant ships" + OBJ, 'why?|the question marks'),
  ("three small picture frames in a row: a map with a curved escape arrow, a stick-figure face with a scared expression, a puffing wind cloud blowing a sail" + OBJ.replace("no faces, ", ""), ''),
  (f"{WRITER} writing confidently on {SCROLL}, nodding to himself." + H, 'they know|the writer'),
@@ -179,21 +182,21 @@ P[7] = [
 ]
 P[8] = [
  (f"{OCTA} smiling and imagining a parade: a big thought bubble shows a Roman triumph chariot with laurels and a crowd." + H, 'the triumph|the thought bubble'),
- (f"{CLEO} frowning at a small painting on the wall that shows a Roman triumph parade." + H, ''),
- (f"a stick-figure palace servant in a plain linen tunic carrying {FIGS} into a room." + H, 'the figs|the basket'),
+ (f"{CLEO} frowning at a small painting on the wall that shows a small stick-figure queen in a white diadem walking sadly behind a Roman triumph chariot." + H, 'seen it|the painting'),
+ (f"a stick-figure maidservant with dark hair tied back and a plain white linen dress carrying {FIGS} into a room." + H, 'the figs|the basket'),
  (f"an empty golden couch with purple cushions in a quiet palace room, a white diadem ribbon lying on the cushion and {FIGS} beside it; calm, no people" + OBJ, 'golden couch|the couch'),
  ("a single lit oil lamp beside a white diadem ribbon on a small marble table" + OBJ, '39|the diadem'),
  (f"{FIGS} on a table with a big question mark above it" + OBJ, 'snake?|the basket'),
- ("two stick-figure old ancient writers in robes arguing over a papyrus scroll, both shrugging." + H, 'not sure|the writers'),
+ ("two stick-figure ancient writers: an old one with a long white beard and a white himation, and one with short dark curly hair, arguing over a papyrus scroll, both shrugging." + H, 'not sure|the writers'),
  (f"a long Egyptian cobra stretched out on the sand beside a long wooden measuring rod, next to the small {FIGS} for scale" + OBJ, 'two metres|the cobra'),
  ("a tiny clay vial with a stopper on a marble table" + OBJ, 'poison?|the vial'),
  (f"{MAP} with Egypt being painted red with a big brush" + OBJ, 'province|the map'),
- (f"{OCTA} a little older, wearing a laurel wreath, standing like a statue on a marble pedestal." + H, 'Augustus|Augustus'),
+ (f"{OCTA} a little older, still clean-shaven with the short neat light-brown fringe, NOT balding, wearing a laurel wreath, standing like a statue on a marble pedestal." + H, 'Augustus|Augustus'),
  (f"a tall stack of papyrus scrolls with red wax seals, {WRITER} leaning on it proudly." + H, 'official|the scrolls'),
- (f"a painted poster of a glamorous Egyptian-film-style queen with heavy eye make-up and a cobra crown, pyramids behind her" + OBJ.replace("no faces, ", ""), ''),
- (f"{CLEO} tearing the glamorous poster in half, unimpressed." + H, 'Greek|Cleopatra'),
+ (f"a painted wooden board showing a glamorous Egyptian-film-style queen with heavy eye make-up and a cobra crown, pyramids behind her" + OBJ.replace("no faces, ", ""), ''),
+ (f"{CLEO} standing hands on hips, unimpressed, beside the glamorous painted board, now torn into two halves on the floor." + H, 'Greek|Cleopatra'),
  (f"{CLEO} on the golden throne surrounded by scrolls and speech bubbles with different ancient scripts, ships and {PHAROS} behind her." + H, '21 years|Cleopatra'),
- ("desert sand dunes with a small wooden shovel stuck in the sand and a big question mark above" + OBJ, 'never found|the sand'),
+ (f"a sandy shore of Alexandria by the sea, {PHAROS} small in the distance, a small wooden shovel stuck in the sand and a big question mark above" + OBJ, 'never found|the shovel'),
  (f"{YOU} without the helmet in a Roman tavern, telling a story with big gestures to three stick-figure friends at a table with cups." + H, 'you|the soldier'),
  (f"{YOU} without the helmet putting one round hand on his face in despair, while three stick-figure friends hold up little red hearts." + H, 'pretty?|the friends'),
  (f"{CLEO} on a small stage between two wooden signs reading 'GENIUS?' and 'VILLAIN?'." + H, 'comments|the signs'),
