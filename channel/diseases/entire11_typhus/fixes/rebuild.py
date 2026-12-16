@@ -71,16 +71,15 @@ LAB = {'n05': [("can't live alone", .227, .136, 'r'), ('lives inside cells', .69
  'n06': [('ticks', .202, .114, 'r'), ('insects', .662, .117, 'r')],
  'n10': [('he sleeps', .214, .132, 'r'), ('he wakes', .745, .133, 'r')],
  'd11a': [('lousy clothes', .158, .207, 'a'), ('boiled', .513, .207, 'a'), ('clean', .863, .207, 'a')],
- 'd13a': [('feeders', .094, .208, 'a'), ('infected guts', .375, .208, 'l'), ('vaccine', .875, .197, 'a')],
  'd15a': [('weak heart', .145, .172, 'a'), ('lost toes', .478, .172, 'a'), ('comes back', .816, .172, 'a')],
  'd16a': [('armies', .142, .202, 'a'), ('migrations', .482, .191, 'a'), ('hygiene', .855, .203, 'a')]}
 CW = .0122   # label width per character, as a fraction of the frame width (size 36)
 def place(t, ax, ay, side):
     w = len(t) * CW
-    if side == 'r': return ax + .045 + w / 2, ay
-    if side == 'l': return ax - .045 - w / 2, ay
-    if side == 'b': return ax, ay + .085
-    return ax, ay - .085
+    if side == 'r': return ax + .06 + w / 2, ay
+    if side == 'l': return ax - .06 - w / 2, ay
+    if side == 'b': return ax, ay + .11
+    return ax, ay - .11
 for s in shots:
     if s['img'] in SMOKE: s['smoke'] = [list(e) for e in SMOKE[s['img']]]
     if s['img'] in LAB: s['labels'] = [dict(zip(('x', 'y'), place(a, x, y, sd)), t=a, s=42) for a, x, y, sd in LAB[s['img']]]
