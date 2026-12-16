@@ -123,7 +123,8 @@ def prep(k):
         # carve each seam as the cheapest top-to-bottom path through empty paper (scissors go around objects, not through faces)
         energy = nd.gaussian_filter(sm.astype(float), 3) * 50 + 0.02
         dense = nd.binary_dilation(sm, iterations=6); energy[dense] += 5
-        paths = []
+        paths = []; sm_d = nd.binary_dilation(sm, iterations=2)
+        yrows = np.nonzero(scene.any(1))[0]; yb_, ya_ = yrows.min(), yrows.max()
         for sx in seams:
             lo, hi = max(1, sx - int(span * 0.16)), min(im.width - 2, sx + int(span * 0.16))
             band = energy[:, lo:hi]; Hh, Ww = band.shape
@@ -136,7 +137,8 @@ def prep(k):
             x = int(cost[-1].argmin()); path = np.zeros(Hh, int)
             for y in range(Hh - 1, -1, -1):
                 path[y] = x + lo; x = min(max(0, x + int(back[y, x])), Ww - 1)
-            paths.append(path)
+            hit = sm_d[np.arange(Hh), path]                          # rows where the scissors would cut through a drawing
+            if hit.sum() <= max(4, 0.012 * (ya_ - yb_)): paths.append(path)
         cols = np.arange(im.width)[None, :]
         bounds = [np.zeros(im.height, int)] + paths + [np.full(im.height, im.width)]
         for gi in range(len(bounds) - 1):
@@ -169,7 +171,9 @@ def prep(k):
     pl = []
     for gi, (c2, x2, y2) in enumerate(parts):
         pl.append(dict(kind="scene", img=c2, sh=shadow_of(c2), x=ox + x2, y=oy + y2, rot=rng.uniform(-2.5, 2.5), ph=rng.uniform(0, 6.28), delay=0.26 * gi))
-    res = dict(whole=out, parts=pl, focus=(ox + focus[0], oy + focus[1]))
+    if len(xx): bb = (ox + xx.min(), oy + yy.min(), ox + xx.max(), oy + yy.max())
+    else: bb = (0, 0, W, H)
+    res = dict(whole=out, parts=pl, focus=(ox + focus[0], oy + focus[1]), bbox=bb)
     cache.clear(); cache[k] = res
     return res
 
@@ -182,7 +186,7 @@ def place(base, pc, t_local, t_abs, enter, anim="pop", sdir=1):
     sc = (1.06 - 0.06 * p) if kind == "scene" else (0.55 + 0.45 * p)
     if anim == "slide" and kind == "scene": sc = 1.0
     rot = pc["rot"] + (4 * (1 - ease(u)) if kind == "scene" else 10 * (1 - ease(u)))
-    if anim == "slide" and kind == "scene": rot = pc["rot"] + sdir * 9 * (1 - ease(u))
+    if anim == "slide" and kind == "scene": rot = pc["rot"] + sdir * 2.5 * (1 - ease(u))
     sx = sdir * W * 0.75 * (1 - ease(u)) ** 2 if (anim == "slide" and kind == "scene") else 0
     rot += (0.35 if kind == "scene" else 1.0) * math.sin(t_abs * 1.4 + pc["ph"])          # idle sway
     dy = (40 * (1 - ease(u)) if (kind == "scene" and anim != "slide") else 0) + (2.5 * math.sin(t_abs * 2.1 + pc["ph"]) if kind == "note" else 0)
@@ -222,7 +226,7 @@ def effect_plan():
         e = rng.choice(choices); last = e
         plan[i] = dict(effect=e, notes=opener or (i % 3 == 1), sdir=rng.choice([-1, 1]))
     return plan
-PLAN = effect_plan()
+PLAN = effect_plan(); ACT = {}; CAM = {}
 for fi in range(nf):
     t = T0 + fi / FPS
     while seg + 1 < len(cuts) and cuts[seg + 1][0] <= t: seg += 1
@@ -231,7 +235,10 @@ for fi in range(nf):
     enter = seg == 0 or REUSE.get(cuts[seg - 1][1], cuts[seg - 1][1]) != pic
     P = prep(pic); pl = PLAN[seg] if V2 else dict(effect="pop", notes=True, sdir=1)
     eff = pl["effect"]
-    if eff == "build" and not P["parts"]: eff = "pop"
+    if eff == "build" and not P["parts"]:      # no clean cut through empty paper -> another entrance, not the same as the neighbours
+        nb = {ACT.get(seg - 1), PLAN.get(seg + 1, {}).get("effect")}
+        eff = next(e for e in ("focus", "slide", "pop") if e not in nb)
+    ACT[seg] = eff
     scene_pcs = P["parts"] if eff == "build" else [x for x in P["whole"] if x["kind"] == "scene"]
     note_pcs = [x for x in P["whole"] if x["kind"] == "note"] if pl["notes"] else []
     if eff == "build":   # notes land after the last piece
@@ -265,14 +272,22 @@ for fi in range(nf):
         s2 = s.resize((int(s.width * sc), int(s.height * sc)), Image.BICUBIC); s2.putalpha(s2.split()[3].point(lambda v: int(v * 0.92 * u)))
         frame.alpha_composite(s2, (int(W * 0.73 - s2.width / 2), int(H * 0.66 - s2.height / 2)))
         if (k, "st") not in done: done.add((k, "st")); sfx.append((st0 + 0.55, "stamp.mp3", -12))
-    # camera: focus = slow push in on the main detail; otherwise gentle Ken Burns (push or pull, alternating)
-    if eff == "focus":
-        z = 1.0 + 0.16 * ease(max(0.0, lt - 0.45) / max(d - 0.45, 0.5))
-        fx, fy = P["focus"]
+    # camera: focus = slow push in on the main detail, never so far that the scene's drawing leaves the frame;
+    # otherwise gentle Ken Burns. A cut that keeps the same picture continues from where the camera stopped (no jumps).
+    x0b, y0b, x1b, y1b = P["bbox"]
+    zmax = max(1.0, min(1.10, W / max(1, x1b - x0b + 60), H / max(1, y1b - y0b + 60)))
+    if not enter and seg - 1 in CAM:
+        z0, fx0, fy0 = CAM[seg - 1]; z, fx, fy = z0, fx0, fy0
+    elif eff == "focus":
+        z = 1.0 + (zmax - 1.0) * ease(max(0.0, lt - 0.45) / max(d - 0.45, 0.5)); fx, fy = P["focus"]
     else:
-        z = 1.0 + 0.04 * (ease(lt / max(d, 0.5)) if seg % 2 == 0 else 1 - ease(lt / max(d, 0.5))); fx, fy = W / 2, H / 2
+        z = 1.0 + min(0.04, zmax - 1.0) * (ease(lt / max(d, 0.5)) if seg % 2 == 0 else 1 - ease(lt / max(d, 0.5))); fx, fy = W / 2, H / 2
+    CAM[seg] = (z, fx, fy)
     cw, ch = W / z, H / z
     bx = min(max(fx - cw / 2, 0), W - cw); by = min(max(fy - ch / 2, 0), H - ch)
+    if cw >= x1b - x0b: bx = min(max(bx, x1b + 30 - cw), x0b - 30)       # keep the whole drawing inside the crop
+    if ch >= y1b - y0b: by = min(max(by, y1b + 30 - ch), y0b - 30)
+    bx = min(max(bx, 0), W - cw); by = min(max(by, 0), H - ch)
     frame = frame.convert("RGB").resize((W, H), Image.BICUBIC, box=(bx, by, bx + cw, by + ch))
     enc.stdin.write(frame.tobytes())
     if fi % 300 == 0: print("frame", fi, "/", nf, flush=True)
