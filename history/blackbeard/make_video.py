@@ -3,7 +3,7 @@
 # Run from scratchpad/tts/cb (narration wavs in health_out/rasp_cNN/lNN_s0.wav).
 # Output: work dir with narration_sfx.wav + video_silent.mp4; then mix_music.py adds the music bed.
 import os, sys, glob, json, subprocess, numpy as np, soundfile as sf
-from PIL import Image
+from PIL import Image, ImageFilter
 H = "/home/user/lookme-viewer/history"
 sys.path.insert(0, H); sys.path.insert(0, H + "/blackbeard")
 from shots import S
@@ -112,8 +112,47 @@ with open(f"{WORK}/list.txt", "w") as fh:
         fh.write(f"file '{os.path.abspath(prep(src, tag))}'\nduration {nf / FPS:.6f}\n")
     fh.write(f"file '{os.path.abspath(prep(cuts[-1][1], cuts[-1][2]))}'\n")
 json.dump({"total": total, "cuts": [(round(a, 2), str(c)) for a, b, c in cuts]}, open(f"{WORK}/timeline.json", "w"), indent=0)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{WORK}/list.txt",
-                "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-tune", "stillimage",
-                "-t", f"{total:.3f}", f"{WORK}/video_silent.mp4"], check=True)
+if os.environ.get("MOTION", "1") != "1":
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{WORK}/list.txt",
+                    "-vf", f"fps={FPS},format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-tune", "stillimage",
+                    "-t", f"{total:.3f}", f"{WORK}/video_silent.mp4"], check=True)
+else:
+    # slow camera move on every picture (user: "just a slideshow"): push-in, pull-out, pan left/right, ~6% over the shot.
+    # The caption is kept still on top: it is the difference between the frame with and without the caption.
+    W_, H_ = 1920, 1080
+    def clean(src):
+        if src.startswith(WORK): return None
+        return _cover(src, W_, H_).convert("RGB")
+    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W_}x{H_}", "-r", str(FPS), "-i", "-",
+                            "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", f"{WORK}/video_silent.mp4"], stdin=subprocess.PIPE)
+    acc = 0; MOVES = ["in", "right", "out", "left"]; mv = 0
+    for k, (st, src, tag) in enumerate(cuts):
+        end = cuts[k + 1][0] if k + 1 < len(cuts) else total
+        nf = round(end * FPS) - acc; acc += nf
+        withcap = Image.open(prep(src, tag)).convert("RGB")
+        base = clean(src)
+        if base is None:                     # chapter card: still
+            buf = np.asarray(withcap).tobytes()
+            for _ in range(nf): enc.stdin.write(buf)
+            continue
+        cap = None
+        if isinstance(tag, int) and tag in CAP:
+            d = np.abs(np.asarray(withcap, np.int16) - np.asarray(base, np.int16)).max(-1) > 6
+            if d.any():
+                m = Image.fromarray((d * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))
+                cap = (withcap, m)
+        kind = MOVES[mv % 4]; mv += 1
+        amt = 0.06 if nf > 2 * FPS else 0.035
+        for f in range(nf):
+            p = f / max(1, nf - 1); p = p * p * (3 - 2 * p)          # ease in/out
+            if kind == "in": z, dx = 1 + amt * p, 0
+            elif kind == "out": z, dx = 1 + amt * (1 - p), 0
+            else: z, dx = 1 + amt, (amt * 0.4) * (2 * p - 1) * (1 if kind == "right" else -1)
+            cw, ch = W_ / z, H_ / z
+            x0 = (W_ - cw) / 2 + dx * W_; y0 = (H_ - ch) / 2
+            fr = base.transform((W_, H_), Image.AFFINE, (cw / W_, 0, x0, 0, ch / H_, y0), resample=Image.BILINEAR)
+            if cap: fr.paste(cap[0], (0, 0), cap[1])
+            enc.stdin.write(fr.tobytes())
+    enc.stdin.close(); enc.wait()
 lens = [cuts[k + 1][0] - cuts[k][0] for k in range(len(cuts) - 1)]
 print(f"DONE total {total:.1f}s, {len(cuts)} cuts, avg {np.mean(lens):.2f}s, max {max(lens):.2f}s", flush=True)
