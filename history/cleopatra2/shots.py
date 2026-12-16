@@ -26,7 +26,7 @@ STYLE = ("White background; detailed ink-line illustration, fine cross-hatching,
          "Ptolemaic Egypt, Rome and the Mediterranean, 69 to 30 BC: Greek and Roman clothes and objects of that time, papyrus scrolls (no books, no paper), oil lamps, "
          "no glass windows, no clocks, no stirrups, no light bulbs, no modern objects; NOBODY wears glasses or spectacles (they did not exist yet); no gore, no blood, no dead bodies. Even night or indoor scenes keep the background pure white paper. "
          "No flags, no logos. Only if the description mentions a card or label with words, write exactly those words; otherwise no writing and no date cards. "
-         "Add rich period detail only to the clothes and setting that are described; no extra people. "
+         "Add rich period detail only to the clothes and setting that are described. Draw ONLY the people named in the description: no extra queens, generals, soldiers or onlookers. No Egyptian-film costumes (no cobra crowns, no striped pharaoh headdresses, no ankhs) unless the description asks for them; no laurel wreaths except on Caesar, Augustus or where described; only the hero legionary has a red helmet crest. No fleur-de-lis or medieval patterns. Keep the setting simple and uncluttered: a few period props, the main action clearly readable. "
          "Every person, including people on posters, statues and paintings, is a stick figure, never a realistic portrait. Any writing is minimal and spelled exactly as given. ")
 CLEO = ("stick-figure CLEOPATRA (as in reference image): young Greek queen, dark hair in a neat braided bun with a thin white diadem ribbon tied round her head, small pearl earrings, "
         "a long pale-blue Greek chiton with a narrow gold border, sandals")
