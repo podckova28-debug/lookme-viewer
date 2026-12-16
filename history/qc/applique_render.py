@@ -2,6 +2,10 @@
 # every picture becomes a paper cut-out (white border, torn edge, soft shadow) on cream paper; the handwritten note + arrow
 # become a separate small cut-out; pieces pop onto the paper with a slight overshoot, sway gently, camera drifts (Ken Burns),
 # punchlines get a slapped crimson stamp. Free, local (numpy + scipy + PIL), writes <work>/style/video_style.mp4 + sfx.json.
+# v2 (user 16.12: "не на каждом кадре подписи стрелочкой, жонглировать эффектами"): every cut gets one of several entrances,
+# never the same twice in a row: pop (whole card), build (2-4 paper pieces land one after another), slide (card is laid in
+# from the side and taped down), focus (pop + camera pushes in on the main detail). Handwritten notes are laid only on the
+# first cut of a part and on about every third cut; the rest stay off the paper. MODE=v1 env var restores the old look.
 # Usage: python applique_render.py <episode_dir> <work_dir> [t_start t_end]
 import sys, os, json, math, subprocess, random
 import numpy as np
@@ -22,6 +26,7 @@ FONT = "/home/user/lookme-viewer/history/fonts/BebasNeue-Regular.ttf"
 CREAM = (244, 234, 212); CRIMSON = (178, 24, 30)
 tl = json.load(open(f"{WORK}/timeline.json")); cuts, TOTAL = tl["cuts"], tl["total"]
 T1 = min(T1 or TOTAL, TOTAL)
+V2 = os.environ.get("MODE", "v2") != "v1"
 
 def ease(x): x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
 def pop(x):
@@ -87,6 +92,28 @@ def prep(k):
     if scene.any():
         c, (x0, y0) = cutout(rgb, scene & ink | nd.binary_fill_holes(scene), seed=k)
         pieces.append(("scene", c, x0, y0))
+    parts = []
+    if scene.any():   # split the scene into separate objects (thin gaps between them) for the "build" entrance
+        sm = scene & ink
+        plab, pn = nd.label(nd.binary_dilation(sm, iterations=1))
+        if pn > 1:
+            pareas = nd.sum(np.ones_like(plab), plab, range(1, pn + 1))
+            order = list(np.argsort(-pareas))
+            groups = [plab == (order[0] + 1)]
+            for i in order[1:]:
+                if pareas[i] < 0.004 * sm.size or len(groups) >= 4:      # small bits join the nearest big piece
+                    cy_, cx_ = nd.center_of_mass(plab == i + 1)
+                    dists = [np.hypot(*(np.array(nd.center_of_mass(g)) - (cy_, cx_))) for g in groups]
+                    groups[int(np.argmin(dists))] |= plab == i + 1
+                else:
+                    groups.append(plab == i + 1)
+            if len(groups) >= 2:
+                for gi, g in enumerate(groups):
+                    gm = nd.binary_fill_holes(g) & scene
+                    c2, (x2, y2) = cutout(rgb, gm, seed=k * 7 + gi, border=9)
+                    parts.append((c2, x2, y2))
+    yy, xx = np.nonzero(scene & ink)
+    focus = (float(np.median(xx)), float(np.percentile(yy, 35))) if len(xx) else (im.width / 2, im.height / 2)
     if small.any():   # handwritten note + arrow: group nearby bits into one paper slip each
         glab, gn = nd.label(nd.binary_dilation(small, iterations=22))
         for g in range(1, gn + 1):
@@ -105,20 +132,28 @@ def prep(k):
     for i, (kind, c, x0, y0) in enumerate(pieces):
         rot = rng.uniform(-1.6, 1.6) if kind == "scene" else rng.uniform(-4, 4)
         out.append(dict(kind=kind, img=c, sh=shadow_of(c), x=ox + x0, y=oy + y0, rot=rot, ph=rng.uniform(0, 6.28), delay=0 if kind == "scene" else 0.32 + 0.12 * i))
-    cache.clear(); cache[k] = out
-    return out
+    pl = []
+    for gi, (c2, x2, y2) in enumerate(parts):
+        pl.append(dict(kind="scene", img=c2, sh=shadow_of(c2), x=ox + x2, y=oy + y2, rot=rng.uniform(-2.5, 2.5), ph=rng.uniform(0, 6.28), delay=0.26 * gi))
+    res = dict(whole=out, parts=pl, focus=(ox + focus[0], oy + focus[1]))
+    cache.clear(); cache[k] = res
+    return res
 
-def place(base, pc, t_local, t_abs, enter):
+def place(base, pc, t_local, t_abs, enter, anim="pop", sdir=1):
     c = pc["img"]; kind = pc["kind"]
-    u = 1.0 if not enter else (t_local - pc["delay"]) / (0.38 if kind == "scene" else 0.28)
+    dur = (0.55 if anim == "slide" else 0.38) if kind == "scene" else 0.28
+    u = 1.0 if not enter else (t_local - pc["delay"]) / dur
     if u <= 0: return
     p = pop(u)
     sc = (1.06 - 0.06 * p) if kind == "scene" else (0.55 + 0.45 * p)
+    if anim == "slide" and kind == "scene": sc = 1.0
     rot = pc["rot"] + (4 * (1 - ease(u)) if kind == "scene" else 10 * (1 - ease(u)))
+    if anim == "slide" and kind == "scene": rot = pc["rot"] + sdir * 9 * (1 - ease(u))
+    sx = sdir * W * 0.75 * (1 - ease(u)) ** 2 if (anim == "slide" and kind == "scene") else 0
     rot += (0.35 if kind == "scene" else 1.0) * math.sin(t_abs * 1.4 + pc["ph"])          # idle sway
-    dy = (40 * (1 - ease(u)) if kind == "scene" else 0) + (2.5 * math.sin(t_abs * 2.1 + pc["ph"]) if kind == "note" else 0)
+    dy = (40 * (1 - ease(u)) if (kind == "scene" and anim != "slide") else 0) + (2.5 * math.sin(t_abs * 2.1 + pc["ph"]) if kind == "note" else 0)
     al = min(1.0, max(0.0, u * 3))
-    cw, ch = c.size; cx, cy = pc["x"] + cw / 2, pc["y"] + ch / 2
+    cw, ch = c.size; cx, cy = pc["x"] + cw / 2 + sx, pc["y"] + ch / 2
     img = c.resize((max(1, int(cw * sc)), max(1, int(ch * sc))), Image.BILINEAR) if abs(sc - 1) > 1e-3 else c
     img = img.rotate(rot, expand=True, resample=Image.BILINEAR)
     sh = pc["sh"].resize((max(1, int(pc["sh"].width * sc)), max(1, int(pc["sh"].height * sc))), Image.BILINEAR).rotate(rot, expand=True, resample=Image.BILINEAR)
@@ -141,31 +176,70 @@ out = f"{WORK}/style/video_style.mp4"
 enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
 sfx = []; nf = int(round((T1 - T0) * FPS)); seg = 0; done = set()
+TAPE = Image.new("RGBA", (150, 42), (236, 226, 190, 190))
+def effect_plan():
+    """one entrance per cut; never the same twice in a row; notes only on part openers and about every third cut"""
+    plan, last, rng = {}, None, random.Random(11)
+    for i, (st, k) in enumerate(cuts):
+        en = cuts[i + 1][0] if i + 1 < len(cuts) else TOTAL
+        opener = i == 0 or PARTS[k - 1] != PARTS[cuts[i - 1][1] - 1]
+        choices = ["pop", "build", "slide", "focus"] if en - st >= 1.6 else ["pop", "slide"]
+        choices = [c for c in choices if c != last] or ["pop"]
+        e = rng.choice(choices); last = e
+        plan[i] = dict(effect=e, notes=opener or (i % 3 == 1), sdir=rng.choice([-1, 1]))
+    return plan
+PLAN = effect_plan()
 for fi in range(nf):
     t = T0 + fi / FPS
     while seg + 1 < len(cuts) and cuts[seg + 1][0] <= t: seg += 1
     st0, k = cuts[seg]; en = cuts[seg + 1][0] if seg + 1 < len(cuts) else TOTAL
     pic = REUSE.get(k, k); lt = t - st0; d = en - st0
     enter = seg == 0 or REUSE.get(cuts[seg - 1][1], cuts[seg - 1][1]) != pic
-    pcs = prep(pic)
+    P = prep(pic); pl = PLAN[seg] if V2 else dict(effect="pop", notes=True, sdir=1)
+    eff = pl["effect"]
+    if eff == "build" and not P["parts"]: eff = "pop"
+    scene_pcs = P["parts"] if eff == "build" else [x for x in P["whole"] if x["kind"] == "scene"]
+    note_pcs = [x for x in P["whole"] if x["kind"] == "note"] if pl["notes"] else []
+    if eff == "build":   # notes land after the last piece
+        nd0 = 0.26 * len(scene_pcs) + 0.2
+        note_pcs = [dict(x, delay=nd0 + 0.12 * j) for j, x in enumerate(note_pcs)]
+    if eff == "slide":
+        note_pcs = [dict(x, delay=x["delay"] + 0.35) for x in note_pcs]
     if seg not in done:
         done.add(seg)
         if enter:
-            sfx.append((st0, "papers.mp3", -20))
-            for pc in pcs:
-                if pc["kind"] == "note": sfx.append((st0 + pc["delay"], "quill.mp3", -26))
+            if eff == "build":
+                for j in range(len(scene_pcs)): sfx.append((st0 + 0.26 * j, "papers.mp3", -22 - 2 * j))
+            else:
+                sfx.append((st0, "papers.mp3", -20))
+            for pc in note_pcs: sfx.append((st0 + pc["delay"], "quill.mp3", -26))
         if seg > 0 and PARTS[k - 1] != PARTS[cuts[seg - 1][1] - 1]: sfx.append((max(0, st0 - 0.15), "whoosh.mp3", -18))
     frame = PAPER.copy()
-    for pc in pcs: place(frame, pc, lt, t, enter)
+    for pc in scene_pcs: place(frame, pc, lt, t, enter, anim="slide" if eff == "slide" else "pop", sdir=pl["sdir"])
+    if eff == "slide" and enter and lt > 0.5:   # two strips of tape press the card down
+        sc0 = scene_pcs[0]; a = ease((lt - 0.5) / 0.15)
+        for tx, rot_t in ((sc0["x"] + 30, -28), (sc0["x"] + sc0["img"].width - 150, 26)):
+            tp = TAPE.rotate(rot_t, expand=True, resample=Image.BICUBIC); tp.putalpha(tp.split()[3].point(lambda v: int(v * a)))
+            frame.alpha_composite(tp, (int(tx), int(sc0["y"] - 18)))
+    elif eff == "slide" and not enter:
+        sc0 = scene_pcs[0]
+        for tx, rot_t in ((sc0["x"] + 30, -28), (sc0["x"] + sc0["img"].width - 150, 26)):
+            frame.alpha_composite(TAPE.rotate(rot_t, expand=True, resample=Image.BICUBIC), (int(tx), int(sc0["y"] - 18)))
+    for pc in note_pcs: place(frame, pc, lt, t, enter)
     if k in STAMPS and lt > 0.55:
         u = ease((lt - 0.55) / 0.18); s = stamp(STAMPS[k]); sc = 1.3 - 0.3 * u
         s2 = s.resize((int(s.width * sc), int(s.height * sc)), Image.BICUBIC); s2.putalpha(s2.split()[3].point(lambda v: int(v * 0.92 * u)))
         frame.alpha_composite(s2, (int(W * 0.73 - s2.width / 2), int(H * 0.66 - s2.height / 2)))
         if (k, "st") not in done: done.add((k, "st")); sfx.append((st0 + 0.55, "stamp.mp3", -12))
-    # Ken Burns over the whole paper (slow push or pull, alternating)
-    z = 1.0 + 0.05 * (ease(lt / max(d, 0.5)) if seg % 2 == 0 else 1 - ease(lt / max(d, 0.5)))
+    # camera: focus = slow push in on the main detail; otherwise gentle Ken Burns (push or pull, alternating)
+    if eff == "focus":
+        z = 1.0 + 0.16 * ease(max(0.0, lt - 0.45) / max(d - 0.45, 0.5))
+        fx, fy = P["focus"]
+    else:
+        z = 1.0 + 0.04 * (ease(lt / max(d, 0.5)) if seg % 2 == 0 else 1 - ease(lt / max(d, 0.5))); fx, fy = W / 2, H / 2
     cw, ch = W / z, H / z
-    frame = frame.convert("RGB").resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    bx = min(max(fx - cw / 2, 0), W - cw); by = min(max(fy - ch / 2, 0), H - ch)
+    frame = frame.convert("RGB").resize((W, H), Image.BICUBIC, box=(bx, by, bx + cw, by + ch))
     enc.stdin.write(frame.tobytes())
     if fi % 300 == 0: print("frame", fi, "/", nf, flush=True)
 enc.stdin.close(); enc.wait()
