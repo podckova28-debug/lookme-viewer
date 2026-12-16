@@ -194,19 +194,19 @@ def louse_sprite():
     return _louse
 def lice_layer(img, t):
     for g in spec.get('lice', []):
-        if not (g['t0'] <= t < g['t1']): continue
         r = np.random.default_rng(g.get('seed', 1)); sp = louse_sprite()
         for k in range(g.get('n', 3)):
-            st = g['t0'] + r.uniform(0, .6 * (g['t1'] - g['t0'])); dur = r.uniform(2.2, 3.6)
-            side = r.integers(0, 4); size = int(r.uniform(.8, 1.3) * g.get('size', 70))
-            p0 = [(-80, r.uniform(150, 930)), (W + 80, r.uniform(150, 930)), (r.uniform(200, 1700), -80), (r.uniform(200, 1700), H + 80)][side]
-            p1 = (r.uniform(300, 1620), r.uniform(200, 880)); ph = r.uniform(0, 6)
-            u = (t - st) / dur
+            st = g['t0'] + r.uniform(0, .3 * (g['t1'] - g['t0'])); size = int(r.uniform(.85, 1.15) * g.get('size', 70))
+            side = int(r.integers(0, 4)); m = 120
+            if side == 0: p0, p1 = (-m, r.uniform(250, 830)), (W + m, r.uniform(250, 830))
+            elif side == 1: p0, p1 = (W + m, r.uniform(250, 830)), (-m, r.uniform(250, 830))
+            elif side == 2: p0, p1 = (r.uniform(300, 1620), -m), (r.uniform(300, 1620), H + m)
+            else: p0, p1 = (r.uniform(300, 1620), H + m), (r.uniform(300, 1620), -m)
+            p0, p1 = np.array(p0), np.array(p1); d = p1 - p0; L = np.linalg.norm(d)
+            dur = L / r.uniform(380, 520); u = (t - st) / dur; ph = r.uniform(0, 6)
             if not (0 <= u < 1): continue
-            # walk in, pause-jitter, walk out past p1 along the same line
-            q = np.array(p0) + (np.array(p1) - np.array(p0)) * (u * 2.0)
-            d = np.array(p1) - np.array(p0); ang = math.degrees(math.atan2(d[1], d[0])) + 90 + 8 * math.sin(t * 25 + ph)
-            q = q + np.array([-d[1], d[0]]) / (np.linalg.norm(d) + 1e-6) * 10 * math.sin(t * 6 + ph)
+            q = p0 + d * u + np.array([-d[1], d[0]]) / L * 18 * math.sin(t * 5 + ph)
+            ang = math.degrees(math.atan2(d[1], d[0])) + 90 + 9 * math.sin(t * 24 + ph)
             s_ = cv2.resize(sp, (size, int(size * sp.shape[0] / sp.shape[1])), interpolation=cv2.INTER_AREA)
             hh, ww = s_.shape[:2]; D = int(math.hypot(hh, ww)) + 2
             M = cv2.getRotationMatrix2D((ww / 2, hh / 2), -ang, 1); M[0, 2] += (D - ww) / 2; M[1, 2] += (D - hh) / 2
@@ -215,7 +215,6 @@ def lice_layer(img, t):
             xa, ya, xb, yb = max(x0, 0), max(y0, 0), min(x0 + D, W), min(y0 + D, H)
             if xb <= xa or yb <= ya: continue
             P = R[ya - y0:yb - y0, xa - x0:xb - x0]; a = P[..., 3:4].astype(np.float32) / 255
-            # soft shadow
             sh_ = img[ya + 4:yb + 4, xa + 3:xb + 3]
             if sh_.shape[:2] == a.shape[:2]: img[ya + 4:yb + 4, xa + 3:xb + 3] = (sh_ * (1 - .35 * a)).astype(np.uint8)
             img[ya:yb, xa:xb] = (img[ya:yb, xa:xb] * (1 - a) + P[..., :3] * a).astype(np.uint8)
@@ -232,23 +231,27 @@ def label_sprite(text, size):
     if k not in _lab:
         f = ImageFont.truetype(LFONT, size * 2); bb = ImageDraw.Draw(Image.new('L', (8, 8))).multiline_textbbox((0, 0), text, font=f, align='center', spacing=4)
         w, h = bb[2] - bb[0] + 60, bb[3] - bb[1] + 60
-        L = Image.new('RGBA', (w, h), (0, 0, 0, 0)); ImageDraw.Draw(L).multiline_text((30 - bb[0], 30 - bb[1]), text, font=f, fill=(24, 20, 16, 255), align='center', spacing=4)
+        L = Image.new('RGBA', (w, h), (0, 0, 0, 0)); ImageDraw.Draw(L).multiline_text((30 - bb[0], 30 - bb[1]), text, font=f, fill=(58, 36, 20, 245), align='center', spacing=4)
+        L = L.rotate(((sum(map(ord, text)) % 7) - 3) * .9, resample=Image.BICUBIC, expand=False)
         L = L.resize((w // 2, h // 2), Image.LANCZOS)
         a = L.split()[3].filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(5))
-        g = Image.new('RGBA', L.size, (255, 248, 232, 0)); g.putalpha(a.point(lambda v: min(255, int(v * 1.4))))
+        g = Image.new('RGBA', L.size, (236, 222, 190, 0)); g.putalpha(a.point(lambda v: int(v * .55)))
         S_ = np.array(Image.alpha_composite(g, L)); _lab[k] = cv2.cvtColor(S_, cv2.COLOR_RGBA2BGRA)
     return _lab[k]
 def labels_layer(img, sh, t):
     dt = t - sh['t0']
     for k, lb in enumerate(sh.get('labels', [])):
-        u = (dt - .35 - .5 * k) / .35
+        u = (dt - .25 - .4 * k) / .45
         if u <= 0: continue
-        u = min(u, 1); sc = .6 + .48 * ease(min(u / .7, 1)) - .08 * ease(max(0, (u - .7) / .3))
+        u = min(u, 1); sc = 1.0
         x, y, z = to_screen(lb['x'], lb['y']); S_ = label_sprite(lb['t'], lb.get('s', 44))
         S_ = cv2.resize(S_, None, fx=sc * z, fy=sc * z, interpolation=cv2.INTER_LINEAR); hh, ww = S_.shape[:2]
         x0, y0 = int(x - ww / 2), int(y - hh / 2); xa, ya, xb, yb = max(x0, 0), max(y0, 0), min(x0 + ww, W), min(y0 + hh, H)
         if xb <= xa or yb <= ya: continue
-        P = S_[ya - y0:yb - y0, xa - x0:xb - x0]; a = P[..., 3:4].astype(np.float32) / 255 * min(1, u * 2.5)
+        P = S_[ya - y0:yb - y0, xa - x0:xb - x0]
+        cols = np.arange(xa - x0, xb - x0, dtype=np.float32); edge = ease(u) * (ww + 30) - 15
+        wipe = np.clip((edge - cols) / 14, 0, 1)[None, :, None]          # pen writes left -> right
+        a = P[..., 3:4].astype(np.float32) / 255 * wipe
         img[ya:yb, xa:xb] = (img[ya:yb, xa:xb] * (1 - a) + P[..., :3] * a).astype(np.uint8)
     return img
 

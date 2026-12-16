@@ -63,14 +63,27 @@ for s in shots: s['fx'] = [k for k, v in ATMO.items() if s['img'] in v] + (['fro
 SMOKE = {'c01a': [(.84, .2, 1.1, .6)], 'c02b': [(.88, .3, .8, .6)], 'c09a': [(.12, .62, .7, .5), (.88, .62, .7, .5)], 'c13a': [(.25, .75, 1.2)],
  'c14b': [(.5, .6, .9)], 'c18a': [(.72, .5, 1.6, .7)], 'n02': [(.92, .22, .8)], 'n08': [(.62, .68, .9)], 'n11': [(.5, .52, 1.0)],
  'c20d': [(.45, .42, 1.0), (.62, .4, .8)], 'c27a': [(.84, .4, 1.1)], 'c12b': [(.3, .25, .6)], 'c24b': [(.9, .62, .6, .5)], 'c22a': [(.36, .62, .7, .4)],
- 'c26a': [(.86, .72, .8, .5)], 'c04a': [(.83, .8, .9, .3)], 'c01b': [(.5, .82, .8, .3)], 'c17b': [(.83, .85, .6, .3)], 'n06': [(.47, .29, .5, .4)],
- 'd11a': [(.47, .2, .7)], 'c21a': [(.18, .45, .35)], 'c24a': [(.03, .62, .6, .5)], 'n18': [(.74, .44, .5)], 'c10a': [(.33, .75, .8, .3)]}
-LAB = {'d02a': [('a human cell', .2, .05), ('Rickettsia', .43, .06), ('body louse', .82, .94)],
- 'n05': [("can't live alone", .36, .13), ('lives inside cells', .84, .13)],
- 'd03a': [('the bite', .205, .25), ('it moves on', .475, .25), ('droppings', .71, .25), ('scratched in', .80, .36)]}
+ 'c26a': [(.86, .72, .8, .5)], 'c04a': [(.83, .8, .9, .3)], 'c01b': [(.5, .82, .8, .3)], 'c17b': [(.83, .85, .6, .3)],
+ 'c21a': [(.18, .45, .35)], 'c24a': [(.03, .62, .6, .5)], 'n18': [(.74, .44, .5)], 'c10a': [(.33, .75, .8, .3)]}
+# (text, anchor x, anchor y, side): anchor = the numbered circle / the drawn thing; label sits beside it on empty parchment
+LAB = {'n05': [("can't live alone", .227, .136, 'r'), ('lives inside cells', .696, .133, 'r')],
+ 'd03a': [('bite', .127, .248, 'a'), ('moves on', .38, .25, 'a'), ('droppings', .629, .251, 'a'), ('scratch', .879, .253, 'a')],
+ 'n06': [('ticks', .202, .114, 'r'), ('insects', .662, .117, 'r')],
+ 'n10': [('he sleeps', .214, .132, 'r'), ('he wakes', .745, .133, 'r')],
+ 'd11a': [('lousy clothes', .158, .207, 'a'), ('boiled', .513, .207, 'a'), ('clean', .863, .207, 'a')],
+ 'd13a': [('feeders', .094, .208, 'a'), ('infected guts', .375, .208, 'l'), ('vaccine', .875, .197, 'a')],
+ 'd15a': [('weak heart', .145, .172, 'a'), ('lost toes', .478, .172, 'a'), ('comes back', .816, .172, 'a')],
+ 'd16a': [('armies', .142, .202, 'a'), ('migrations', .482, .191, 'a'), ('hygiene', .855, .203, 'a')]}
+CW = .0122   # label width per character, as a fraction of the frame width (size 36)
+def place(t, ax, ay, side):
+    w = len(t) * CW
+    if side == 'r': return ax + .045 + w / 2, ay
+    if side == 'l': return ax - .045 - w / 2, ay
+    if side == 'b': return ax, ay + .085
+    return ax, ay - .085
 for s in shots:
     if s['img'] in SMOKE: s['smoke'] = [list(e) for e in SMOKE[s['img']]]
-    if s['img'] in LAB: s['labels'] = [{'t': a, 'x': x, 'y': y, 's': 38} for a, x, y in LAB[s['img']]]
+    if s['img'] in LAB: s['labels'] = [dict(zip(('x', 'y'), place(a, x, y, sd)), t=a, s=42) for a, x, y, sd in LAB[s['img']]]
 VILLAIN_LINES = {l.split('|')[0] for l in open('tools/plague/ep11_lines.txt') if l.split('|')[1] == 'TYPHUS'}
 lice = []
 for v in T['vo']:
