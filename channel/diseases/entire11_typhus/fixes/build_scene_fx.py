@@ -275,7 +275,7 @@ def atmo(img, fx, t, dt):
             if _fog is None:
                 r = np.random.default_rng(21); n = r.random((60, 200)).astype(np.float32)
                 _fog = cv2.GaussianBlur(cv2.resize(n, (W * 2, H)), (0, 0), 40); _fog = (_fog - _fog.min()) / (_fog.max() - _fog.min())
-            off = int(t * 35) % W; L = _fog[:, off:off + W][..., None] * .55 * fade
+            off = int(t * 35) % W; L = _fog[:, off:off + W][..., None] * .26 * fade
             f = f * (1 - L) + 235 * L
     return np.clip(f, 0, 255).astype(np.uint8)
 

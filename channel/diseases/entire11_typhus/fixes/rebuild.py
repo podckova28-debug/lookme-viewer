@@ -53,7 +53,7 @@ ATMO = {
  'snow': 'c01a c01b c02b n01 n02 n03 c05a c17b c17c c22a n26 n27 n30 c26a c30a c31a c04a c13a c22b c23b n25'.split(),
  'sun': 'c02a n08 n11 c14a c17a n17 n16 c20a n22 n23 c20b n33 n34 n35 n36 n37 n38 c25a c12c n31 n24 n28 n29 n04 c03a n13 n12 n19 n20'.split(),
  'embers': 'c01b c04a c09a c14b c17b c10a c20d'.split(), 'rain': ['c14b'],
- 'dust': 'c02a c17a n17 c07a c08a c15a n13 n16 c11a c16a c21a'.split(), 'fog': 'n09 c13a c30a c31a n15 c32a'.split(),
+ 'dust': 'c02a c17a n17 c07a c08a c15a n13 n16 c11a c16a c21a'.split(), 'fog': 'n09 c30a c31a n15 c32a'.split(),
 }
 for s in shots: s['fx'] = [k for k, v in ATMO.items() if s['img'] in v]
 VILLAIN_LINES = {l.split('|')[0] for l in open('tools/plague/ep11_lines.txt') if l.split('|')[1] == 'TYPHUS'}
