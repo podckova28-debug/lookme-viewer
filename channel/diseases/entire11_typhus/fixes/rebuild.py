@@ -46,6 +46,60 @@ for tx in T['texts']:
     d = min(tx['t1'] - tx['t0'], seg['t1'] - seg['t0'] - .35)
     tx['t0'] = round(seg['t0'] + .2, 3); tx['t1'] = round(tx['t0'] + d, 3)
 T['texts'] = [t for t in T['texts'] if t['t1'] > t['t0']]
+# ---- snap every cut out of a word: to the gap right after it ----
+W3 = []
+for v in T['vo']: W3 += [(v['t'] + w[1], v['t'] + w[2]) for w in LW[v['file']]]
+def snap_all():
+    for k in range(1, len(shots)):
+        t = shots[k]['t0']
+        for a, b in W3:
+            if a + .05 < t < b - .05:
+                nxt = min([a2 for a2, _ in W3 if a2 >= b - .01] or [b])
+                nt = round(min(b + .04, (b + nxt) / 2), 3)
+                if nt < shots[k]['t1'] - .6: shots[k]['t0'] = nt; shots[k - 1]['t1'] = nt
+                break
+# ---- story fixes: picture order follows the narration; captions sit on the picture they describe ----
+def seq_set(start_img, plan):
+    i = next(k for k, x in enumerate(shots) if x['img'] == start_img)
+    n = len(plan); t_end = shots[i + n - 1]['t1']; t = shots[i]['t0']
+    for k, (img, anchor) in enumerate(plan):
+        nt = find(anchor, t - 1, t_end) if anchor else t
+        if k: shots[i + k - 1]['t1'] = round(nt, 3)
+        shots[i + k]['img'] = img; shots[i + k]['t0'] = round(nt, 3); t = nt
+    shots[i + n - 1]['t1'] = round(t_end, 3)
+seq_set('d03a', [('d03a', None), ('c07a', 'scratches the itch'), ('c07b', 'lice love'), ('c08b', 'people who'), ('c08a', 'soldiers prisoners')])
+seq_set('c17b', [('d10a', None), ('c17b', 'stripped the')])
+seq_set('c23a', [('d13a', None), ('c23a', 'to keep')])
+seq_set('c24a', [('c24b', None), ('c24a', 'teams sprayed'), ('d14a', 'for the first')])
+CAP = {'c01a': 'Russia, December 1812', 'd02a': 'Rickettsia prowazekii', 'c06a': None, 'd03a': None, 'c07a': 'The itch does the rest',
+ 'c07b': 'Hiding in the seams', 'c08b': 'No baths, no clean clothes', 'c08a': 'Soldiers, prisoners, refugees', 'c10a': None,
+ 'n07': 'About 100,000 years ago', 'n08': 'Ancient Greece', 'n11': 'Granada, 1489', 'c14a': None, 'n13': 'Oxford, 1577: the Black Assize',
+ 'c15a': None, 'd10a': 'About 600,000 went in, few came back', 'c17b': 'The lice moved with the coats', 'n18': 'Ireland, 1847',
+ 'c19a': 'The coffin ships', 'n20': 'Grosse Île, Canada, 1847', 'c19b': None, 'd12a': 'Russia, 1919: 25 million cases', 'c22a': None,
+ 'n26': 'Either socialism defeats the louse...', 'n27': 'Lviv: Rudolf Weigl', 'd13a': 'A vaccine from lice', 'c23a': None,
+ 'n28': "Weigl's lice feeders", 'n29': 'Lviv, 1941-44: under occupation', 'c24b': 'Naples, 1943', 'c24a': 'DDT', 'd14a': 'Stopped in winter',
+ 'd17a': 'Today', 'c20c': None, 'n24': 'Ricketts and Prowazek', 'n34': 'The Andes', 'n35': 'United States', 'd06a': None, 'd15a': None}
+first = {}
+for x in shots: first.setdefault(x['img'], x)
+T['texts'] = [tx for tx in T['texts'] if not any(tx['text'] == c for c in ('December 1812', 'Rickettsia prowazekii', 'The itch does the rest', 'Scratch, scratch',
+ 'Hiding in the seams', 'No baths, no clean clothes', 'Soldiers, prisoners, refugees', 'Clothes made a new home for lice', 'About 100,000 years ago',
+ 'Granada, 1489', 'Oxford, 1577: the Black Assize', 'About 600,000 went in, few came back', 'The lice moved with the coats', 'Ireland, 1847: the coffin ships',
+ 'Grosse Île, Canada', 'Either socialism defeats the louse...', 'Russia, 1919: 25 million cases', "Rudolf Weigl's lice feeders", 'A vaccine from lice',
+ 'Naples, 1943', 'DDT', 'Ricketts and Prowazek', 'Stopped in winter', 'Still here', 'Fever, headache, aching muscles', 'He can come back'))]
+for img, c in CAP.items():
+    if c is None: continue
+    x = first[img]; t0 = x['t0'] + .2; t1 = min(x['t1'] - .25, t0 + 4.5)
+    T['texts'].append({'text': c, 'x': 960, 'y': 985, 'size': 50, 't0': round(t0, 3), 't1': round(t1, 3)})
+T['texts'].append({'text': 'Clothes made a new home for lice', 'x': 960, 'y': 985, 'size': 50, 't0': round(first['c10a']['t0'] + .2, 3), 't1': round(first['c10a']['t1'] - .25, 3)})
+for tx in T['texts']:                       # chapter titles over busy schemes go to the bottom caption line
+    if tx['text'] in ('What He Does to You', 'What He Leaves Behind'): tx['y'] = 985; tx['size'] = 60
+for tx in T['texts']:                       # end card: top-right, clear of the faces
+    if tx['text'] == 'NEXT TIME': tx['x'], tx['y'] = 1480, 120
+    if tx['text'] == 'SUBSCRIBE': tx['x'], tx['y'] = 1480, 215
+T['texts'].sort(key=lambda x: x['t0'])
+snap_all()
+for tx in T['texts']:
+    seg = next((x for x in shots if x['t0'] - .5 <= tx['t0'] - .2 < x['t1']), None)
 # gentle camera like polio: alternate push / pull / drift
 MOV = [((.5, .5, 1.0), (.5, .5, 1.04)), ((.5, .5, 1.04), (.5, .5, 1.0)), ((.485, .5, 1.035), (.515, .5, 1.035)), ((.515, .5, 1.035), (.485, .5, 1.035))]
 SCHEME = lambda im: im[0] == 'd' or im in ('n05', 'n06', 'n10', 'n32')
