@@ -1,0 +1,43 @@
+# The Entire Life of CLEOPATRA — пакет для загрузки на YouTube (стиль «аппликация», как Джобс)
+
+- Видео: `The_Entire_Life_of_Cleopatra_1080p.mp4` — 1080p, ~6:48, 1,8 Мбит/с, −15 LUFS.
+  - Стиль «аппликация» v2, как у Джобса: сборка из кусков, наезд, въезд, подписи-стрелки (не на каждом кадре), красные штампы TA-DA!, NOT HIM, SURRENDER, CAPTURED.
+  - Человечек-«ты» — рыжий римский легионер в Александрии, 30 год до н. э. В финале он рассказывает в римской таверне, что Клеопатра была самым умным человеком, которого он встречал, а друзья спрашивают только, была ли она красивой.
+  - Смерти показаны только предметами (пустой трон, плавающая корона, пустое ложе). Крови и тел нет.
+- Обложка: `thumbnail_1280x720.jpg` (= `../thumbs/thumb_f72.jpg`): Клеопатра на золотой барке с пурпурными парусами, внахлёст «CLEOPATRA» и «69–30 BC». Запасная для A/B: `../thumbs/thumb_f1.jpg`.
+
+## Название
+The Entire Life of CLEOPATRA (She Wasn't Egyptian)
+
+Запасные для A/B: `Cleopatra: The ENTIRE Life in 7 Minutes` · `The Entire Life of CLEOPATRA (Her Enemy Wrote Her Story)`
+
+## Описание
+```
+Cleopatra was the most beautiful woman in Egypt, and she was Egyptian. One of those might be true. She was actually Greek, and almost everything we think we know about her was written by her worst enemy.
+
+This is her whole life: the Ptolemy family, the carpet, Julius Caesar, the golden statue in Rome, Mark Antony and the pearl, the Battle of Actium, the basket of figs, and how Octavian's writers turned her into a legend.
+
+0:00 The legend
+0:38 A Greek family on Egypt's throne
+1:30 Queen at eighteen
+2:09 The carpet
+2:52 Rome and the Ides of March
+3:27 Antony and the pearl
+4:22 Octavian's war of words
+4:57 Actium
+5:38 The basket of figs
+
+Sources: Plutarch, Life of Antony; Cassius Dio, Roman History 42–51; Pliny the Elder, Natural History 9.119–121; Stacy Schiff, Cleopatra: A Life (2010); Duane W. Roller, Cleopatra: A Biography (2010).
+Animated with AI-generated illustrations and an AI voice.
+
+#history #cleopatra #biography
+```
+
+## Теги
+cleopatra, cleopatra biography, cleopatra life story, ancient egypt, ptolemy, julius caesar, mark antony, octavian, augustus, battle of actium, ancient rome, ancient history, animated biography, biography, entire life, history explained, funny history
+
+## Настройки
+- Категория: Education. Язык: английский. Аудитория: не для детей.
+- Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
+- Конечная заставка: подписка + следующий ролик канала (Влад Дракула).
+- Закреплённый комментарий: «So, genius or villain?»
