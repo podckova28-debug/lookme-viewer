@@ -1,0 +1,44 @@
+f009: Fix the ginger engineer's left arm (viewer's right): remove the black stick coming out of his shirt front and the dark ball on the keyboard; draw that arm from his own left sleeve as one thin black stick down to a white ball hand resting on the keyboard, matching the white hand at his chin.
+f015: Fix the mother's hand on the baby: the white ball on the right side of the swaddled baby must be at the end of a visible short thin black stick arm coming from her own left sleeve and curving under the baby.
+f017: Fix the father: his wrench arm must come from his right shoulder/sleeve (not from the middle of his chest); both of his hands and both of the little boy's hands become small white balls. Also make the boy's striped t-shirt blue and white stripes.
+f020: Fix the schoolboy's forearms: replace the fat white tube forearms with thin black ink sticks from the sleeves to the same white ball hands (one on the notebook, one under his chin).
+f022: Fix the boy peeking round the door: remove the floating white ball beside his face on the door edge (no arm leads to it); keep his other, correctly attached hand.
+f025: Remove the beige computer with monitor and keyboard from the desk (it is 1971, no personal computers yet); put a small old radio with its back open and a few loose electronic parts there instead.
+f026: Remove the 'California 1976' poster from the wall (leave the wall plain), and change the price tag text to '$150'.
+f027: Remove the beige computer with screen and keyboard from the bench (it is about 1972); put a tray of loose electronic parts and a soldering iron there instead.
+f029: Redraw the blue device he holds as a small blue metal box with a 3x3 keypad of white buttons, a red light and a small toggle switch.
+f030: Redraw the blue device on the bench as a small blue metal box with a 3x3 keypad of white buttons, a red light and a small toggle switch, wired to the telephone.
+f032: Fix the bearded man carrying the box: replace his fat white tube forearm with a thin black ink stick from the rolled sleeve to the white ball under the box. Also give each small blue box in the carton a tiny 3x3 keypad of white buttons.
+f033: Fix the student's arms: both arms become thin black ink sticks (one bending up to a white ball holding the backpack strap, one hanging down to a white ball at his side). Also change the campus behind the gate to red-brick Tudor-Gothic college buildings with tall fir trees (no tile roofs, no dome).
+f040: Remove the finished beige computer from the workbench; keep only the oscilloscope, wires, tools and a bare green circuit board.
+f043: Fix the ponytail girl: her elbows rest on the table and each forearm is a straight thin black stick up to a white ball under her chin (no rubbery U-loops).
+f044: Replace the beige computer with keyboard on the bench with a bare green circuit board connected to a small old television used as a screen.
+f045: Fix the bearded man holding the calculator: give him his missing second arm (thin black stick from his other sleeve to a white ball holding the calculator's other edge) and make his visible forearm a thin black stick instead of a white tube.
+f051: Change the numbers on the stock board to read, top to bottom: 22.00, 24.00, 26.00, 28.00, 29.00 (keep the plus values and arrows).
+f053: Fix the seated woman on the right: her hand that comes on a tiny stub from behind her vest gets a proper blouse sleeve and thin black forearm stick like her other arm.
+f055: Redraw the computer as a Xerox-Alto-style workstation: a tall PORTRAIT white screen (taller than wide) showing small windows and icons, a separate low keyboard, a small box mouse on a cord, a cabinet under the desk. Keep the lamp, books and desk.
+f056: Fix the leaning young man's hands: each arm goes to its own separate white ball, no stub joining the two balls. Also redraw the computer screen he looks at as a tall PORTRAIT white screen showing windows and icons.
+f057: Make the two researchers' dark hand balls into small white balls (same position, open shrug).
+f061: On the stacked boxes, change the printed picture to a compact beige all-in-one computer with a small built-in screen (like a 1984 compact desktop), not a separate monitor and tower.
+f063: Fix the grey-haired businessman's bottle hand: remove the skin-coloured finger nub and the extra white wedge; one white ball hand grips the bottle.
+f064: Fix both men in suits: give each proper suit sleeves; arms are thin black sticks from the cuffs; all four hands, including the handshake, are small white balls.
+f066: Fix the man carrying the box: add his second hand, a white ball gripping the right side of the box at the end of a thin black stick arm.
+f067: Fix the man on the bench: his right hand ball must be at the end of a visible sleeve and thin black forearm that wraps around the box.
+f071: Make the black cube computer a plain smooth matte black cube (no vent grille, no feet), about the same height as the monitor, and the monitor a bulky black CRT monitor.
+f073: On the screen the arrow points at, draw a simple early web page: black text lines and one underlined blue link (not a blank grey screen). Make the black cube beside it a full one-foot plain black cube, not a small box.
+f074: Remove the beige PC tower and beige monitor; the medal hangs on the plain black cube, with a bulky black CRT monitor beside it.
+f075: Make the bearded film-maker's hair and beard dark brown instead of grey.
+f077: Fix the man at the desk: both forearms become thin black ink sticks (not thick white tubes) ending in the same white ball hands.
+f081: Fix the man in the money: his forearms become thin black ink sticks with small white ball hands (not brown dowels with tan knobs), and his hair is short dark-brown neat hair like a 1990s businessman (not a buzzcut).
+f084: Make the black cube on the trolley a plain smooth matte black cube with no vent grille.
+f085: Make the jack-in-the-box a plain matte black cube box (no red lining). Both of the man's raised hands become small white balls on thin black stick arms.
+f089: Fix the mirror: the reflection shows the man's FRONT (face with glasses, black turtleneck, jeans) facing back at him, not the back of his head.
+f091: In the wardrobe, every hanging garment is an identical black turtleneck: remove the red sweater and the cream sweaters.
+f095: Fix Jobs (left, brown sweater): his hip arm is a ribbed sleeve cuff then ONE thin black stick ending in ONE white ball on his hip; remove the dark ball/lump at the cuff. Make both handshake hands white balls too.
+f099: On the music player's wheel, replace the word STOP with MENU at the top and put a small play/pause symbol at the bottom.
+f105: Give the phone the man holds one small round home button below the screen. Fix the red-sweater girl in the audience: remove the bare extra stick arm behind her hair.
+f108: Fix Jobs on the bench: remove the bar joining his two hands; each forearm stick ends at its own white ball resting on his knee, with a gap between the hands.
+f113: Replace the beige 1990s CRT computer with a thin modern silver flat-screen all-in-one computer and a slim keyboard; remove the denim jacket from the chair.
+f116: Fix the bearded man holding the circuit board: each forearm is one straight thin black stick from the cuff to the white ball holding the board edge (no J-shaped hooks).
+f119: Make the fence boards have pointed tops like a classic picket privacy fence (same wood, same light).
+f121: Make the ginger man's pointing hand a small white ball, and the two other people's hands small white balls too.
