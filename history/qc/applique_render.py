@@ -18,7 +18,7 @@ T1 = float(sys.argv[4]) if len(sys.argv) > 4 else None
 sys.path.insert(0, EP)
 import shots
 STAMPS = getattr(shots, "STAMPS", {}); REUSE = getattr(shots, "REUSE", {})
-DROP_NOTES = getattr(shots, "DROP_NOTES", {})   # pic -> "all" or list of note-slip indices (top-to-bottom) not to lay on the paper
+DROP_NOTES = getattr(shots, "DROP_NOTES", {}); FORCE_NOTES = getattr(shots, "FORCE_NOTES", set())   # pic -> "all" or list of note-slip indices (top-to-bottom) not to lay on the paper
                                                  # (user 15.12: a handwritten date that repeats a date already drawn in the picture)
 PARTS = [p for p, *_ in shots.SHOTS]
 W, H, FPS = 1920, 1080, 30
@@ -77,7 +77,7 @@ cache = {}
 def prep(k):
     if k in cache: return cache[k]
     im = Image.open(f"{EP}/frames/f{k:03d}.png").convert("RGBA")
-    bg = Image.new("RGBA", im.size, "white"); bg.alpha_composite(im); im = bg.convert("RGB")
+    bg = Image.new("RGBA", (im.width + 80, im.height + 80), "white"); bg.alpha_composite(im, (40, 40)); im = bg.convert("RGB")   # margin: art that touches the edge keeps its paper border
     s = min(W * SCALE / im.width, H * SCALE / im.height)
     im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
     rgb = np.asarray(im)
@@ -101,7 +101,7 @@ def prep(k):
             order = list(np.argsort(-pareas))
             groups = [plab == (order[0] + 1)]
             for i in order[1:]:
-                if pareas[i] < 0.004 * sm.size or len(groups) >= 4:      # small bits join the nearest big piece
+                if pareas[i] < 0.004 * sm.size or len(groups) >= 6:      # small bits join the nearest big piece
                     cy_, cx_ = nd.center_of_mass(plab == i + 1)
                     dists = [np.hypot(*(np.array(nd.center_of_mass(g)) - (cy_, cx_))) for g in groups]
                     groups[int(np.argmin(dists))] |= plab == i + 1
@@ -169,6 +169,9 @@ def prep(k):
         rot = rng.uniform(-1.6, 1.6) if kind == "scene" else rng.uniform(-4, 4)
         out.append(dict(kind=kind, img=c, sh=shadow_of(c), x=ox + x0, y=oy + y0, rot=rot, ph=rng.uniform(0, 6.28), delay=0 if kind == "scene" else 0.32 + 0.12 * i))
     pl = []
+    if parts:   # the biggest piece is the base, the rest land on it from left to right
+        b = max(range(len(parts)), key=lambda i: parts[i][0].width * parts[i][0].height)
+        parts = [parts[b]] + sorted([q for i, q in enumerate(parts) if i != b], key=lambda q: q[1] + q[0].width / 2)
     for gi, (c2, x2, y2) in enumerate(parts):
         pl.append(dict(kind="scene", img=c2, sh=shadow_of(c2), x=ox + x2, y=oy + y2, rot=rng.uniform(-2.5, 2.5), ph=rng.uniform(0, 6.28), delay=0.26 * gi))
     if len(xx): bb = (ox + xx.min(), oy + yy.min(), ox + xx.max(), oy + yy.max())
@@ -238,11 +241,13 @@ for fi in range(nf):
     if eff == "build" and not P["parts"]:      # no clean cut through empty paper -> another entrance, not the same as the neighbours
         nb = {ACT.get(seg - 1), PLAN.get(seg + 1, {}).get("effect")}
         eff = next(e for e in ("focus", "slide", "pop") if e not in nb)
+    if d >= 6 and len(P["parts"]) >= 3: eff = "build"     # a long shot: its pieces arrive one by one across the narration
     ACT[seg] = eff
-    scene_pcs = P["parts"] if eff == "build" else [x for x in P["whole"] if x["kind"] == "scene"]
-    note_pcs = [x for x in P["whole"] if x["kind"] == "note"] if pl["notes"] else []
+    gap = min(1.1, 0.5 * d / max(1, len(P["parts"]))) if (eff == "build" and d >= 6) else 0.26
+    scene_pcs = [dict(x, delay=gap * j) for j, x in enumerate(P["parts"])] if eff == "build" else [x for x in P["whole"] if x["kind"] == "scene"]
+    note_pcs = [x for x in P["whole"] if x["kind"] == "note"] if (pl["notes"] or pic in FORCE_NOTES) else []
     if eff == "build":   # notes land after the last piece
-        nd0 = 0.26 * len(scene_pcs) + 0.2
+        nd0 = gap * len(scene_pcs) + 0.2
         note_pcs = [dict(x, delay=nd0 + 0.12 * j) for j, x in enumerate(note_pcs)]
     if eff == "slide":
         note_pcs = [dict(x, delay=x["delay"] + 0.35) for x in note_pcs]
@@ -250,7 +255,7 @@ for fi in range(nf):
         done.add(seg)
         if enter:
             if eff == "build":
-                for j in range(len(scene_pcs)): sfx.append((st0 + 0.26 * j, "papers.mp3", -22 - 2 * j))
+                for j in range(len(scene_pcs)): sfx.append((st0 + gap * j, "papers.mp3", -22 - min(6, 2 * j)))
             else:
                 sfx.append((st0, "papers.mp3", -20))
             for pc in note_pcs: sfx.append((st0 + pc["delay"], "quill.mp3", -26))
