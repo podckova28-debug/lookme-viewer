@@ -230,6 +230,22 @@ def effect_plan():
         plan[i] = dict(effect=e, notes=opener or (i % 3 == 1), sdir=rng.choice([-1, 1]))
     return plan
 PLAN = effect_plan(); ACT = {}; CAM = {}; SPOS = {}
+# a note needs time to be read: a short cut that shows one borrows time from a long neighbour (user 16.12: the "iPod" note flashed by);
+# where no neighbour can spare it, an optional note is left off. The timeline actually used is saved for the cut-match check.
+MIN_NOTE = 1.7
+cuts = [list(c) for c in cuts]
+def _dur(i): return (cuts[i + 1][0] if i + 1 < len(cuts) else TOTAL) - cuts[i][0]
+def _pic(i): return REUSE.get(cuts[i][1], cuts[i][1])
+for i in range(len(cuts)):
+    if DROP_NOTES.get(_pic(i)) == "all" or not (PLAN[i]["notes"] or _pic(i) in FORCE_NOTES) or _dur(i) >= MIN_NOTE: continue
+    need = MIN_NOTE - _dur(i)
+    if i + 1 < len(cuts):
+        g = max(0.0, min(need, _dur(i + 1) - 1.8)); cuts[i + 1][0] += g; need -= g
+    if need > 0 and i > 0:
+        g = max(0.0, min(need, _dur(i - 1) - 1.8)); cuts[i][0] -= g; need -= g
+    if _dur(i) < 1.3 and _pic(i) not in FORCE_NOTES: PLAN[i]["notes"] = False
+os.makedirs(f"{WORK}/style", exist_ok=True)
+json.dump(dict(total=TOTAL, cuts=cuts), open(f"{WORK}/style/timeline_used.json", "w"))
 for fi in range(nf):
     t = T0 + fi / FPS
     while seg + 1 < len(cuts) and cuts[seg + 1][0] <= t: seg += 1
@@ -251,6 +267,8 @@ for fi in range(nf):
         note_pcs = [dict(x, delay=nd0 + 0.12 * j) for j, x in enumerate(note_pcs)]
     if eff == "slide":
         note_pcs = [dict(x, delay=x["delay"] + 0.35) for x in note_pcs]
+    if d < 2.4 and eff != "build":   # short cut: the note comes almost with the picture, so it stays readable
+        note_pcs = [dict(x, delay=min(x["delay"], (0.45 if eff == "slide" else 0.12) + 0.08 * j)) for j, x in enumerate(note_pcs)]
     if seg not in done:
         done.add(seg)
         if enter:
