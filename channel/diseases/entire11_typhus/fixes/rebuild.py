@@ -141,9 +141,9 @@ VILLAIN_LINES = {l.split('|')[0] for l in open('tools/plague/ep11_lines.txt') if
 lice = []
 for v in T['vo']:
     k = v['file'].split('/')[-1][:-4]
-    if k in ('C04', 'L11', 'L14', 'L26', 'T02'): lice.append({'t0': v['t'] + .3, 't1': v['t'] + 4.0, 'n': 1, 'seed': len(lice) + 7, 'size': 74})
+    if k in ('C04', 'L11', 'L14', 'L26', 'T02'): sh_ = next(x for x in shots if x['t0'] - .01 <= v['t'] + .3 < x['t1']); lice.append({'t0': v['t'] + .3, 't1': sh_['t1'], 'n': 2 + (len(lice) % 2), 'seed': len(lice) + 7, 'size': 80})
 for s in shots:
-    if s['img'] == 'c07b': lice.append({'t0': s['t0'] + .2, 't1': s['t1'], 'n': 1, 'seed': 5, 'size': 70})
+    if s['img'] == 'c07b': lice.append({'t0': s['t0'] + .1, 't1': s['t1'], 'n': 3, 'seed': 5, 'size': 70})
 T['shots'] = shots; T['lice'] = lice; T['louse_png'] = 'assets/plague/ep11/louse.png'
 T['sfx'] += [{'kind': 'scurry', 't': round(l['t0'], 3), 'args': {'d': 2.0}, 'gain': .45} for l in lice]
 for tx in T['texts']: tx['pop'] = True

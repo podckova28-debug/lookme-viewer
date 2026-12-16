@@ -192,21 +192,42 @@ def louse_sprite():
     if _louse is None:
         im = cv2.imread(os.path.join(ROOT, spec['louse_png']), cv2.IMREAD_UNCHANGED); im[..., :3] = (im[..., :3] * .62).astype(np.uint8); _louse = im
     return _louse
+def edge_pt(side, r, m=130):
+    if side == 0: return np.array([-m, r.uniform(220, 860)])
+    if side == 1: return np.array([W + m, r.uniform(220, 860)])
+    if side == 2: return np.array([r.uniform(260, 1660), -m])
+    return np.array([r.uniform(260, 1660), H + m])
+def bug_path(kind, p0, p1, c, u, t, ph):
+    """position on the path at progress u (0..1) for 3 behaviours"""
+    if kind == 0:                                   # arc: quadratic bezier through a control point
+        q = (1 - u) ** 2 * p0 + 2 * (1 - u) * u * c + u ** 2 * p1
+    elif kind == 1:                                 # zigzag with a short stop in the middle
+        uu = u / .45 if u < .45 else (1 if u < .58 else 1 + (u - .58) / .42)
+        uu = uu / 2
+        d = p1 - p0; n = np.array([-d[1], d[0]]) / (np.linalg.norm(d) + 1e-6)
+        q = p0 + d * uu + n * 70 * math.sin(uu * math.pi * 5)
+    else:                                           # quick straight dash with a slight wobble
+        d = p1 - p0; n = np.array([-d[1], d[0]]) / (np.linalg.norm(d) + 1e-6)
+        q = p0 + d * u + n * 10 * math.sin(t * 9 + ph)
+    return q
 def lice_layer(img, t):
     for g in spec.get('lice', []):
+        if not (g['t0'] <= t < g['t1']): continue
         r = np.random.default_rng(g.get('seed', 1)); sp = louse_sprite()
-        for k in range(g.get('n', 3)):
-            st = g['t0'] + r.uniform(0, .3 * (g['t1'] - g['t0'])); size = int(r.uniform(.85, 1.15) * g.get('size', 70))
-            side = int(r.integers(0, 4)); m = 120
-            if side == 0: p0, p1 = (-m, r.uniform(250, 830)), (W + m, r.uniform(250, 830))
-            elif side == 1: p0, p1 = (W + m, r.uniform(250, 830)), (-m, r.uniform(250, 830))
-            elif side == 2: p0, p1 = (r.uniform(300, 1620), -m), (r.uniform(300, 1620), H + m)
-            else: p0, p1 = (r.uniform(300, 1620), H + m), (r.uniform(300, 1620), -m)
-            p0, p1 = np.array(p0), np.array(p1); d = p1 - p0; L = np.linalg.norm(d)
-            dur = L / r.uniform(380, 520); u = (t - st) / dur; ph = r.uniform(0, 6)
+        n = g.get('n', 3); sides = r.permutation(4); kinds = r.permutation(3)
+        for k in range(n):
+            span = g['t1'] - g['t0']; st = g['t0'] + k * span * r.uniform(.12, .2); size = int(r.uniform(.85, 1.15) * g.get('size', 70))
+            side = int(sides[k % 4]); opp = {0: 1, 1: 0, 2: 3, 3: 2}[side]
+            if r.random() < .5: opp = int(sides[(k + 1) % 4]) if int(sides[(k + 1) % 4]) != side else opp
+            p0, p1 = edge_pt(side, r), edge_pt(opp, r)
+            c = np.array([r.uniform(350, 1570), r.uniform(220, 860)])
+            kind = int(kinds[k % 3]); L = np.linalg.norm(p1 - p0) * (1.25 if kind != 2 else 1)
+            dur = L / (r.uniform(330, 430) if kind != 2 else r.uniform(600, 760)); dur = min(dur, g['t1'] - st - .05); u = (t - st) / dur; ph = r.uniform(0, 6)
             if not (0 <= u < 1): continue
-            q = p0 + d * u + np.array([-d[1], d[0]]) / L * 18 * math.sin(t * 5 + ph)
-            ang = math.degrees(math.atan2(d[1], d[0])) + 90 + 9 * math.sin(t * 24 + ph)
+            q = bug_path(kind, p0, p1, c, u, t, ph); q2 = bug_path(kind, p0, p1, c, min(u + .01, 1), t, ph)
+            d = q2 - q
+            if np.linalg.norm(d) < .5: d = p1 - p0
+            ang = math.degrees(math.atan2(d[1], d[0])) + 90 + 7 * math.sin(t * 24 + ph)
             s_ = cv2.resize(sp, (size, int(size * sp.shape[0] / sp.shape[1])), interpolation=cv2.INTER_AREA)
             hh, ww = s_.shape[:2]; D = int(math.hypot(hh, ww)) + 2
             M = cv2.getRotationMatrix2D((ww / 2, hh / 2), -ang, 1); M[0, 2] += (D - ww) / 2; M[1, 2] += (D - hh) / 2
