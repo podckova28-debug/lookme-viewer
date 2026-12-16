@@ -112,6 +112,40 @@ def prep(k):
                     gm = nd.binary_fill_holes(g) & scene
                     c2, (x2, y2) = cutout(rgb, gm, seed=k * 7 + gi, border=9)
                     parts.append((c2, x2, y2))
+    if scene.any() and len(parts) < 2:   # one connected scene: cut it into 2-3 vertical paper strips along the emptiest columns
+        sm = scene & ink
+        prof = nd.uniform_filter1d(sm.sum(0).astype(float), 41)
+        xs_ = np.nonzero(scene.any(0))[0]; xa, xb = xs_.min(), xs_.max(); span = xb - xa
+        seams = []
+        for frac in ((0.36, 0.64) if span > im.width * 0.55 else (0.5,)):
+            lo, hi = int(xa + span * (frac - 0.13)), int(xa + span * (frac + 0.13))
+            seams.append(lo + int(np.argmin(prof[lo:hi])))
+        # carve each seam as the cheapest top-to-bottom path through empty paper (scissors go around objects, not through faces)
+        energy = nd.gaussian_filter(sm.astype(float), 3) * 50 + 0.02
+        dense = nd.binary_dilation(sm, iterations=6); energy[dense] += 5
+        paths = []
+        for sx in seams:
+            lo, hi = max(1, sx - int(span * 0.16)), min(im.width - 2, sx + int(span * 0.16))
+            band = energy[:, lo:hi]; Hh, Ww = band.shape
+            cost = band.copy(); back = np.zeros((Hh, Ww), np.int8)
+            for y in range(1, Hh):
+                prev = cost[y - 1]
+                l = np.r_[np.inf, prev[:-1]]; r = np.r_[prev[1:], np.inf]
+                st_ = np.vstack([l, prev, r]); a = st_.argmin(0)
+                cost[y] += st_[a, np.arange(Ww)]; back[y] = a - 1
+            x = int(cost[-1].argmin()); path = np.zeros(Hh, int)
+            for y in range(Hh - 1, -1, -1):
+                path[y] = x + lo; x = min(max(0, x + int(back[y, x])), Ww - 1)
+            paths.append(path)
+        cols = np.arange(im.width)[None, :]
+        bounds = [np.zeros(im.height, int)] + paths + [np.full(im.height, im.width)]
+        for gi in range(len(bounds) - 1):
+            colmask = (cols >= bounds[gi][:, None] + (2 if gi else 0)) & (cols < bounds[gi + 1][:, None] - (2 if gi < len(bounds) - 2 else 0))
+            gm = scene & colmask
+            if gm.sum() < 500: continue
+            c2, (x2, y2) = cutout(rgb, gm, seed=k * 7 + gi, border=6)
+            parts.append((c2, x2, y2))
+        if len(parts) < 2: parts = []
     yy, xx = np.nonzero(scene & ink)
     focus = (float(np.median(xx)), float(np.percentile(yy, 35))) if len(xx) else (im.width / 2, im.height / 2)
     if small.any():   # handwritten note + arrow: group nearby bits into one paper slip each
