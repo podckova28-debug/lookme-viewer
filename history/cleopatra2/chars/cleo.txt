@@ -1,0 +1,6 @@
+# character reference job ids (gpt_image_2_6), drawn in the Jobs style; glasses removed by edit
+cleo a06c2637-2f04-48f3-aa59-05afcb8482b0
+caesar 5e0ac867-1dc9-4891-9da7-4ce2648ce8d5
+antony 64952703-cef7-4af5-8619-68c6d3a994d7
+octavian cd1c105f-94a5-43e8-a026-60d933dcbd8d
+you a152d318-acef-4606-bf3a-70a9012db766
