@@ -251,6 +251,7 @@ if __name__ == "__main__":
         a, b = int(sys.argv[1]), int(sys.argv[2])
         print(json.dumps([request(i) for i in range(a, b + 1) if i not in REUSE]))
 # filled after the frames are generated and reviewed (same rules as Jobs)
-STAMPS = {}
-DROP_NOTES = {}
-FORCE_NOTES = set()
+STAMPS = {45: "TA-DA!", 65: "NOT HIM", 101: "SURRENDER", 110: "CAPTURED"}   # punchlines; the matching note is dropped
+DROP_NOTES = {45: "all", 65: "all", 101: "all", 110: "all"}
+# always laid: the arrow is drawn into the scene (28, 86), or the note names a person / place
+FORCE_NOTES = {28, 86, 1, 7, 17, 26, 35, 38, 55, 66, 70, 71, 72, 86, 98, 121}
