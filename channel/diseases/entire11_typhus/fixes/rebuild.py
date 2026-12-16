@@ -1,0 +1,72 @@
+# polio-style rebuild: one picture per beat, cuts anchored to spoken words, captions follow their picture,
+# atmospheric overlays per picture, lice on villain lines
+import json, re
+T = json.load(open('tools/plague/ep11_timeline_trim.json')); LW = json.load(open('out/linewords2.json'))
+W = []
+for v in T['vo']: W += [(w[0], v['t'] + w[1]) for w in LW[v['file']]]
+SPLIT = {
+ 'c01a': [('c01a', None), ('n01', 'cant stop')], 'c01b': [('c01b', None), ('n02', 'and a red')],
+ 'c03a': [('n03', None), ('c03a', 'but in')], 'c03b': [('n04', None), ('c03b', 'inside their')],
+ 'c06a': [('n05', None), ('c06a', 'and it needs')], 'd04a': [('n06', None), ('d04a', 'but his')],
+ 'c10a': [('c10a', 'it only'), ('n07', 'perhaps')], 'd05a': [('n08', None), ('n09', 'because his'), ('d05a', 'and no')],
+ 'c12c': [('n10', None), ('c12c', 'and wake')], 'c14a': [('n11', None), ('c14a', 'during the')],
+ 'd09a': [('d09a', None), ('n12', 'and around')],
+ 'c15a': [('n13', None), ('c15a', 'sick prisoners'), ('n14', 'within weeks'), ('n15', 'it became')],
+ 'c17a': [('c17a', None), ('n16', 'packed together'), ('n17', 'typhus spread')],
+ 'c19a': [('n18', None), ('n19', 'crowded into'), ('c19a', 'so many')],
+ 'c19b': [('n20', None), ('c19b', 'more than'), ('n21', 'many of')],
+ 'c20a': [('c20a', None), ('n22', 'typhus patients')], 'c20d': [('c20d', None), ('n23', 'and given')],
+ 'c20c': [('c20c', None), ('n24', 'both died')],
+ 'c22a': [('c22b', None), ('n25', 'killing around')], 'd12a': [('d12a', None), ('c22a', 'and 3')], 'c22b': [('n26', None)],
+ 'c23a': [('n27', None), ('c23a', 'made a')], 'd13a': [('d13a', None), ('n28', 'people who')],
+ 'c23b': [('n29', None), ('n30', 'the job'), ('c23b', 'and his')], 'd15a': [('d15a', None), ('n31', 'and years')],
+ 'c27a': [('n32', None), ('d16a', 'he shaped')], 'd16a': [('c27a', None), ('n33', 'and the habit')],
+ 'd17a': [('d17a', None), ('n34', 'he still')], 'c29a': [('c29a', None), ('n35', 'in the united')],
+ 'c32a': [('c32a', None), ('n36', 'it freed'), ('n37', 'stopped an'), ('n38', 'and was')],
+}
+def find(phrase, a, b):
+    q = phrase.split()
+    for i in range(len(W) - len(q) + 1):
+        if a - .5 <= W[i][1] <= b + .5 and all(W[i + k][0] == q[k] for k in range(len(q))): return W[i][1] - .12
+    raise SystemExit(f'anchor not found: {phrase} {a:.1f}-{b:.1f}')
+old = T['shots']; shots = []; seen = set()
+for s in old:
+    seq = SPLIT.get(s['img'], [(s['img'], None)]) if s['img'] not in seen else [(s['img'], None)]; seen.add(s['img'])
+    t0 = s['t0']
+    if seq[0][1]:
+        t0 = find(seq[0][1], s['t0'] - 3, s['t1']); shots[-1]['t1'] = round(t0, 3)
+    ts = [t0] + [find(p, s['t0'], s['t1']) for _, p in seq[1:]] + [s['t1']]
+    for k, (img, _) in enumerate(seq): shots.append({'img': img, 't0': round(ts[k], 3), 't1': round(ts[k + 1], 3), 'src': s['img']})
+# captions follow their picture
+for tx in T['texts']:
+    src = next((s for s in old if s['t0'] - .3 <= tx['t0'] < s['t1']), None)
+    if not src or tx['text'].isupper(): continue
+    seg = next((s for s in shots if s['img'] == src['img'] and abs(s['t0'] - src['t0']) < 30), None)
+    if seg is None: tx['t1'] = tx['t0']; continue      # picture no longer used -> drop caption
+    d = min(tx['t1'] - tx['t0'], seg['t1'] - seg['t0'] - .35)
+    tx['t0'] = round(seg['t0'] + .2, 3); tx['t1'] = round(tx['t0'] + d, 3)
+T['texts'] = [t for t in T['texts'] if t['t1'] > t['t0']]
+# gentle camera like polio: alternate push / pull / drift
+MOV = [((.5, .5, 1.0), (.5, .5, 1.07)), ((.5, .5, 1.07), (.5, .5, 1.0)), ((.47, .5, 1.06), (.53, .5, 1.06)), ((.53, .5, 1.06), (.47, .5, 1.06))]
+for i, s in enumerate(shots): a, b = MOV[i % 4]; s['from'], s['to'] = list(a), list(b); del s['src']
+ATMO = {
+ 'snow': 'c01a c01b c02b n01 n02 n03 c05a c17b c17c c22a n26 n27 n30 c26a c30a c31a c04a c13a c22b c23b n25'.split(),
+ 'sun': 'c02a n08 n11 c14a c17a n17 n16 c20a n22 n23 c20b n33 n34 n35 n36 n37 n38 c25a c12c n31 n24 n28 n29 n04 c03a n13 n12 n19 n20'.split(),
+ 'embers': 'c01b c04a c09a c14b c17b c10a c20d'.split(), 'rain': ['c14b'],
+ 'dust': 'c02a c17a n17 c07a c08a c15a n13 n16 c11a c16a c21a'.split(), 'fog': 'n09 c13a c30a c31a n15 c32a'.split(),
+}
+for s in shots: s['fx'] = [k for k, v in ATMO.items() if s['img'] in v]
+VILLAIN_LINES = {l.split('|')[0] for l in open('tools/plague/ep11_lines.txt') if l.split('|')[1] == 'TYPHUS'}
+lice = []
+for v in T['vo']:
+    if v['file'].split('/')[-1][:-4] in VILLAIN_LINES: lice.append({'t0': v['t'] + .3, 't1': v['t'] + 4.3, 'n': 3, 'seed': len(lice) + 7, 'size': 74})
+for s in shots:
+    if s['img'] in ('c07a', 'c07b', 'c08b', 'n01', 'n07', 'n22'): lice.append({'t0': s['t0'] + .2, 't1': s['t1'], 'n': 2, 'seed': int(s['t0']) + 3, 'size': 66})
+T['shots'] = shots; T['lice'] = lice; T['louse_png'] = 'assets/plague/ep11/louse.png'
+T['sfx'] += [{'kind': 'scurry', 't': round(l['t0'], 3), 'args': {'d': 2.0}, 'gain': .45} for l in lice]
+for tx in T['texts']: tx['pop'] = True
+json.dump(T, open('tools/plague/ep11_timeline_v2.json', 'w'), indent=1)
+L = sorted(s['t1'] - s['t0'] for s in shots)
+print('shots', len(shots), 'min', round(L[0], 2), 'avg', round(sum(L) / len(L), 2), 'max', round(L[-1], 2))
+print('long:', [(s['img'], round(s['t1'] - s['t0'], 1)) for s in shots if s['t1'] - s['t0'] > 5])
+print('dupes in a row:', [shots[i]['img'] for i in range(1, len(shots)) if shots[i]['img'] == shots[i - 1]['img']])

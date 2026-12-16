@@ -189,7 +189,7 @@ _louse = None
 def louse_sprite():
     global _louse
     if _louse is None:
-        im = cv2.imread(os.path.join(ROOT, spec['louse_png']), cv2.IMREAD_UNCHANGED); _louse = im
+        im = cv2.imread(os.path.join(ROOT, spec['louse_png']), cv2.IMREAD_UNCHANGED); im[..., :3] = (im[..., :3] * .62).astype(np.uint8); _louse = im
     return _louse
 def lice_layer(img, t):
     for g in spec.get('lice', []):
@@ -220,11 +220,71 @@ def lice_layer(img, t):
             img[ya:yb, xa:xb] = (img[ya:yb, xa:xb] * (1 - a) + P[..., :3] * a).astype(np.uint8)
     return img
 
+# ---------------- atmosphere overlays ----------------
+_P = {}
+def _parts(kind, n, seed):
+    if kind not in _P:
+        r = np.random.default_rng(seed); _P[kind] = r.random((n, 6)).astype(np.float32)
+    return _P[kind]
+_fog = None
+def atmo(img, fx, t, dt):
+    if not fx: return img
+    f = img.astype(np.float32)
+    fade = min(1, dt / .4)
+    for kind in fx:
+        if kind == 'snow':
+            P = _parts('snow', 320, 3); L = np.zeros((H, W), np.float32)
+            for x0, y0, sp, sz, ph, dr in P:
+                z = .4 + sz                                  # depth: bigger = nearer = faster
+                y = (y0 * (H + 40) + t * (40 + 110 * z)) % (H + 40) - 20
+                x = (x0 * (W + 80) + t * 25 * z + 18 * z * math.sin(t * (.6 + dr) + ph * 6)) % (W + 80) - 40
+                cv2.circle(L, (int(x), int(y)), max(2, int(1.5 + 4.5 * z)), 0.95, -1, cv2.LINE_AA)
+            L = cv2.GaussianBlur(L, (0, 0), 1.1)[..., None] * fade
+            f = f * (1 - L * .85) + 250 * L * .85
+        elif kind == 'rain':
+            P = _parts('rain', 260, 5); L = np.zeros((H, W), np.float32)
+            for x0, y0, sp, sz, ph, dr in P:
+                y = (y0 * (H + 100) + t * (900 + 500 * sp)) % (H + 100) - 50; x = (x0 * (W + 200) - (y * .25)) % (W + 200) - 100
+                cv2.line(L, (int(x), int(y)), (int(x + 9), int(y - 36)), float(.5 + .4 * sz), 1, cv2.LINE_AA)
+            L = cv2.GaussianBlur(L, (0, 0), .7)[..., None] * fade; f = f * (1 - L * .5) + 225 * L * .5
+        elif kind == 'embers':
+            P = _parts('embers', 110, 9); L = np.zeros((H, W), np.float32)
+            for x0, y0, sp, sz, ph, dr in P:
+                life = (t * (.25 + .3 * sp) + ph) % 1.0
+                y = H * (1.02 - life * (.7 + .3 * dr)); x = x0 * W + 40 * math.sin(t * 2 + ph * 9) + 60 * life * (dr - .5)
+                a = math.sin(math.pi * life) * (.6 + .4 * math.sin(t * 13 + ph * 20))
+                cv2.circle(L, (int(x), int(y)), max(2, int(2 + 3.5 * sz)), float(max(a, 0)), -1, cv2.LINE_AA)
+            L = cv2.GaussianBlur(L, (0, 0), 1.6)[..., None] * fade
+            f = f + L * np.array([60, 170, 255], np.float32) * 2.2
+        elif kind == 'dust':
+            P = _parts('dust', 120, 13); L = np.zeros((H, W), np.float32)
+            for x0, y0, sp, sz, ph, dr in P:
+                x = (x0 * W + t * (8 + 14 * sp) + 30 * math.sin(t * .4 + ph * 7)) % W; y = (y0 * H + 25 * math.sin(t * .3 + dr * 7) - t * 4) % H
+                a = .35 + .35 * math.sin(t * 1.3 + ph * 11)
+                cv2.circle(L, (int(x), int(y)), max(1, int(1 + 2 * sz)), float(a), -1, cv2.LINE_AA)
+            L = cv2.GaussianBlur(L, (0, 0), 1.3)[..., None] * fade; f = f + L * np.array([150, 205, 240], np.float32) * .9
+        elif kind == 'sun':
+            yy, xx = np.mgrid[0:H // 4, 0:W // 4].astype(np.float32) * 4
+            ang = math.radians(28 + 3 * math.sin(t * .25)); u = xx * math.cos(ang) + yy * math.sin(ang)
+            beams = (np.sin(u / 55 + t * .35) * .5 + .5) ** 6 + .6 * (np.sin(u / 23 - t * .2 + 1) * .5 + .5) ** 8
+            fall = np.clip(1 - (xx / W * .7 + yy / H * .9), 0, 1) ** 1.5
+            L = cv2.resize(beams * fall, (W, H))[..., None] * fade * (.85 + .15 * math.sin(t * .8))
+            f = f + L * np.array([150, 215, 255], np.float32) * .75
+        elif kind == 'fog':
+            global _fog
+            if _fog is None:
+                r = np.random.default_rng(21); n = r.random((60, 200)).astype(np.float32)
+                _fog = cv2.GaussianBlur(cv2.resize(n, (W * 2, H)), (0, 0), 40); _fog = (_fog - _fog.min()) / (_fog.max() - _fog.min())
+            off = int(t * 35) % W; L = _fog[:, off:off + W][..., None] * .55 * fade
+            f = f * (1 - L) + 235 * L
+    return np.clip(f, 0, 255).astype(np.uint8)
+
 def compose(t):
     shots = spec['shots']; texts = spec.get('texts', [])
     sh = next((s for s in shots if s['t0'] <= t < s['t1']), shots[-1])
     img = render_shot(sh, t)
     if sh.get('ov'): img = apply_ov(img, sh, t)
+    img = atmo(img, sh.get('fx'), t, t - sh['t0'])
     img = lice_layer(img, t)
     fo = sh.get('fade_out')
     if fo and t > sh['t1'] - fo: img = (img * max(0, (sh['t1'] - t) / fo)).astype(np.uint8)
