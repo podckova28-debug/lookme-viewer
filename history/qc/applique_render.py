@@ -229,7 +229,7 @@ def effect_plan():
         e = rng.choice(choices); last = e
         plan[i] = dict(effect=e, notes=opener or (i % 3 == 1), sdir=rng.choice([-1, 1]))
     return plan
-PLAN = effect_plan(); ACT = {}; CAM = {}
+PLAN = effect_plan(); ACT = {}; CAM = {}; SPOS = {}
 for fi in range(nf):
     t = T0 + fi / FPS
     while seg + 1 < len(cuts) and cuts[seg + 1][0] <= t: seg += 1
@@ -272,11 +272,6 @@ for fi in range(nf):
         for tx, rot_t in ((sc0["x"] + 30, -28), (sc0["x"] + sc0["img"].width - 150, 26)):
             frame.alpha_composite(TAPE.rotate(rot_t, expand=True, resample=Image.BICUBIC), (int(tx), int(sc0["y"] - 18)))
     for pc in note_pcs: place(frame, pc, lt, t, enter)
-    if k in STAMPS and lt > 0.55:
-        u = ease((lt - 0.55) / 0.18); s = stamp(STAMPS[k]); sc = 1.3 - 0.3 * u
-        s2 = s.resize((int(s.width * sc), int(s.height * sc)), Image.BICUBIC); s2.putalpha(s2.split()[3].point(lambda v: int(v * 0.92 * u)))
-        frame.alpha_composite(s2, (int(W * 0.73 - s2.width / 2), int(H * 0.66 - s2.height / 2)))
-        if (k, "st") not in done: done.add((k, "st")); sfx.append((st0 + 0.55, "stamp.mp3", -12))
     # camera: focus = slow push in on the main detail, never so far that the scene's drawing leaves the frame;
     # otherwise gentle Ken Burns. A cut that keeps the same picture continues from where the camera stopped (no jumps).
     x0b, y0b, x1b, y1b = P["bbox"]
@@ -294,6 +289,27 @@ for fi in range(nf):
     if ch >= y1b - y0b: by = min(max(by, y1b + 30 - ch), y0b - 30)
     bx = min(max(bx, 0), W - cw); by = min(max(by, 0), H - ch)
     frame = frame.convert("RGB").resize((W, H), Image.BICUBIC, box=(bx, by, bx + cw, by + ch))
+    if k in STAMPS and lt > 0.55:
+        u = ease((lt - 0.55) / 0.18); s = stamp(STAMPS[k]); sc = 1.3 - 0.3 * u
+        s2 = s.resize((int(s.width * sc), int(s.height * sc)), Image.BICUBIC); s2.putalpha(s2.split()[3].point(lambda v: int(v * 0.92 * u)))
+        if (k, "pos") not in SPOS:   # put the stamp where it covers the least of the drawing
+            occ = Image.new("L", (W, H), 0)
+            for pc in P["whole"]: occ.paste(pc["img"].split()[3], (int(pc["x"]), int(pc["y"])), pc["img"].split()[3])
+            occ = np.asarray(occ) > 0; best = None
+            for scl in (1.0, 0.8, 0.62):
+                sw_, sh_ = int(s.width * scl), int(s.height * scl)
+                for cx in np.linspace(0.1, 0.9, 17):
+                    for cy in np.linspace(0.1, 0.9, 13):
+                        x0_, y0_ = int(W * cx - sw_ / 2), int(H * cy - sh_ / 2)
+                        if x0_ < 15 or y0_ < 15 or x0_ + sw_ > W - 15 or y0_ + sh_ > H - 15: continue
+                        c_ = occ[y0_:y0_ + sh_, x0_:x0_ + sw_].mean() + 0.04 * abs(cx - 0.7) + 0.03 * abs(cy - 0.6) + 0.02 * (1 - scl)
+                        if best is None or c_ < best[0]: best = (c_, cx, cy, scl)
+                if best and best[0] < 0.08: break
+            SPOS[(k, "pos")] = best[1:] if best else (0.73, 0.66, 1.0)
+        scx, scy, scl = SPOS[(k, "pos")]
+        s2 = s2.resize((max(1, int(s2.width * scl)), max(1, int(s2.height * scl))), Image.BICUBIC)
+        frame.paste(s2, (int(W * scx - s2.width / 2), int(H * scy - s2.height / 2)), s2)   # drawn on screen, after the camera, so it is never cropped
+        if (k, "st") not in done: done.add((k, "st")); sfx.append((st0 + 0.55, "stamp.mp3", -12))
     enc.stdin.write(frame.tobytes())
     if fi % 300 == 0: print("frame", fi, "/", nf, flush=True)
 enc.stdin.close(); enc.wait()

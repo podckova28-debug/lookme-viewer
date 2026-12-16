@@ -215,9 +215,10 @@ if __name__ == "__main__":
         a, b = int(sys.argv[1]), int(sys.argv[2])
         print(json.dumps([request(i) for i in range(a, b + 1) if i not in REUSE]))
 # punchline rubber stamps (house style): frame -> text
-STAMPS = {4: "LEGEND", 31: "ZZZ...", 39: "NOPE", 65: "FIRED", 80: "HIT!", 94: "ALIVE", 104: "ONE DEVICE"}   # only where they don't repeat a note (user, 16.12: bring LEGEND back)
+STAMPS = {4: "LEGEND", 31: "ZZZ...", 39: "NOPE", 65: "FIRED", 80: "HIT!"}   # only where they don't repeat a note (user, 16.12: bring LEGEND back)
 DROP_NOTES = {9: "all", 10: "all", 16: "all", 28: "all", 42: "all", 71: "all", 96: "all", 97: "all", 101: "all", 112: "all",
-              4: "all", 31: "all", 39: "all", 80: "all", 94: "all", 104: "all"}   # 100: note removed in the image; the second line = replaced by a stamp
+              4: "all", 31: "all", 39: "all", 80: "all"}   # 100: note removed in the image; the second line = replaced by a stamp
 # notes that are always laid: the arrow is drawn into the scene (a bare arrow without its words looks broken), or the note names a person / place / product
 FORCE_NOTES = {2, 3, 22, 25, 35, 40, 47, 59, 66, 73, 74, 82, 88, 91, 102,
-               1, 5, 7, 13, 15, 16, 24, 36, 38, 49, 62, 69, 76, 79, 92, 99, 105}
+               1, 5, 7, 13, 15, 16, 24, 36, 38, 49, 62, 69, 76, 79, 92, 99, 105,
+               11, 12, 81, 87, 94, 109, 111, 112, 122}   # second line: a bare arrow, or part of the drawing (sun, date card, '?', money) is read as a note
