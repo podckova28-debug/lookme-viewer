@@ -1,0 +1,7 @@
+f047 hand on floor has two fingers -> ball hand
+f050 seated man fingered glove hands -> ball hands
+f064 telephone has two handsets -> one handset
+f067 extra empty coat sleeve (third arm look) -> remove
+f072 middle man fingered glove hands -> ball hands
+f044 (borderline) background students look like Bruce clones -> make them different people
+note f069 cinema sign "THE KATO SHOW" (real show title in HK) -> consider plain sign

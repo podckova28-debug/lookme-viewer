@@ -1,0 +1,4 @@
+f107 three framed portraits drawn in manga style (normal faces, finger hands, red-purple bruise) -> redraw as stick figures
+f113 man with glasses has a third ball hand; middle man's hand stick comes from the table -> fix arms
+f111 trophy figurine has fingers -> ball hands
+red-outlined drop on "you" cheek: f080 f086 f087 f112 f113 f114 (also f008-f011) -> light blue sweat drop

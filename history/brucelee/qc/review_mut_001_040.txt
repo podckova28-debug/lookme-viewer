@@ -1,0 +1,8 @@
+f005 father holds baby with fingered glove hands -> ball hands
+f008-f011 stuntman red-outlined drop on cheek reads as blood -> light blue sweat drop (all 4 same)
+f018 father+mother fingered glove hands -> ball hands
+f023 red scrape on knee + red mark on shirt -> remove red
+f026 black eye + red scratches -> remove, sadness via brows
+f035 both gangsters fingered glove hands -> ball hands
+f036 father pointing finger -> ball hand
+f038 (minor) banknote shows $1 while note says $100 -> plain bill without numbers
