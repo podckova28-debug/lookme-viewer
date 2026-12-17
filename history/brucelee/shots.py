@@ -212,6 +212,7 @@ if __name__ == "__main__":
     for p in range(9):
         n = len([l for l in open(f"{vo}/p{p}.txt") if l.strip()]); assert n == len(P[p]), (p, n, len(P[p]))
     print(len(SHOTS), "lines")
+PAPER_COLOR = (222, 184, 96)   # ochre paper, the whole video (user 17.12)
 STAMPS = {}
 DROP_NOTES = {}
 FORCE_NOTES = set()
