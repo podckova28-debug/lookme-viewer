@@ -16,6 +16,8 @@ SMALL = args[3] if len(args) > 3 else ""
 RIGHT = "--right" in sys.argv
 BIGART = "--big" in sys.argv   # one large scene piece; title strip overlaps its edge, taped
 BGS = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--bg=")]
+_PC = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--paper=")]
+if _PC: CREAM = tuple(int(x) for x in _PC[0].split(","))   # per-episode paper colour (Bruce Lee: ochre)
 PROPS = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--props=")]   # image with separate objects on white   # scene frames (white bg) laid behind as tilted paper cut-outs
 
 def paper():
