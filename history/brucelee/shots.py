@@ -214,5 +214,6 @@ if __name__ == "__main__":
     print(len(SHOTS), "lines")
 PAPER_COLOR = (222, 184, 96)   # ochre paper, the whole video (user 17.12)
 STAMPS = {}
-DROP_NOTES = {}
-FORCE_NOTES = set()
+DROP_NOTES = {17: "all"}   # 78: note+arrow erased in the picture (sign already says NOT READY)
+   # 17: card already says BRUCE (user 17.12: note where it's not needed)
+FORCE_NOTES = {15, 73, 109}   # arrow is glued to the scene: without the note it would point at nothing (user 17.12)
