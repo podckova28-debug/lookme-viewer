@@ -63,7 +63,7 @@ P[1] = [
  ("an old black-and-white film strip with a tiny stick-figure baby in each frame" + OBJ.replace("no faces, ", ""), 'first film|the film strip'),
  (f"{KID} grinning in front of a small 1950s cinema poster board showing a stick-figure boy." + H, 'child star|the boy'),
  (f"{KID} on a film set acting tough with fists raised, a film camera on a tripod pointed at him." + H, 'on screen|the boy'),
- (f"{KID} in a narrow Hong Kong alley with fists raised, a scuffed knee and a torn shirt, two other boys running away." + H, 'off screen|the boy'),
+ (f"{KID} in a narrow Hong Kong alley with fists raised, a dusty shirt with a small tear (no wounds, no red marks), two other boys running away." + H, 'off screen|the boy'),
  (f"{KID} squinting hard at a sign he cannot read, hands on hips." + H, 'short sighted|the boy'),
  (f"{MUM} sitting at a kitchen table with her head in one ball hand, the other hand holding a pile of torn school shirts." + H, 'tired|the mother'),
 ]

@@ -201,7 +201,7 @@ P[8] = [
  (f"{YOU} with NO helmet (his ginger hair and freckles visible, helmet on the bench) in a Roman tavern, telling a story with big gestures to three plain stick-figure Roman men in plain tunics at a table with cups." + H, 'you|the soldier'),
  (f"{YOU} with NO helmet (his ginger hair visible) putting one ball hand on his forehead in despair, while the same three plain stick-figure Roman men in plain tunics each hold up one little red heart." + H, 'pretty?|the friends'),
  (f"{CLEO} on a small stage between two wooden signs reading 'GENIUS?' and 'VILLAIN?'." + H, 'comments|the signs'),
- ("a dark stone castle on a rocky hill under a big moon, a bat flying past; nothing else in the picture" + OBJ, 'next time|the castle'),
+ ("(reused: Bruce Lee character reference from history/brucelee/chars/bruce.jpg)", 'next time|Bruce Lee'),
 ]
 REUSE = {}
 SHOTS = [(p, l, d, n) for p in range(9) for l, (d, n) in enumerate(P[p])]
