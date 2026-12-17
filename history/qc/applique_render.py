@@ -24,6 +24,7 @@ PARTS = [p for p, *_ in shots.SHOTS]
 W, H, FPS = 1920, 1080, 30
 FONT = "/home/user/lookme-viewer/history/fonts/BebasNeue-Regular.ttf"
 CREAM = (244, 234, 212); CRIMSON = (178, 24, 30)
+CREAM = tuple(getattr(shots, "PAPER_COLOR", CREAM))   # per-episode paper colour (one for the whole video)
 tl = json.load(open(f"{WORK}/timeline.json")); cuts, TOTAL = tl["cuts"], tl["total"]
 T1 = min(T1 or TOTAL, TOTAL)
 V2 = os.environ.get("MODE", "v2") != "v1"
