@@ -216,4 +216,5 @@ PAPER_COLOR = (222, 184, 96)   # ochre paper, the whole video (user 17.12)
 STAMPS = {}
 DROP_NOTES = {17: "all"}   # 78: note+arrow erased in the picture (sign already says NOT READY)
    # 17: card already says BRUCE (user 17.12: note where it's not needed)
-FORCE_NOTES = {15, 73, 109, 12, 106}   # arrow is glued to the scene: without the note it would point at nothing (user 17.12)
+FORCE_NOTES = {15, 73, 109, 12, 106,   # arrow glued to the scene: without the note it points at nothing
+               25, 27, 28, 34, 54, 66, 67, 72, 85}   # user 17.12: every character is labelled the first time they appear (mother, teacher, Yip Man, police, challenger, Kato, Green Hornet, famous students, Chuck Norris)
