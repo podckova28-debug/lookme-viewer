@@ -215,7 +215,7 @@ def request(i):
     q = {"model": "gpt_image_2_6", "aspect_ratio": "16:9", "use_unlim": False, "use_case": "illustration", "prompt": pr}
     q["medias"] = m
     return {"index": i, "params": q}
-PAPER_COLOR = None   # chosen by the user after the pilot (red is allowed: user 18.12)
+PAPER_COLOR = (196, 104, 74)   # terracotta paper, the whole video (user 18.12)
 STAMPS = {}
 DROP_NOTES = {}
 FORCE_NOTES = set()  # fill after notes_audit: first appearances (Lenin 1, you 8, father 15, mother 16, Kerensky 19, brother 23, Krupskaya 44, Kerensky 1917 75, Stalin 104) + glued arrows
