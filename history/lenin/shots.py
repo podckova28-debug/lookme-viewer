@@ -219,7 +219,8 @@ def request(i):
 PAPER_COLOR = (196, 104, 74)   # terracotta paper, the whole video (user 18.12)
 STAMPS = {}
 DROP_NOTES = {}
-FORCE_NOTES = set()  # fill after notes_audit: first appearances (Lenin 1, you 8, father 15, mother 16, Kerensky 19, brother 23, Krupskaya 44, Kerensky 1917 75, Stalin 104) + glued arrows
+FORCE_NOTES = {1, 8, 15, 16, 19, 23, 47, 84, 101,   # first appearances: Lenin, you, father, mother, Kerensky's father, brother, Krupskaya, Kerensky, Stalin
+               10, 25, 31, 36, 37, 40, 45, 54, 60, 66, 75, 79, 93, 94, 100, 102, 103, 105, 108, 112}   # arrows glued to the scene (notes_audit 18.12)
 if __name__ == "__main__":
     vo = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vo")
     for p in range(9):

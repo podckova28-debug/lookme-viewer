@@ -5,3 +5,6 @@ f055 extra people incl. Joan of Arc copied from style ref - regenerate as object
 f067 German general drawn realistic (fingers, real face) - should be a stick figure
 f099 arrow "strokes" points at tree -> free redraw/drop note
 f093 x-ray skull (mild; watch)
+f099: note hidden cleanly in audit - no fix needed
+notes_audit 18.12: 20 glued arrows -> FORCE_NOTES; 68 of 115 notes shown
+PAID (pending yes): f023 arrow->brother, f052/f055 objects only, f067 general as stick figure, optional f033 middle examiner
