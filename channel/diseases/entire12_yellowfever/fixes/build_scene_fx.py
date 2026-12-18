@@ -403,36 +403,98 @@ _bub = {}
 def bubble_layer(img, t):
     for b in spec.get('bubbles', []):
         if not (b['t0'] <= t < b['t1']): continue
-        shown = [w for w, wt in b['words'] if wt <= t]
-        if not shown: continue
-        key = (id(b), len(shown))
+        shown = [w for w, wt in b['words']]
+        if b['words'][0][1] > t: continue
+        key = id(b)
         if key not in _bub:
-            f = ImageFont.truetype(LFONT, 64); words = [w for w, _ in b['words']]
+            f = ImageFont.truetype(FONT_RM, 58); words = [w for w, _ in b['words']]
             lines, cur = [], ''
-            for w in words:                      # layout from the full line so the bubble never resizes
-                if len(cur) + len(w) > 20 and cur: lines.append(cur); cur = w
+            for w in words:
+                if len(cur) + len(w) > 22 and cur: lines.append(cur); cur = w
                 else: cur = (cur + ' ' + w).strip()
             lines.append(cur)
             d0 = ImageDraw.Draw(Image.new('L', (8, 8)))
-            tw = max(d0.textlength(l, font=f) for l in lines); th = 74 * len(lines)
-            bw, bh = int(tw + 90), int(th + 70)
-            L = Image.new('RGBA', (bw + 60, bh + 110), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
-            tx = b.get('tail', 'l')
-            tail = [(60, bh - 20), (110, bh - 10), (30 if tx == 'l' else bw - 10, bh + 90)] if tx == 'l' else [(bw - 70, bh - 20), (bw - 20, bh - 10), (bw + 40, bh + 90)]
-            d.polygon(tail, fill=(250, 244, 226, 255), outline=(30, 24, 18, 255))
-            d.rounded_rectangle((8, 8, bw, bh), radius=46, fill=(250, 244, 226, 255), outline=(30, 24, 18, 255), width=5)
-            d.polygon([(p[0] + (3 if tx == 'l' else -3), p[1] - 6) for p in tail[:2]] + [((tail[0][0] + tail[1][0]) // 2, tail[0][1] - 14)], fill=(250, 244, 226, 255))
-            n = 0; y = 8 + 35
+            tw = max(d0.textlength(l, font=f) for l in lines); th = 66 * len(lines)
+            rx, ry = tw / 2 / .74 + 30, th / 2 / .70 + 26           # ellipse that holds the text block
+            pad = 70; Wd, Hd = int(2 * rx + 2 * pad), int(2 * ry + 2 * pad + 90)
+            SS = 2; L = Image.new('RGBA', (Wd * SS, Hd * SS), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+            cx, cy = Wd / 2, pad + ry; r = np.random.default_rng(len(words) * 7 + len(lines))
+            tx = b.get('tail', 'l'); sgn = -1 if tx == 'l' else 1
+            def wob(n, amp):
+                ph = r.uniform(0, 6, 3); k = np.arange(n) / n * 2 * np.pi
+                return amp * (np.sin(3 * k + ph[0]) * .5 + np.sin(5 * k + ph[1]) * .3 + np.sin(9 * k + ph[2]) * .2)
+            n = 220; k = np.arange(n) / n * 2 * np.pi; wv = wob(n, 5)
+            pts = [((cx + (rx + wv[i]) * math.cos(k[i])) * SS, (cy + (ry + wv[i]) * math.sin(k[i])) * SS) for i in range(n)]
+            # tail: a curved spike from the lower side toward the speaker
+            base_a = math.pi / 2 - sgn * .55
+            bx, by = cx + rx * math.cos(base_a), cy + ry * math.sin(base_a)
+            tip = (cx + sgn * (rx * .55), cy + ry + 85)
+            tailp = [((bx - 26 * sgn) * SS, (by - 6) * SS), (tip[0] * SS, tip[1] * SS), ((bx + 22 * sgn) * SS, (by - 2) * SS)]
+            paper = (238, 226, 196, 255); ink = (52, 36, 22, 255)
+            d.polygon(pts, fill=paper)
+            # hatching shadow along the lower inner rim (engraving look)
+            for j in range(60):
+                aa = math.pi * (.15 + .7 * j / 59); x1 = cx + (rx - 4) * math.cos(aa); y1 = cy + (ry - 4) * math.sin(aa)
+                x2 = cx + (rx - 22) * math.cos(aa) - 6; y2 = cy + (ry - 22) * math.sin(aa) - 6
+                d.line((x1 * SS, y1 * SS, x2 * SS, y2 * SS), fill=(120, 96, 66, 120), width=SS)
+            # double, slightly uneven ink outline
+            for off, wdt in ((0, 4), (3, 1)):
+                wv2 = wob(n, 5 + off * .3)
+                pp = [((cx + (rx + off + wv2[i]) * math.cos(k[i])) * SS, (cy + (ry + off + wv2[i]) * math.sin(k[i])) * SS) for i in range(n)]
+                gap = []
+                seg = [pp[i] for i in range(n) if i not in gap]
+                start = (max(gap) + 1) % n if gap else 0
+                seg = [pp[(start + i) % n] for i in range(n) if (start + i) % n not in gap]
+                d.line(seg, fill=ink, width=wdt * SS, joint='curve')
+            # text
+            TL = Image.new('RGBA', (Wd * SS, Hd * SS), (0, 0, 0, 0)); dt_ = ImageDraw.Draw(TL); boxes = []
+            y = cy - th / 2
             for l in lines:
-                ws = l.split(); x = 8 + (bw - 8 - d0.textlength(l, font=f)) / 2
+                ws = l.split(); x = cx - d0.textlength(l, font=f) / 2
                 for w in ws:
-                    if n < len(shown): d.text((x, y), w, font=f, fill=(40, 26, 16, 255))
-                    x += d0.textlength(w + ' ', font=f); n += 1
-                y += 74
-            _bub[key] = cv2.cvtColor(np.array(L), cv2.COLOR_RGBA2BGRA)
-        S_ = _bub[key]; u = min(1, (t - b['t0']) / .25); sc = .75 + .25 * ease(u)
-        S_ = cv2.resize(S_, None, fx=sc * .8, fy=sc * .8, interpolation=cv2.INTER_AREA); hh, ww = S_.shape[:2]
-        x0, y0 = int(b['x'] * W - ww / 2), int(b['y'] * H - hh / 2)
+                    dt_.text((x * SS, y * SS), w, font=ImageFont.truetype(FONT_RM, 58 * SS), fill=ink)
+                    wl = d0.textlength(w, font=f); boxes.append((x - 2, x + wl + 4, y - 6, y + 70)); x += d0.textlength(w + ' ', font=f)
+                y += 66
+            TL = TL.resize((Wd, Hd), Image.LANCZOS)
+            L = L.resize((Wd, Hd), Image.LANCZOS).filter(ImageFilter.GaussianBlur(.4))
+            # paper grain
+            A = np.array(L).astype(np.float32); g = np.random.default_rng(3).normal(0, 6, A.shape[:2])
+            A[..., :3] = np.clip(A[..., :3] + g[..., None], 0, 255)
+            _bub[key] = (cv2.cvtColor(A.astype(np.uint8), cv2.COLOR_RGBA2BGRA), (cx, cy, rx, ry), cv2.cvtColor(np.array(TL), cv2.COLOR_RGBA2BGRA), boxes)
+        S0, (bcx, bcy, brx, bry), TX, boxes = _bub[key]; u = min(1, (t - b['t0']) / .25)
+        # pen write-on: each word is revealed left->right while it is being spoken
+        ws_ = b['words']; M = np.zeros(TX.shape[:2], np.float32)
+        for i, (w, wt) in enumerate(ws_):
+            if wt > t or i >= len(boxes): break
+            nxt = ws_[i + 1][1] if i + 1 < len(ws_) else wt + .45
+            p_ = min(1, (t - wt) / max(.12, min(nxt - wt, .5)))
+            x0b, x1b, y0b, y1b = boxes[i]; xe = x0b + (x1b - x0b) * p_
+            M[int(y0b):int(y1b), int(x0b):int(xe)] = 1
+            if xe < x1b: M[int(y0b):int(y1b), int(xe):int(xe) + 8] = np.linspace(1, 0, max(1, min(8, TX.shape[1] - int(xe))))[None, :M[int(y0b):int(y1b), int(xe):int(xe) + 8].shape[1]]
+        ta = TX[..., 3:4].astype(np.float32) / 255 * M[..., None]
+        S_ = S0.copy(); S_[..., :3] = (S0[..., :3] * (1 - ta) + TX[..., :3] * ta).astype(np.uint8)
+        lastw = max(wt for w, wt in b['words'] if wt <= t)
+        bump = .045 * math.exp(-(t - lastw) / .12)                 # little pop on every new word
+        sc = (.75 + .25 * ease(u)) * (1 + bump + .012 * math.sin(t * 5.5)) * .72
+        S_ = cv2.resize(S_, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA); hh, ww = S_.shape[:2]
+        fy = 7 * math.sin(t * 2.3 + b['x'] * 9); fx = 4 * math.sin(t * 1.7 + 1)
+        ox, oy = b['x'] * W + fx, b['y'] * H + fy                    # bubble centre on screen
+        x0, y0 = int(ox - bcx * sc), int(oy - bcy * sc)
+        # tail: drawn live, from the bubble rim toward the speaker's mouth, gently wiggling
+        mx, my, _ = to_screen(*b['mouth'])
+        cx_, cy_ = x0 + bcx * sc, y0 + bcy * sc; dx, dy = mx - cx_, my - cy_; dl = math.hypot(dx, dy) + 1e-6; ux, uy = dx / dl, dy / dl
+        ang = math.atan2(uy * brx, ux * bry); ex, ey = cx_ + brx * sc * math.cos(ang), cy_ + bry * sc * math.sin(ang)
+        reach = max(20, min(dl - math.hypot(ex - cx_, ey - cy_) - 45, 140)) * (.4 + .6 * ease(min(1, (t - b['t0']) / .35)))
+        wig = 6 * math.sin(t * 7)
+        tip = (ex + ux * reach - uy * wig, ey + uy * reach + ux * wig); nx, ny = -uy, ux
+        base1 = (ex - ux * 14 + nx * 26, ey - uy * 14 + ny * 26); base2 = (ex - ux * 14 - nx * 18, ey - uy * 14 - ny * 18)
+        mid1 = ((base1[0] + tip[0]) / 2 + nx * 8, (base1[1] + tip[1]) / 2 + ny * 8)
+        poly = np.array([base1, mid1, tip, base2], np.float32)
+        a_t = min(1, u * 2)
+        if a_t > 0:
+            ov = img.copy(); cv2.fillPoly(ov, [np.int32(poly * 4)], (196, 226, 238), cv2.LINE_AA, shift=2)
+            cv2.polylines(ov, [np.int32(np.array([base1, mid1, tip, base2]) * 4)], False, (22, 36, 52), 3, cv2.LINE_AA, shift=2)
+            img[:] = (img * (1 - a_t) + ov * a_t).astype(np.uint8)
         xa, ya, xb, yb = max(x0, 0), max(y0, 0), min(x0 + ww, W), min(y0 + hh, H)
         P = S_[ya - y0:yb - y0, xa - x0:xb - x0]; a = P[..., 3:4].astype(np.float32) / 255 * min(1, u * 2)
         img[ya:yb, xa:xb] = (img[ya:yb, xa:xb] * (1 - a) + P[..., :3] * a).astype(np.uint8)

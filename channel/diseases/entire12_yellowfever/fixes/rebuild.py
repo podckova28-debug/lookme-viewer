@@ -142,8 +142,9 @@ T['shots'] = shots; T['lice'] = bugs; T['louse_png'] = 'assets/plague/ep12/mosqu
 T['sfx'] = [e for e in T['sfx'] if e['kind'] in ('drone', 'wind', 'boom')]
 T['sfx'] += [{'kind': 'buzz', 't': round(b['t0'], 3), 'args': {'d': round(min(3.0, b['t1'] - b['t0']), 2)}, 'gain': .5} for b in bugs]
 # ---- villain lines: speech bubble + slow push-in on him ----
-BUB = {'c04a': (.72, .22, 'l'), 'c09a': (.3, .2, 'r'), 'c13a': (.72, .13, 'l'), 'c15a': (.75, .2, 'l'), 'c18a': (.75, .2, 'l'),
- 'c21a': (.74, .16, 'l'), 'c26a': (.76, .2, 'l'), 'c29a': (.74, .2, 'l'), 'c33a': (.7, .15, 'l'), 'c36a': (.72, .17, 'l')}
+BUB = {'c04a': (.74, .2, (.48, .31)), 'c09a': (.27, .2, (.52, .16)), 'c13a': (.76, .14, (.5, .21)), 'c15a': (.76, .2, (.42, .22)),
+ 'c18a': (.75, .2, (.36, .36)), 'c21a': (.78, .15, (.58, .3)), 'c26a': (.77, .2, (.48, .13)), 'c29a': (.76, .2, (.46, .17)),
+ 'c33a': (.74, .15, (.45, .22)), 'c36a': (.3, .17, (.64, .19))}
 VILL = {l.split('|')[0] for l in open('tools/plague/ep12_lines.txt') if l.split('|')[1] == 'YELLOWJACK'}
 bubbles = []
 for v in T['vo']:
@@ -163,8 +164,8 @@ for v in T['vo']:
         if k2 < len(orig) and norm(orig[k2]) == w: out.append((orig[k2], tw)); j = k2 + 1
         elif k2 + 1 < len(orig): out.append((orig[k2] + ' ' + orig[k2 + 1], tw)); j = k2 + 2
         else: out.append((w, tw))
-    x, y, tail = BUB[s['img']]
-    bubbles.append({'t0': round(out[0][1] - .05, 3), 't1': round(s['t1'] - .1, 3), 'words': out, 'x': x, 'y': y, 'tail': tail})
+    x, y, mouth = BUB[s['img']]
+    bubbles.append({'t0': round(out[0][1] - .05, 3), 't1': round(s['t1'] - .1, 3), 'words': out, 'x': x, 'y': y, 'mouth': list(mouth)})
     s['from'], s['to'] = [.5, .5, 1.0], [.45 if x > .5 else .55, .45, 1.09]
 T['bubbles'] = bubbles
 json.dump(T, open('tools/plague/ep12_timeline_v2.json', 'w'), indent=1)
