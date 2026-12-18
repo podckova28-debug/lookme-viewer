@@ -18,6 +18,7 @@ BIGART = "--big" in sys.argv   # one large scene piece; title strip overlaps its
 BGS = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--bg=")]
 _PC = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--paper=")]
 if _PC: CREAM = tuple(int(x) for x in _PC[0].split(","))   # per-episode paper colour (Bruce Lee: ochre)
+TOP = ([a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--top=")] or [""])[0]   # optional third line (e.g. dates) on a dark strip above the title
 PROPS = [a.split("=",1)[1] for a in sys.argv[1:] if a.startswith("--props=")]   # image with separate objects on white   # scene frames (white bg) laid behind as tilted paper cut-outs
 
 def paper():
@@ -158,5 +159,8 @@ if SMALL:
         if sm.width <= zw * 0.95 or sm_size < 40: break
         sm_size -= 4
     put(base, sm, zone_l + (zw - sm.width) // 2 + 14, cy + big.height // 2 - 6, rot=2.5)
+if TOP:
+    tp = strip(TOP, 84, (255, 255, 255), (34, 30, 28), 23, pad=(20, 4))
+    put(base, tp, zone_l + (zw - tp.width) // 2 - 10, by - tp.height + 18, rot=-1.5)
 base.convert("RGB").save(OUT, quality=93)
 print("THUMB", OUT)
