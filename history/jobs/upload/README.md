@@ -1,6 +1,6 @@
 # The Entire Life of STEVE JOBS — пакет для загрузки на YouTube (стиль «аппликация»)
 
-- Видео: `The_Entire_Life_of_Steve_Jobs_1080p.mp4` — 1080p, ~6:43, около 95 МБ (1,8 Мбит/с), −15 LUFS. Речь ускорена в 1,12 раза.
+- Видео: `The_Entire_Life_of_Steve_Jobs_1080p.mp4` — 1080p, ~6:42 (пересобрано 18.12: Wozniak, финал-анонс Клеопатры), около 95 МБ (1,8 Мбит/с), −15 LUFS. Речь ускорена в 1,12 раза.
   - Стиль «аппликация»: стикмены вырезаны из бумаги на кремовом фоне. Картинки и подписи впрыгивают и покачиваются, звучит шелест бумаги. Музыка тихая (−28 dB), красных штампов нет.
   - Человечек-«ты» — молодой инженер Apple 1985 года. В финале у него в гараже стоит прозрачный синий компьютер, и он всем рассказывает, что «Apple начиналась здесь».
   - Логотипов и настоящих брендов нет. Смерть показана без натурализма.
@@ -19,13 +19,13 @@ So what did Steve Jobs actually do? This is his whole life: the adopted kid, the
 
 0:00 The legend
 0:40 The adopted kid
-1:27 The blue box
+1:26 The blue box
 2:15 Two Steves and a computer
 2:56 Xerox PARC and the Mac
-3:47 NeXT and Pixar
+3:46 NeXT and Pixar
 4:29 The comeback
-5:19 A thousand songs in your pocket
-5:49 The last chapter
+5:18 A thousand songs in your pocket
+5:48 The last chapter
 
 Sources: Walter Isaacson, Steve Jobs (2011); Steve Wozniak, iWoz (2006); Brent Schlender & Rick Tetzeli, Becoming Steve Jobs (2015); Mona Simpson, eulogy for her brother (New York Times, 30 Oct 2011); Michael Hiltzik, Dealers of Lightning: Xerox PARC (1999).
 Animated with AI-generated illustrations and an AI voice. Not affiliated with Apple Inc.
