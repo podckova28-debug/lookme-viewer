@@ -117,6 +117,7 @@ ink = nd.binary_closing(rgb.min(2) < 236, iterations=4)
 lab, n = nd.label(nd.binary_dilation(ink, iterations=3))
 areas = nd.sum(np.ones_like(lab), lab, range(1, n + 1))
 keep = [i + 1 for i, a in enumerate(areas) if a > 0.004 * ink.size]
+if "--main" in sys.argv: keep = [int(np.argmax(areas)) + 1]   # only the scene itself, handwritten notes left off
 mask = nd.binary_fill_holes(np.isin(lab, keep))
 card = cut(rgb, mask, 5, border=14)
 s = min(W * (0.72 if BIGART else 0.60) / card.width, H * (1.0 if BIGART else 0.98) / card.height)

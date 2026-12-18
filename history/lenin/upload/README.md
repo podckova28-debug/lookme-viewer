@@ -1,0 +1,47 @@
+# The Entire Life of LENIN: пакет для загрузки на YouTube (стиль «аппликация», как Джобс, Клеопатра и Брюс Ли)
+
+- Видео: `The_Entire_Life_of_Lenin_1080p.mp4`: 1080p, ~6:37, 1,8 Мбит/с, −15 LUFS.
+  - Стиль «аппликация» v2: сборка из кусков, наезд, подписи-стрелки (не на каждом кадре). Фон — терракота на весь ролик (выбор пользователя).
+  - Все герои подписаны при первом появлении. Стрелок без подписи нет (проверено notes_audit).
+  - Человечек-«ты» — молодой солдат-часовой у дверей Смольного в октябре 1917, который не пустил Ленина без пропуска. В финале он рассказывает это внукам, и ему никто не верит.
+  - Насилие показано только намёками (коридор тюрьмы, папки «Red Terror», рентген с пулей). Ни крови, ни тел нет.
+- Обложка: `thumbnail_1280x720.jpg` (= `../thumbs/thumb_f069.jpg`), Ленин на броневике с флагом, надписи «LENIN» и «1870–1924». Запасные для A/B: `../thumbs/thumb_f001.jpg` (на трибуне), `../thumbs/thumb_f077.jpg` (в парике проходит мимо часового).
+
+## Название
+The Entire Life of LENIN (He Missed His Own Revolution)
+
+Запасные для A/B: `Lenin: The ENTIRE Life in 7 Minutes` · `The Entire Life of LENIN (A Nobleman's Son)`
+
+## Описание
+```
+Lenin was a born revolutionary, a man of the people, who took over Russia by storming a palace. That's the poster version.
+
+This is his whole life: a nobleman's son on the Volga, a top student, a brother arrested and executed, expulsion from university, prison and Siberia, years abroad under about a hundred and fifty names, the sealed train, the night he could not get into his own headquarters, the October revolution, the civil war, the bullet, the strokes, the letter about Stalin, and the mausoleum.
+
+0:00 The poster story
+0:44 A boy from Simbirsk
+1:28 Kazan and the law
+2:02 Prison and Siberia
+2:38 Years abroad
+3:19 The sealed train
+4:01 October 1917
+4:47 Running Russia
+5:31 The letter about Stalin
+
+Sources: Robert Service, Lenin: A Biography (2000); Victor Sebestyen, Lenin the Dictator (2017); Richard Pipes, The Russian Revolution (1990).
+Animated with AI-generated illustrations and an AI voice.
+
+#history #lenin #biography
+```
+
+## Теги
+lenin, vladimir lenin, lenin biography, lenin life story, russian revolution, october revolution, bolsheviks, 1917, soviet union history, stalin, sealed train, winter palace, red square mausoleum, animated biography, biography, entire life, history explained, funny history
+
+## Настройки
+- Категория: Education. Язык: английский. Аудитория: не для детей.
+- Раскрытие ИИ (Altered or synthetic content): ДА, голос и картинки созданы ИИ.
+- Конечная заставка: подписка + следующий ролик канала (финал анонсирует «the man Lenin warned everyone about», то есть Сталина).
+- Закреплённый комментарий: «So, a hero of the people, or the man who opened the door for Stalin?»
+
+## Деньги (Higgsfield)
+Персонажи 2 + проба 8 + правка волос 1 + кадры 113 + правки 5 = 129 кредитов из 160.
