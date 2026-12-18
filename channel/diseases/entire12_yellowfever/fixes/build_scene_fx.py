@@ -476,9 +476,17 @@ def bubble_layer(img, t):
         lastw = max(wt for w, wt in b['words'] if wt <= t)
         bump = .045 * math.exp(-(t - lastw) / .12)                 # little pop on every new word
         sc = (.75 + .25 * ease(u)) * (1 + bump + .012 * math.sin(t * 5.5)) * .72
+        av = b.get('avoid')
+        if av:                                           # keep clear of the hero: shrink until it fits beside him
+            room = (W - 24 - (av[1] * W + 40)) if b['x'] > .5 else (av[0] * W - 40 - 24)
+            sc = min(sc, room / S0.shape[1])
         S_ = cv2.resize(S_, None, fx=sc, fy=sc, interpolation=cv2.INTER_AREA); hh, ww = S_.shape[:2]
         fy = 7 * math.sin(t * 2.3 + b['x'] * 9); fx = 4 * math.sin(t * 1.7 + 1)
-        ox, oy = b['x'] * W + fx, b['y'] * H + fy                    # bubble centre on screen
+        ox, oy = b['x'] * W + fx, b['y'] * H + fy
+        if av:
+            if b['x'] > .5: ox = min(max(ox, av[1] * W + 40 + ww / 2 + 6), W - 18 - ww / 2)
+            else: ox = max(min(ox, av[0] * W - 40 - ww / 2 - 6), 18 + ww / 2)
+        oy = max(oy, hh / 2 + 10)                    # bubble centre on screen
         x0, y0 = int(ox - bcx * sc), int(oy - bcy * sc)
         # tail: drawn live, from the bubble rim toward the speaker's mouth, gently wiggling
         mx, my, _ = to_screen(*b['mouth'])
