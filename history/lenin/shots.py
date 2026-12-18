@@ -199,7 +199,7 @@ def prompt(i):
     p, l, d, n = SHOTS[i - 1]
     n, _, tgt = n.partition("|"); tgt = tgt or "the thing the note refers to"
     note = (f" Handwritten black-ink marker note '{n}' with exactly ONE simple clean arrow (one smooth stroke, one arrowhead, no underline, no second arrow) placed in open white space "
-            f"at the edge of the picture, well away from the scene; the arrow points at {tgt} and stops just short of it with a clear gap, never touching or overlapping anything." if n else " No handwritten notes.")
+            f"at MID-HEIGHT on the left or right side of the picture, NEVER along the top edge, with a wide empty margin above it, so the whole note is fully visible and never cut off by any edge; the arrow points at {tgt} and stops just short of it with a clear gap, never touching or overlapping anything." if n else " No handwritten notes.")
     if is_people(i):
         note += (" Every person here is a simple white round-headed stick figure with a simple ink face and thin black ink limbs, small round white hands, "
                  "exactly two arms, two hands and two legs, every hand attached to its own arm, dressed as described; draw exactly the stick figures described and no others.")
@@ -210,10 +210,11 @@ def prompt(i):
 def request(i):
     m = [{"role": "image_references", "value": CHAR[r]} for r in refs(i) if r in CHAR]
     pr = prompt(i)
-    m.append({"role": "image_references", "value": JOAN_STYLE})
-    pr += " The last reference image is ONLY a drawing-style example: copy its drawing style and its level of detail, not its people, objects, emblems or scene."
+    if is_people(i):   # 18.12: objects-only frames got people copied from the style image -> no style image there
+        m.append({"role": "image_references", "value": JOAN_STYLE})
+        pr += " The last reference image is ONLY a drawing-style example: copy its drawing style and its level of detail, not its people, objects, emblems or scene."
     q = {"model": "gpt_image_2_6", "aspect_ratio": "16:9", "use_unlim": False, "use_case": "illustration", "prompt": pr}
-    q["medias"] = m
+    if m: q["medias"] = m
     return {"index": i, "params": q}
 PAPER_COLOR = (196, 104, 74)   # terracotta paper, the whole video (user 18.12)
 STAMPS = {}

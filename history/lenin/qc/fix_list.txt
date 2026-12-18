@@ -1,0 +1,7 @@
+f023 arrow 'his brother' points at a gendarme
+f033 middle examiner looks like a second Lenin (red goatee)
+f052 extra people (kings, courtiers) copied from style ref - regenerate as objects only
+f055 extra people incl. Joan of Arc copied from style ref - regenerate as objects only
+f067 German general drawn realistic (fingers, real face) - should be a stick figure
+f099 arrow "strokes" points at tree -> free redraw/drop note
+f093 x-ray skull (mild; watch)
