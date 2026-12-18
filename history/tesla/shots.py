@@ -19,7 +19,7 @@ S = [
  ("c00",0,0,f"a hotel corridor in 1943 with patterned carpet, a maid in a black dress and white apron walking toward a door numbered '3327' with a key in her hand"),
  ("c00",1,0,f"close-up of {MAID} opening the door '3327' slowly, a worried look on her face"),
  ("c00",1,.55,f"{MAID} standing in the doorway of a dim hotel room, frozen, hand on her mouth, looking at a bed out of frame"),
- ("c00",2,0,f"{TO} lying peacefully in a hotel bed in pyjamas under a white blanket, eyes closed, hands folded, New York skyscrapers in winter outside the window, calm, no illness shown"),
+ ("c00",2,0,f"{TO} lying peacefully in a hotel bed in pyjamas under a white blanket, eyes closed, hands folded, heavy curtains half drawn, winter light, calm, no illness shown"),
  ("c00",3,0,"close-up of an unpaid hotel bill on a bedside table next to round wire spectacles and a black bowler hat"),
  ("c00",4,0,"a row of grey pigeons and one white pigeon sitting on a snowy hotel windowsill, looking in through the glass"),
  ("c00",5,0,"two men in long dark overcoats and fedora hats carrying boxes of papers and notebooks out of a hotel room"),
@@ -169,6 +169,56 @@ S = [
  ("c09",11,0,"a modern street at dusk with electric cars charging and city lights, no logos, no text"),
  ("c09",12,0,f"{T} standing in a vast dark laboratory under a giant coil throwing lightning, looking calmly at the viewer"),
 ]
+
+# G3 review fixes (frame -> corrected description)
+FIXES = {
+ 52: f"{T} working on a big dynamo by lamplight at night, sleeves rolled up, oil on his hands, focused, heavy curtains behind",
+ 57: f"close-up of {T}'s face, cold and offended, {ED} laughing behind him, slightly out of focus",
+ 58: f"{T} putting on his hat and walking out of the workshop door without looking back, {ED} watching him from the doorway, an 1884 street with a horse cart and low brick buildings",
+ 60: f"the two businessmen in top hats pointing to the door of a small workshop, {T} standing between them holding an empty pay envelope",
+ 63: f"{T} in a worn coat sitting on the edge of a snowy ditch in a city street at dusk, exhausted, staring at his blistered palms, a pick beside him",
+ 65: f"{T} in a clean suit shaking hands with two investors in top hats and frock coats in an 1887 office, the stocky foreman with a red beard and flat cap smiling behind them, heavy curtains",
+ 70: f"{T} in an elegant tailcoat dining alone in a luxurious gaslit 1888 restaurant, white tablecloth, a waiter bowing, heavy velvet curtains",
+ 74: f"{WH} and {T} standing together beside an alternating current generator, long power lines on wooden poles behind them across open country",
+ 82: f"{WH} shaking hands with a fair official in a top hat while {T} stands smiling beside them, a white neoclassical 1893 exhibition palace behind, horse carriages",
+ 91: "a city street of 1896 at night with low brick buildings and horse carriages, people in 1890s clothes looking up as the street lamps light up one after another",
+ 92: f"{T} and {WH} on a balcony at night looking at an 1896 city of low brick buildings full of little electric lights, satisfied",
+ 94: f"{T} running toward a burning brick building in his coat, his face lit by the flames, firemen and a horse-drawn red fire engine behind",
+ 95: f"{T} standing in the ruins of his laboratory at dawn, ash falling, holding a burnt notebook, brick chimneys behind",
+ 96: f"{WH} at his office desk, worried, a pile of bills and a newspaper with a falling graph, heavy curtains behind",
+ 9: f"{T} standing in his 1890s laboratory full of coils, holding up a glowing glass tube lamp with no socket and no wires in his bare hand, his face lit by its light, calm and proud",
+ 23: f"{BOY} reaching out a hand toward a glowing imaginary machine of golden light made only of wheels, gears and coils, floating in a dark wooden village room, dark mountains in the window",
+ 26: f"close-up of {TY} in bed whispering with determination, looking up at {FATHER} who leans over him, a simple village room with an oil lamp",
+ 28: f"{TY} standing by an open window in morning sunshine, healthy again, breathing deeply, smiling, green mountains and the wooden houses of a village outside",
+ 32: "a stern bearded professor of about 50 writing a letter at his desk by an oil lamp, frowning, old tiled rooftops and a clock tower outside the window",
+ 36: f"{TY} at a smoky 1878 café table lit by oil lamps, playing cards with older men, a pile of coins in the middle, his face tense",
+ 37: f"{TY} walking away alone down a cobbled 1878 Austrian street with a small suitcase, head down, a stone school building behind him, a horse cart in the distance",
+ 39: f"{T} walking in a Budapest city park at sunset in 1882 with a friend, a young man in a brown suit and bowler hat, trees, a path and low old buildings with domes",
+ 40: f"{T} reciting a poem with an open hand raised to the sunset over the Danube river and low old Budapest roofs, his friend, a young man in a brown suit and bowler hat, listening",
+ 41: f"close-up of {T} stopping suddenly on a park path, eyes wide, frozen, trees behind him",
+ 42: f"{T} crouching and drawing a motor diagram in the sand of a park path with a stick, his friend, a young man in a brown suit and bowler hat, bending over to look, trees behind",
+ 45: f"{T} standing up in a park holding a plain wooden stick, smiling with burning eyes at his friend, a young man in a brown suit and bowler hat, trees behind",
+ 46: f"{T} standing at the rail of an 1884 steamship holding his hat, looking at a low harbour city of brick buildings and church steeples with the stone towers of a suspension bridge",
+ 47: f"{T} on a busy 1884 wooden pier emptying his pockets, a few coins, a small book of poems and an envelope in his open palms, sailing ships and low brick warehouses behind",
+ 48: f"close-up of {T} holding a letter in an envelope with the name 'EDISON' written on it, on an 1884 street of brick buildings with gas lamps and a horse carriage",
+ 101: f"{T} signing a sale document at a desk in an 1897 New York office, a lawyer in a black coat holding out the pen, a small cheque on the table, heavy curtains behind",
+ 103: f"{T} at the edge of a large indoor pool in a crowded 1898 exhibition hall, holding a small wooden control box with a short antenna and no cables, a small model boat with no one on board moving across the water, spectators in Victorian clothes behind railings",
+ 105: "close-up of a small model boat about one metre long with a tiny mast and little lights flashing, turning sharply in the water of an indoor exhibition pool in 1898, gas lamps reflected in the water",
+ 106: f"inside an 1898 exhibition hall, a man in a Victorian frock coat and bowler hat whispering to his wife in a long 1890s dress and pointing suspiciously at a small model boat in an indoor pool, {T} beside them watching with amusement",
+ 109: f"gigantic artificial lightning bolts shooting out of a huge copper coil inside a wooden barn at night, {T} small at the side watching calmly",
+ 110: f"{T} sitting calmly in a wooden chair inside a wooden barn beside a gigantic copper coil, writing in a notebook while huge artificial lightning bolts crackle from the coil above his head",
+ 114: f"{T} at a café table reading a newspaper with his own portrait on the front page, smiling, an 1899 street behind with horse-drawn carriages, gas lamps and low brick buildings, no cars",
+ 115: "three bearded scientists in Victorian suits in club armchairs laughing over a newspaper in a wood-panelled 1899 gentlemen's club, heavy curtains drawn",
+ 117: f"{JPM} in his dark wood-panelled 1900 office signing a cheque, {T} standing before the desk, heavy curtains behind",
+ 118: f"{JPM} and {T} shaking hands over the desk in a wood-panelled 1900 office, Morgan serious, Tesla radiant, bookshelves behind",
+ 121: "close-up of a simple radio receiver with a coil on a rough wooden table in a cliff-top hut in winter 1901, a kite string going out of the window into a grey sky over the sea",
+ 122: f"{T} reading a newspaper with a picture of a radio mast in his 1901 office, his face hardening, heavy curtains behind",
+ 124: f"{JPM} reading a letter at his desk in a dark wood-panelled 1902 office and putting it aside, unmoved, heavy curtains, no statues",
+ 125: f"{T} standing alone in front of a tall wooden lattice tower with a big round solid dome on top and a brick laboratory beside it, the workers gone, tall grass around it",
+ 138: "a grand 1943 courtroom with nine elderly male judges in black robes seated at the bench, red curtains and marble columns behind",
+ 142: "a modern city street of today at dusk with sleek modern electric cars plugged into charging stations, people in present-day clothes, glass towers and city lights, no logos, no text",
+}
+for _k, _v in FIXES.items(): S[_k - 1] = S[_k - 1][:3] + (_v,)
 # minor people who appear in several frames: one fixed description each (no sheet), never drawn like the hero
 PREF = {"Nikola Tesla": "96bd9852-6cbb-4dd0-a099-7c623426dd56", "old Nikola Tesla": "9d538466-6a17-49c3-b862-b01d1b722b07",
         "teenage Nikola Tesla": "a9547705-6e93-4238-8343-595c19282d7f", "Thomas Edison": "6d0f5e85-d2d4-4985-8bd1-016a6346a1f1",
@@ -187,7 +237,7 @@ RULES = ("Period accuracy: the story is set between 1856 and 1943 in Austria-Hun
          "unless the scene says 'today'. Electric light bulbs only after 1880. Before 1880 only candles and oil lamps. "
          "Every person has exactly two arms, two hands and two legs; hands attached to arms; no extra fingers. "
          "Nobody except the named characters may look like them; unnamed men must not have a thin black moustache with black hair parted in the middle. "
-         "Scenes in America (1884-1943) show American cities (New York brick buildings, later skyscrapers), never European Gothic cathedrals or castles. "
+         "Towns and cities look like the 19th century: low brick and stone buildings, church steeples, gas lamps, horse-drawn carriages. Indoor scenes show heavy curtains or plain walls instead of a view through the window. "
          "Power lines only on simple wooden poles, never steel lattice pylons. Light bulbs are small pear-shaped carbon-filament bulbs. "
          "No gore, no blood, no dead bodies shown as dead, no animals being hurt. ")
 def request(i):
