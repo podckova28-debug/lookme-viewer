@@ -114,7 +114,7 @@ SMOKE = {'c18a': [(.78, .55, 1.6, .6)], 'n24': [(.69, .46, 1.0, .6), (.38, .5, .
 for s in shots:
     if s['img'] in SMOKE: s['smoke'] = [list(e) for e in SMOKE[s['img']]]
 LAB = {'d02a': [('bacterium', .135, .2, 'a'), ('virus', .35, .23, 'a'), ('mosquito', .61, .17, 'a')],
- 'd03a': [('bite', .05, .1, 'r'), ('a week', .21, .1, 'r'), ('virus inside', .39, .1, 'r'), ('passes on', .66, .1, 'r')],
+ 'd03a': [('bite', .081, .247, 'a'), ('a week', .317, .247, 'a'), ('virus inside', .555, .247, 'a'), ('passes on', .827, .247, 'a')],
  'd12a': [('bad air?', .05, .1, 'r'), ('dirty sheets?', .36, .1, 'r'), ('the mosquito', .71, .1, 'r')],
  'd13a': [('lids', .07, .19, 'r'), ('oil', .32, .19, 'r'), ('screens', .79, .1, 'r')],
  'd14a': [('vaccine', .11, .14, 'r'), ('one shot', .38, .14, 'r'), ('for life', .68, .14, 'r')],
@@ -134,13 +134,39 @@ for v in T['vo']:
     k = v['file'].split('/')[-1][:-4]
     if k in ('C04', 'L04', 'L16', 'L22', 'T03'):
         sh_ = next(x for x in shots if x['t0'] - .01 <= v['t'] + .3 < x['t1'])
-        bugs.append({'t0': v['t'] + .3, 't1': sh_['t1'], 'n': 2 + len(bugs) % 2, 'seed': len(bugs) + 11, 'size': 70})
+        bugs.append({'t0': v['t'] + .3, 't1': sh_['t1'], 'n': 2 + len(bugs) % 2, 'seed': len(bugs) + 11, 'size': 150})
 for s in shots:
     if s['img'] in ('c08a', 'c08b', 'c11a', 'c36a'):
-        bugs.append({'t0': s['t0'] + .1, 't1': s['t1'], 'n': 2 if s['img'] != 'c08b' else 3, 'seed': int(s['t0']) + 5, 'size': 62})
+        bugs.append({'t0': s['t0'] + .1, 't1': s['t1'], 'n': 2 if s['img'] != 'c08b' else 3, 'seed': int(s['t0']) + 5, 'size': 135})
 T['shots'] = shots; T['lice'] = bugs; T['louse_png'] = 'assets/plague/ep12/mosquito.png'; T['bug_fly'] = True
 T['sfx'] = [e for e in T['sfx'] if e['kind'] in ('drone', 'wind', 'boom')]
 T['sfx'] += [{'kind': 'buzz', 't': round(b['t0'], 3), 'args': {'d': round(min(3.0, b['t1'] - b['t0']), 2)}, 'gain': .5} for b in bugs]
+# ---- villain lines: speech bubble + slow push-in on him ----
+BUB = {'c04a': (.72, .22, 'l'), 'c09a': (.3, .2, 'r'), 'c13a': (.72, .13, 'l'), 'c15a': (.75, .2, 'l'), 'c18a': (.75, .2, 'l'),
+ 'c21a': (.74, .16, 'l'), 'c26a': (.76, .2, 'l'), 'c29a': (.74, .2, 'l'), 'c33a': (.7, .15, 'l'), 'c36a': (.72, .17, 'l')}
+VILL = {l.split('|')[0] for l in open('tools/plague/ep12_lines.txt') if l.split('|')[1] == 'YELLOWJACK'}
+bubbles = []
+for v in T['vo']:
+    k = v['file'].split('/')[-1][:-4]
+    if k not in VILL: continue
+    s = next((x for x in shots if x['t0'] - .05 <= v['t'] + .2 < x['t1']), None)
+    if not s or s['img'] not in BUB: continue
+    ws = [(w[0], round(v['t'] + w[1], 3)) for w in LW[v['file']]]
+    txt = [l.split('|')[2].strip() for l in open('tools/plague/ep12_lines.txt') if l.split('|')[0] == k][0]
+    import re
+    orig = re.findall(r"[A-Za-z0-9'!?.,]+", txt)
+    norm = lambda x: re.sub(r'[^a-z0-9]', '', x.lower())
+    out = []; j = 0
+    for w, tw in ws:                             # restore punctuation/case from the script
+        k2 = j
+        while k2 < len(orig) and norm(orig[k2]) != w and not (k2 + 1 < len(orig) and norm(orig[k2]) + norm(orig[k2 + 1]) == w): k2 += 1
+        if k2 < len(orig) and norm(orig[k2]) == w: out.append((orig[k2], tw)); j = k2 + 1
+        elif k2 + 1 < len(orig): out.append((orig[k2] + ' ' + orig[k2 + 1], tw)); j = k2 + 2
+        else: out.append((w, tw))
+    x, y, tail = BUB[s['img']]
+    bubbles.append({'t0': round(out[0][1] - .05, 3), 't1': round(s['t1'] - .1, 3), 'words': out, 'x': x, 'y': y, 'tail': tail})
+    s['from'], s['to'] = [.5, .5, 1.0], [.45 if x > .5 else .55, .45, 1.09]
+T['bubbles'] = bubbles
 json.dump(T, open('tools/plague/ep12_timeline_v2.json', 'w'), indent=1)
 L = sorted(s['t1'] - s['t0'] for s in shots)
 print('shots', len(shots), 'min', round(L[0], 2), 'avg', round(sum(L) / len(L), 2), 'max', round(L[-1], 2))

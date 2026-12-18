@@ -398,6 +398,46 @@ def atmo(img, fx, t, dt):
             f = f * (1 - L) + 235 * L
     return np.clip(f, 0, 255).astype(np.uint8)
 
+# ---------------- villain speech bubble: words appear in sync with the voice ----------------
+_bub = {}
+def bubble_layer(img, t):
+    for b in spec.get('bubbles', []):
+        if not (b['t0'] <= t < b['t1']): continue
+        shown = [w for w, wt in b['words'] if wt <= t]
+        if not shown: continue
+        key = (id(b), len(shown))
+        if key not in _bub:
+            f = ImageFont.truetype(LFONT, 64); words = [w for w, _ in b['words']]
+            lines, cur = [], ''
+            for w in words:                      # layout from the full line so the bubble never resizes
+                if len(cur) + len(w) > 20 and cur: lines.append(cur); cur = w
+                else: cur = (cur + ' ' + w).strip()
+            lines.append(cur)
+            d0 = ImageDraw.Draw(Image.new('L', (8, 8)))
+            tw = max(d0.textlength(l, font=f) for l in lines); th = 74 * len(lines)
+            bw, bh = int(tw + 90), int(th + 70)
+            L = Image.new('RGBA', (bw + 60, bh + 110), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+            tx = b.get('tail', 'l')
+            tail = [(60, bh - 20), (110, bh - 10), (30 if tx == 'l' else bw - 10, bh + 90)] if tx == 'l' else [(bw - 70, bh - 20), (bw - 20, bh - 10), (bw + 40, bh + 90)]
+            d.polygon(tail, fill=(250, 244, 226, 255), outline=(30, 24, 18, 255))
+            d.rounded_rectangle((8, 8, bw, bh), radius=46, fill=(250, 244, 226, 255), outline=(30, 24, 18, 255), width=5)
+            d.polygon([(p[0] + (3 if tx == 'l' else -3), p[1] - 6) for p in tail[:2]] + [((tail[0][0] + tail[1][0]) // 2, tail[0][1] - 14)], fill=(250, 244, 226, 255))
+            n = 0; y = 8 + 35
+            for l in lines:
+                ws = l.split(); x = 8 + (bw - 8 - d0.textlength(l, font=f)) / 2
+                for w in ws:
+                    if n < len(shown): d.text((x, y), w, font=f, fill=(40, 26, 16, 255))
+                    x += d0.textlength(w + ' ', font=f); n += 1
+                y += 74
+            _bub[key] = cv2.cvtColor(np.array(L), cv2.COLOR_RGBA2BGRA)
+        S_ = _bub[key]; u = min(1, (t - b['t0']) / .25); sc = .75 + .25 * ease(u)
+        S_ = cv2.resize(S_, None, fx=sc * .8, fy=sc * .8, interpolation=cv2.INTER_AREA); hh, ww = S_.shape[:2]
+        x0, y0 = int(b['x'] * W - ww / 2), int(b['y'] * H - hh / 2)
+        xa, ya, xb, yb = max(x0, 0), max(y0, 0), min(x0 + ww, W), min(y0 + hh, H)
+        P = S_[ya - y0:yb - y0, xa - x0:xb - x0]; a = P[..., 3:4].astype(np.float32) / 255 * min(1, u * 2)
+        img[ya:yb, xa:xb] = (img[ya:yb, xa:xb] * (1 - a) + P[..., :3] * a).astype(np.uint8)
+    return img
+
 def compose(t):
     shots = spec['shots']; texts = spec.get('texts', [])
     sh = next((s for s in shots if s['t0'] <= t < s['t1']), shots[-1])
@@ -407,6 +447,7 @@ def compose(t):
     img = atmo(img, sh.get('fx'), t, t - sh['t0'])
     img = labels_layer(img, sh, t)
     img = lice_layer(img, t)
+    img = bubble_layer(img, t)
     fo = sh.get('fade_out')
     if fo and t > sh['t1'] - fo: img = (img * max(0, (sh['t1'] - t) / fo)).astype(np.uint8)
     if t < spec.get('fade_in', 0): img = (img * (t / spec['fade_in'])).astype(np.uint8)
