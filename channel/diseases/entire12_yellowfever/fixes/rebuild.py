@@ -116,7 +116,7 @@ for img, c in CAP.items():
     if t1 - t0 < 1.0: continue
     if any(a - .2 <= t0 < b for a, b in chapter_at): t0 = max(t0, max(b for a, b in chapter_at if a - .2 <= t0 < b) + .1)
     if t1 - t0 < 1.0: continue
-    texts.append({'text': c, 'x': 960, 'y': 985, 'size': 50, 't0': round(t0, 3), 't1': round(t1, 3)})
+    texts.append({'text': c, 'x': 84, 'y': 1012, 'size': 44, 'anchor': 'ls', 'cap': True, 't0': round(t0, 3), 't1': round(t1, 3)})
 T['texts'] = sorted(texts, key=lambda x: x['t0'])
 for tx in T['texts']: tx['pop'] = True
 # ---- camera ----
@@ -139,12 +139,13 @@ SMOKE = {'m20': [(.62, .5, 1.0, .6)], 'm18': [(.3, .12, .6, .4), (.4, .12, .6, .
  'n01': [(.3, .3, .5, .3)], 'c28a': [(.47, .45, .6, .4)], 'c19d': [(.1, .7, .3)], 'n13': [(.36, .53, .25)]}
 for s in shots:
     if s['img'] in SMOKE: s['smoke'] = [list(e) for e in SMOKE[s['img']]]
-LAB = {'d02a': [('bacterium', .135, .2, 'a'), ('virus', .35, .23, 'a'), ('mosquito', .61, .17, 'a')],
- 'd03a': [('bite', .081, .247, 'a'), ('a week', .317, .247, 'a'), ('virus inside', .555, .247, 'a'), ('passes on', .827, .247, 'a')],
- 'd12a': [('bad air?', .05, .1, 'r'), ('dirty sheets?', .36, .1, 'r'), ('the mosquito', .71, .1, 'r')],
- 'd13a': [('lids', .07, .19, 'r'), ('oil', .32, .19, 'r'), ('screens', .79, .1, 'r')],
- 'd14a': [('vaccine', .11, .14, 'r'), ('one shot', .38, .14, 'r'), ('for life', .68, .14, 'r')],
- 'd16a': [('Haiti', .32, .11, 'r'), ('Louisiana', .62, .11, 'r'), ('Panama', .81, .11, 'r')]}
+LAB = {  # (text, circle x, circle y, circle r) from HoughCircles on the source picture; label sits centred above its number
+ 'd02a': [('bacterium', .17, .242, .045), ('virus', .421, .376, .048), ('mosquito', .723, .219, .043)],
+ 'd03a': [('bite', .095, .247, .05), ('a week', .35, .247, .045), ('virus inside', .555, .247, .045), ('passes on', .827, .247, .045)],
+ 'd12a': [('bad air?', .055, .173, .057), ('dirty sheets?', .404, .173, .057), ('the mosquito', .753, .173, .057)],
+ 'd13a': [('lids', .144, .269, .051), ('oil', .479, .274, .053), ('screens', .848, .188, .048)],
+ 'd14a': [('vaccine', .142, .21, .059), ('one shot', .465, .207, .059), ('for life', .833, .215, .059)],
+ 'd16a': [('Haiti', .158, .186, .045), ('Louisiana', .494, .186, .045), ('Panama', .838, .186, .045)]}
 CW = .0122
 def place(t, ax, ay, side):
     w = len(t) * CW
@@ -153,7 +154,7 @@ def place(t, ax, ay, side):
     if side == 'b': return ax, ay + .11
     return ax, ay - .11
 for s in shots:
-    if s['img'] in LAB: s['labels'] = [dict(zip(('x', 'y'), place(a, x, y, sd)), t=a, s=42) for a, x, y, sd in LAB[s['img']]]
+    if s['img'] in LAB: s['labels'] = [{'x': max(x, .02 + len(a) * CW / 2), 'y': round(y - r - .052, 3), 't': a, 's': 42} for a, x, y, r in LAB[s['img']]]
 # ---- mosquitoes ----
 bugs = []
 for v in T['vo']:

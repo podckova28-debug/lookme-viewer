@@ -16,6 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 W, H, FPS, SR = 1920, 1080, 24, 48000
 FONT_SC = os.path.join(ROOT, 'assets/fonts/IMFellEnglishSC.ttf')   # old-print small caps, matches the ink look
 FONT_RM = os.path.join(ROOT, 'assets/fonts/IMFellEnglish.ttf')
+FONT_CAP = os.path.join(ROOT, 'assets/fonts/Libre_Baskerville.ttf')   # lining numerals for place/time captions
 spec = json.load(open(sys.argv[1])); out = sys.argv[2]
 base = os.path.join(ROOT, spec['base'])
 TOTAL = spec['duration']
@@ -54,7 +55,7 @@ def draw_item(it, k):
         return L.filter(ImageFilter.GaussianBlur(10))
     txt = it['text']; low = any(c.islower() for c in txt); size = int(it['size'] * k)
     while it.get('maxw') and size > 20 and font(size, low).getlength(txt) > it['maxw'] * k: size -= 2   # shrink to fit
-    f = font(size, low)
+    f = font(size, low) if not it.get('cap') else _capf(size)
     x, y, anc = it['x'], it['y'], it.get('anchor', 'mm')
     bx = d.textbbox((x, y), txt, font=f, anchor=anc)
     if st == 'ink' and it.get('force_ink'):   # dark ink kept only where explicitly asked; by default all text is light-on-shadow for legibility
@@ -95,7 +96,15 @@ def draw_item(it, k):
     L = Image.alpha_composite(S.filter(ImageFilter.GaussianBlur(max(6, size // 5))), L); d = ImageDraw.Draw(L)
     d.text((x, y), txt, font=f, fill=col + (255,), anchor=anc, stroke_width=sw + 1, stroke_fill=(20, 14, 10, 255))
     d.text((x, y), txt, font=f, fill=col + (255,), anchor=anc, stroke_width=sw, stroke_fill=col + (255,))
+    if it.get('cap'):   # thin gold rule under the caption, like a museum label
+        bb = d.textbbox((x, y), txt, font=f, anchor=anc); ry = bb[3] + int(size * .35)
+        d.line((bb[0], ry + 2, bb[2], ry + 2), fill=(20, 14, 10, 200), width=4); d.line((bb[0], ry, bb[2], ry), fill=GOLD + (255,), width=3)
     return L
+
+def _capf(size):
+    k = ('cap', size)
+    if k not in _fc: _fc[k] = ImageFont.truetype(FONT_CAP, size)
+    return _fc[k]
 
 def text_layer(items, t):
     lay = None
@@ -255,7 +264,6 @@ def label_sprite(text, size):
         f = ImageFont.truetype(LFONT, size * 2); bb = ImageDraw.Draw(Image.new('L', (8, 8))).multiline_textbbox((0, 0), text, font=f, align='center', spacing=4)
         w, h = bb[2] - bb[0] + 60, bb[3] - bb[1] + 60
         L = Image.new('RGBA', (w, h), (0, 0, 0, 0)); ImageDraw.Draw(L).multiline_text((30 - bb[0], 30 - bb[1]), text, font=f, fill=(58, 36, 20, 245), align='center', spacing=4)
-        L = L.rotate(((sum(map(ord, text)) % 7) - 3) * .9, resample=Image.BICUBIC, expand=False)
         L = L.resize((w // 2, h // 2), Image.LANCZOS)
         a = L.split()[3].filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(5))
         g = Image.new('RGBA', L.size, (236, 222, 190, 0)); g.putalpha(a.point(lambda v: int(v * .55)))
