@@ -1,6 +1,6 @@
 # The Entire Life of CLEOPATRA — пакет для загрузки на YouTube (стиль «аппликация», как Джобс)
 
-- Видео: `The_Entire_Life_of_Cleopatra_1080p.mp4` — 1080p, ~6:48, 1,8 Мбит/с, −15 LUFS.
+- Видео: `The_Entire_Life_of_Cleopatra_1080p.mp4` — 1080p, ~6:47, 1,8 Мбит/с, −15,1 LUFS, пик −1,6 dB. Пересобрано 18.12: исправлено произношение имён (Octavian, Aphrodite, Actium, Plutarch, Caesarion, Berenice, Arsinoe), 130 склеек сверены.
   - Стиль «аппликация» v2, как у Джобса: сборка из кусков, наезд, въезд, подписи-стрелки (не на каждом кадре), красные штампы TA-DA!, NOT HIM, SURRENDER, CAPTURED.
   - Человечек-«ты» — рыжий римский легионер в Александрии, 30 год до н. э. В финале он рассказывает в римской таверне, что Клеопатра была самым умным человеком, которого он встречал, а друзья спрашивают только, была ли она красивой.
   - Смерти показаны только предметами (пустой трон, плавающая корона, пустое ложе). Крови и тел нет.
@@ -19,13 +19,13 @@ This is her whole life: the Ptolemy family, the carpet, Julius Caesar, the golde
 
 0:00 The legend
 0:38 A Greek family on Egypt's throne
-1:30 Queen at eighteen
-2:09 The carpet
-2:52 Rome and the Ides of March
-3:27 Antony and the pearl
-4:22 Octavian's war of words
-4:57 Actium
-5:38 The basket of figs
+1:29 Queen at eighteen
+2:08 The carpet
+2:51 Rome and the Ides of March
+3:26 Antony and the pearl
+4:21 Octavian's war of words
+4:56 Actium
+5:36 The basket of figs
 
 Sources: Plutarch, Life of Antony; Cassius Dio, Roman History 42–51; Pliny the Elder, Natural History 9.119–121; Stacy Schiff, Cleopatra: A Life (2010); Duane W. Roller, Cleopatra: A Biography (2010).
 Animated with AI-generated illustrations and an AI voice.
