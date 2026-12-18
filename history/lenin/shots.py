@@ -181,7 +181,7 @@ P[8] = [
  (f"{YOU} older, holding up {PASS} proudly at the kitchen table, the grandchildren grinning." + H, 'the story|the pass'),
  (f"{YOU} older, alone at the kitchen table, the grandchildren walking away laughing." + H, 'nobody believes|the grandchildren'),
  (f"{LENIN} standing on a small stage between two wooden signs reading 'HERO?' and 'OPENED THE DOOR?'." + H, 'comments|the signs'),
- (f"{STALIN} as a dark silhouette standing in an open doorway, a long shadow on the floor" + H, 'next time|the shadow'),
+ ("(reused: Cleopatra character reference from history/cleopatra2/chars/cleo.jpg; ending points to Cleopatra, user 18.12)", 'next time|Cleopatra'),
 ]
 REUSE = {}
 SHOTS = [(p, l, d, n) for p in range(9) for l, (d, n) in enumerate(P[p])]

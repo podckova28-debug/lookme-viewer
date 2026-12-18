@@ -39,5 +39,5 @@ steve jobs, steve jobs biography, steve jobs life story, steve wozniak, apple hi
 ## Настройки
 - Категория: Education. Язык: английский. Аудитория: не для детей.
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
-- Конечная заставка: подписка + следующий ролик канала.
+- Конечная заставка: подписка + ролик про Клеопатру (финал анонсирует «the queen of Egypt who wasn't Egyptian», последний кадр — Клеопатра; обновлено 18.12).
 - Закреплённый комментарий: «So, genius or just a great salesman?»

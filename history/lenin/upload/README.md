@@ -40,7 +40,7 @@ lenin, vladimir lenin, lenin biography, lenin life story, russian revolution, oc
 ## Настройки
 - Категория: Education. Язык: английский. Аудитория: не для детей.
 - Раскрытие ИИ (Altered or synthetic content): ДА, голос и картинки созданы ИИ.
-- Конечная заставка: подписка + следующий ролик канала (финал анонсирует «the man Lenin warned everyone about», то есть Сталина).
+- Конечная заставка: подписка + ролик про Клеопатру (финал анонсирует «the queen of Egypt who wasn't Egyptian», последний кадр — Клеопатра; обновлено 18.12).
 - Закреплённый комментарий: «So, a hero of the people, or the man who opened the door for Stalin?»
 
 ## Деньги (Higgsfield)

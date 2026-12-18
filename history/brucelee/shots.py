@@ -170,7 +170,7 @@ P[8] = [
  (f"{YOU} older, telling a story with big gestures to two stick-figure friends at a Hong Kong noodle stall." + H, 'the story|the stuntman'),
  (f"{YOU} older, alone at the noodle stall with both friends walking away laughing." + H, 'nobody believes|the friends'),
  (f"{BRUCE} on a small stage between two wooden signs reading 'FIGHTER?' and 'SHOWMAN?'." + H, 'comments|the signs'),
- ("an old 1890s glass light bulb glowing on a wooden desk next to a pigeon, small lightning sparks around it" + OBJ, 'next time|the light bulb'),
+ ("(reused: Cleopatra character reference from history/cleopatra2/chars/cleo.jpg; ending points to Cleopatra, user 18.12)", 'next time|Cleopatra'),
 ]
 REUSE = {}
 SHOTS = [(p, l, d, n) for p in range(9) for l, (d, n) in enumerate(P[p])]

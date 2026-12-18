@@ -163,7 +163,7 @@ P[8] = [
  ("stick-figure 'you' (as in reference image, but older, with greying ginger hair): blue striped shirt, khaki trousers in a garage next to the same round see-through bright-blue all-in-one computer as before, screen built into the egg-shaped translucent case, no separate tower, no logo; proudly patting it. All hands are small SOLID filled plain white round circles with no fingers and no thumbs.", 'you|the blue computer'),
  ("stick-figure 'you' (as in reference image, but older, with greying ginger hair): blue striped shirt, khaki trousers in the garage pointing at the same round see-through bright-blue all-in-one computer (screen built into the egg-shaped case, no separate tower), talking to two stick-figure neighbours who look unconvinced. All hands are small SOLID filled plain white round circles with no fingers and no thumbs.", 'where it started|the blue computer'),
  ("stick-figure STEVE JOBS (as in reference image): short greying dark hair, small round rimless glasses, black turtleneck, blue jeans, grey sneakers on a stage looking at the viewer, a big red question mark beside him, two signs 'GENIUS?' and 'SALESMAN?'. All hands are small SOLID filled plain white round circles with no fingers and no thumbs.", 'comments|the signs'),
- ("a magician's top hat, a padlock, chains and a key on a table; still life, objects only: no people, no faces, no hands", 'next time|the padlock'),
+ ("(reused: Cleopatra character reference from history/cleopatra2/chars/cleo.jpg; ending points to Cleopatra, user 18.12)", 'next time|Cleopatra'),
 ]
 REUSE = {}
 SHOTS = [(p, l, d, n) for p in range(9) for l, (d, n) in enumerate(P[p])]

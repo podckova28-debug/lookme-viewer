@@ -39,7 +39,7 @@ bruce lee, bruce lee biography, bruce lee life story, bruce lee documentary, jee
 ## Настройки
 - Категория: Education. Язык: английский. Аудитория: не для детей.
 - Раскрытие ИИ (Altered or synthetic content): ДА, голос и картинки созданы ИИ.
-- Конечная заставка: подписка + следующий ролик канала (Тесла — «the inventor who lit up the world»).
+- Конечная заставка: подписка + ролик про Клеопатру (финал анонсирует «the queen of Egypt who wasn't Egyptian», последний кадр — Клеопатра; обновлено 18.12).
 - Закреплённый комментарий: «So, the greatest fighter ever, or the greatest showman?»
 
 ## Деньги (Higgsfield)

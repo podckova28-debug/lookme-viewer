@@ -39,5 +39,5 @@ cleopatra, cleopatra biography, cleopatra life story, ancient egypt, ptolemy, ju
 ## Настройки
 - Категория: Education. Язык: английский. Аудитория: не для детей.
 - Раскрытие ИИ (Altered or synthetic content): ДА — голос и картинки созданы ИИ.
-- Конечная заставка: подписка + следующий ролик канала (Влад Дракула).
+- Конечная заставка: подписка + ролик про Брюса Ли (финал анонсирует «Bruce Lee, the fastest man in the movies»).
 - Закреплённый комментарий: «So, genius or villain?»
