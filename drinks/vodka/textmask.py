@@ -59,6 +59,14 @@ def find_notes_ocr(img, ocr, note):
         if nw and not (tw & nw) and not any(x in n or n in x for x in tw for n in nw if len(x) >= 3 and len(n) >= 3): continue
         boxes.append((max(0, x0 - 6), max(0, y0 - 6), min(w, x1 + 6), min(h, y1 + 6)))
     if not boxes: return []
+    # neighbours on the same line ("a", "1", "~") that OCR read as separate words
+    for t, c, x0, y0, x1, y1 in ocr:
+        b = (max(0, x0 - 6), max(0, y0 - 6), min(w, x1 + 6), min(h, y1 + 6))
+        if b in boxes or c < 0.05: continue
+        for bx0, by0, bx1, by1 in list(boxes):
+            hh = by1 - by0
+            if min(y1, by1) - max(y0, by0) > 0.4 * min(hh, y1 - y0) and (bx0 - x1 < 1.2 * hh and x0 - bx1 < 1.2 * hh):
+                boxes.append(b); break
     out = []
     for m, (x0, y0, x1, y1) in find_notes(img):
         if any(x0 < bx1 and bx0 < x1 and y0 < by1 and by0 < y1 for bx0, by0, bx1, by1 in boxes):
@@ -67,4 +75,16 @@ def find_notes_ocr(img, ocr, note):
         if any(x0 <= bx0 and y0 <= by0 and x1 >= bx1 and y1 >= by1 for _, (x0, y0, x1, y1) in out): continue
         m = np.zeros((h, w), bool); m[by0:by1, bx0:bx1] = ink[by0:by1, bx0:bx1]
         out.append((m, (bx0, by0, bx1, by1)))
-    return out
+    # whole strokes: any small ink stroke (arrow, underline, letter) touched by the mask joins it completely
+    lab, _ = nd.label(nd.binary_dilation(ink, iterations=1))
+    full = []
+    for m, (x0, y0, x1, y1) in out:
+        ids = np.unique(lab[m & ink]); ids = ids[ids > 0]
+        mm = m.copy()
+        for i in ids:
+            comp = lab == i
+            if comp.sum() < 0.004 * w * h:
+                mm |= comp & ink
+        ys, xs = np.nonzero(mm)
+        full.append((mm, (int(xs.min()), int(ys.min()), int(xs.max()) + 1, int(ys.max()) + 1)) if len(xs) else (m, (x0, y0, x1, y1)))
+    return full
