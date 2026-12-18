@@ -172,6 +172,8 @@ S = [
 
 # G3 review fixes (frame -> corrected description)
 FIXES = {
+ 61: f"{T} in a worn coat digging a ditch with a pick in a snowy 1886 street of low brick buildings, other workers in flat caps digging around him, a horse cart passing",
+ 101: f"{T} signing a sale document at a desk in a windowless wood-panelled 1897 office, a lawyer in a black coat holding out the pen, a small cheque on the table, bookshelves behind",
  52: f"{T} working on a big dynamo by lamplight at night, sleeves rolled up, oil on his hands, focused, heavy curtains behind",
  57: f"close-up of {T}'s face, cold and offended, {ED} laughing behind him, slightly out of focus",
  58: f"{T} putting on his hat and walking out of the workshop door without looking back, {ED} watching him from the doorway, an 1884 street with a horse cart and low brick buildings",
@@ -201,7 +203,6 @@ FIXES = {
  46: f"{T} standing at the rail of an 1884 steamship holding his hat, looking at a low harbour city of brick buildings and church steeples with the stone towers of a suspension bridge",
  47: f"{T} on a busy 1884 wooden pier emptying his pockets, a few coins, a small book of poems and an envelope in his open palms, sailing ships and low brick warehouses behind",
  48: f"close-up of {T} holding a letter in an envelope with the name 'EDISON' written on it, on an 1884 street of brick buildings with gas lamps and a horse carriage",
- 101: f"{T} signing a sale document at a desk in an 1897 New York office, a lawyer in a black coat holding out the pen, a small cheque on the table, heavy curtains behind",
  103: f"{T} at the edge of a large indoor pool in a crowded 1898 exhibition hall, holding a small wooden control box with a short antenna and no cables, a small model boat with no one on board moving across the water, spectators in Victorian clothes behind railings",
  105: "close-up of a small model boat about one metre long with a tiny mast and little lights flashing, turning sharply in the water of an indoor exhibition pool in 1898, gas lamps reflected in the water",
  106: f"inside an 1898 exhibition hall, a man in a Victorian frock coat and bowler hat whispering to his wife in a long 1890s dress and pointing suspiciously at a small model boat in an indoor pool, {T} beside them watching with amusement",
@@ -238,7 +239,7 @@ RULES = ("Period accuracy: the story is set between 1856 and 1943 in Austria-Hun
          "Every person has exactly two arms, two hands and two legs; hands attached to arms; no extra fingers. "
          "Nobody except the named characters may look like them; unnamed men must not have a thin black moustache with black hair parted in the middle. "
          "Towns and cities look like the 19th century: low brick and stone buildings, church steeples, gas lamps, horse-drawn carriages. Indoor scenes show heavy curtains or plain walls instead of a view through the window. "
-         "Power lines only on simple wooden poles, never steel lattice pylons. Light bulbs are small pear-shaped carbon-filament bulbs. "
+         "Power lines hang on simple wooden poles. Light bulbs are small pear-shaped carbon-filament bulbs. "
          "No gore, no blood, no dead bodies shown as dead, no animals being hurt. ")
 def request(i):
     p, l, frac, desc = S[i - 1]
