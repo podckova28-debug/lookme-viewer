@@ -117,7 +117,8 @@ if a.stage == "video":
         else:
             diff = np.abs(v - np.asarray(can.resize((480, 270))).astype(float)).mean()
         capd = load("captions"); has_cap = bool(capd) and str(k).isdigit() and int(k) in capd.CAP
-        if diff > (22 if (COMIC and has_cap) else 18 if COMIC else 12):   # a burned-in caption adds ~2-4 fails.append(f"cut {i} ({k}) at {m:.1f}s does not match {n}.png (diff {diff:.1f})")
+        if diff > (22 if (COMIC and has_cap) else 18 if COMIC else 12):   # a burned-in caption adds ~2-4
+            fails.append(f"cut {i} ({k}) at {m:.1f}s does not match {n}.png (diff {diff:.1f})")
 
 for w in warns: print("WARN", w)
 for f in fails: print("FAIL", f)

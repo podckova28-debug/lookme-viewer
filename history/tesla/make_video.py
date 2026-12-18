@@ -137,7 +137,14 @@ else:
             continue
         cap = None
         if isinstance(tag, int) and tag in CAP:
-            d = np.abs(np.asarray(withcap, np.int16) - np.asarray(base, np.int16)).max(-1) > 6
+            # compare with the clean frame put through the same JPEG step, so only the caption differs (not JPEG noise)
+            import io
+            bj = io.BytesIO(); base.save(bj, "JPEG", quality=93); bj.seek(0); basej = Image.open(bj).convert("RGB")
+            d = np.abs(np.asarray(withcap, np.int16) - np.asarray(basej, np.int16)).max(-1) > 40
+            ys, xs = np.nonzero(d)
+            if len(ys):   # keep only the caption's own box (largest dense area), drop stray pixels elsewhere
+                y0, y1 = np.percentile(ys, 1), np.percentile(ys, 99); x0, x1 = np.percentile(xs, 1), np.percentile(xs, 99)
+                box = np.zeros_like(d); box[int(y0) - 12:int(y1) + 12, int(x0) - 12:int(x1) + 12] = True; d = d & box
             if d.any():
                 m = Image.fromarray((d * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))
                 cap = (withcap, m)
