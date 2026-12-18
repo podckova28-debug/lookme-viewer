@@ -111,8 +111,13 @@ if a.stage == "video":
             sc = min(1920 / im.width, 1080 / im.height)
             im = im.resize((round(im.width * sc), round(im.height * sc))); can = Image.new("RGB", (1920, 1080), "white")
             can.paste(im, ((1920 - im.width) // 2, (1080 - im.height) // 2))
-        diff = np.abs(v - np.asarray(can.resize((480, 270))).astype(float)).mean()
-        if diff > (18 if COMIC else 12): fails.append(f"cut {i} ({k}) at {m:.1f}s does not match {n}.png (diff {diff:.1f})")
+        if COMIC:   # camera moves (make_video MOTION): mid-shot zoom is 1.0-1.06 around the centre -> best of a few zooms
+            diff = min(np.abs(v - np.asarray(can.crop((int(960 - 960 / z), int(540 - 540 / z), int(960 + 960 / z), int(540 + 540 / z))).resize((480, 270))).astype(float)).mean()
+                       for z in (1.0, 1.02, 1.03, 1.045, 1.06))
+        else:
+            diff = np.abs(v - np.asarray(can.resize((480, 270))).astype(float)).mean()
+        capd = load("captions"); has_cap = bool(capd) and str(k).isdigit() and int(k) in capd.CAP
+        if diff > (22 if (COMIC and has_cap) else 18 if COMIC else 12):   # a burned-in caption adds ~2-4 fails.append(f"cut {i} ({k}) at {m:.1f}s does not match {n}.png (diff {diff:.1f})")
 
 for w in warns: print("WARN", w)
 for f in fails: print("FAIL", f)
