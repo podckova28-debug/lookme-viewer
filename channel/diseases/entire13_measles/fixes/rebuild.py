@@ -147,12 +147,12 @@ for s in shots:
 bugs = []
 for v in T['vo']:
     k = v['file'].split('/')[-1][:-4]
-    if k in ('C04', 'L03', 'T03'):
+    if k in ():   # no viruses on villain lines
         sh_ = next(x for x in shots if x['t0'] - .01 <= v['t'] + .3 < x['t1'])
         bugs.append({'t0': v['t'] + .3, 't1': sh_['t1'], 'n': 2 + len(bugs) % 2, 'seed': len(bugs) + 11, 'size': 90})
 for s in shots:
-    if s['img'] in ('c06a', 'c06b', 'c06c', 'p04'):
-        bugs.append({'t0': s['t0'] + .1, 't1': s['t1'], 'n': 3, 'seed': int(s['t0']) + 5, 'size': 80})
+    if s['img'] in ('c06a', 'c06b'):   # only where the narration talks about droplets in the air
+        bugs.append({'t0': s['t0'] + .1, 't1': s['t1'], 'n': 1 if s['img'] == 'c06a' else 2, 'seed': int(s['t0']) + 5, 'size': 70})
 T['shots'] = shots; T['lice'] = bugs; T['louse_png'] = 'assets/plague/ep13/virus.png'; T['bug_fly'] = True
 T['sfx'] = [e for e in T['sfx'] if e['kind'] in ('drone', 'wind', 'boom')]
 T['sfx'] += [] and [{'kind': 'buzz', 't': round(b['t0'], 3), 'args': {'d': round(min(3.0, b['t1'] - b['t0']), 2)}, 'gain': .5} for b in bugs]
