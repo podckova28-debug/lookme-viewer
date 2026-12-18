@@ -231,3 +231,8 @@ if __name__ == "__main__":
 _DIAL_IDX = [k for k, s in enumerate(SHOTS, 1) if s[2].startswith("a big hand-drawn round gauge dial")]
 DIAL_VALUES = dict(zip(_DIAL_IDX, [0.03, 0.22, 0.5, 0.75, 0.97]))
 SKIP_GEN = set(_DIAL_IDX) - {17}
+
+# Finale montage re-uses earlier frames (callbacks; no new generation): frame -> source frame
+REUSE = {148: 6, 149: 7, 150: 2, 151: 14, 152: 69, 153: 106, 154: 114, 155: 120, 156: 142}
+SKIP_GEN |= set(REUSE)
+def src(k): return REUSE.get(k, 17 if k in DIAL_VALUES else k)

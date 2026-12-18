@@ -9,7 +9,7 @@ import json, os, subprocess, math, sys, glob
 import numpy as np
 from PIL import Image, ImageFilter
 sys.path.insert(0, "/home/user/lookme-viewer/drinks/chocolate"); sys.path.insert(1, "/home/user/lookme-viewer/drinks/vodka")
-from shots import SHOTS
+from shots import SHOTS, REUSE
 from textmask import find_notes_ocr
 OCRF = '/home/user/lookme-viewer/drinks/chocolate/frames/ocr.json'
 OCR = {int(k): v for k, v in json.load(open(OCRF)).items()} if os.path.exists(OCRF) else {}
@@ -29,7 +29,7 @@ WHIP_N = 6          # frames
 POP_T = 0.35
 
 def has_text(k):
-    p, l, d, n = SHOTS[k - 1]
+    p, l, d, n = SHOTS[REUSE.get(k, k) - 1]
     return bool(n and n.strip())
 
 # frames where the note mask also caught eyes/hats, scoreboards or printed text on objects (QA 15.12): no writing effect
@@ -78,7 +78,8 @@ def clip_frames(path, n):
     fr = [Image.frombytes("RGB", (W, H), raw[i:i + W * H * 3]) for i in range(0, len(raw), W * H * 3)]
     return [fr[min(i, len(fr) - 1)] for i in range(n)]   # play once, hold last frame
 
-def still_frames(i, f, n, kind):
+def still_frames(i, f0, n, kind):
+    f = REUSE.get(f0, f0)                      # finale callbacks show an earlier frame
     base = canvas(Image.open(f"{FR}/f{f:02d}.png").convert("RGB"))
     direction = 1 if i % 2 == 0 else -1
     if kind == "write":
