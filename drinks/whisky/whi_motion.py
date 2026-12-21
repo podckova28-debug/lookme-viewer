@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image, ImageFilter
 sys.path.insert(0, "/home/user/lookme-viewer/drinks/whisky"); sys.path.insert(1, "/home/user/lookme-viewer/drinks/vodka")
 from shots import SHOTS, REUSE
-from textmask import find_notes_ocr
+from notemask import find_notes_text as find_notes_ocr
 OCRF = '/home/user/lookme-viewer/drinks/whisky/frames/ocr.json'
 OCR = {int(k): v for k, v in json.load(open(OCRF)).items()} if os.path.exists(OCRF) else {}
 
