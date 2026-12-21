@@ -8,3 +8,4 @@ f093 x-ray skull (mild; watch)
 f099: note hidden cleanly in audit - no fix needed
 notes_audit 18.12: 20 glued arrows -> FORCE_NOTES; 68 of 115 notes shown
 PAID (pending yes): f023 arrow->brother, f052/f055 objects only, f067 general as stick figure, optional f033 middle examiner
+limbs audit 21.12 (all 115 checked): f038 two pens + legs from under table (user found), f026 chin arm inverted, f036 overlong crossed stick legs, f060 Lenin stub legs, f015 father arm loop. Others ok.
