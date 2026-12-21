@@ -2,11 +2,11 @@
 
 - Видео: `The_ENTIRE_History_of_Whisky_1080p.mp4` — 1080p, 5:23, 84 МБ, −15,3 LUFS, новый стиль (как водка v2 / шоколад): подписи «пишутся» на экране, предметы появляются с пружинкой, плавный наезд, переходы-«вжух» между главами, 4 ИИ-анимации (монахи у куба, ночной контрабандист, ангелы, замок 1933).
 - 144 кадра (134 сгенерированных + повторы в финале), все проверены независимым агентом, 9 исправлено; промпты проверены до генерации.
-- Обложка: `thumbnail_1280x720.jpg` («hidden in COFFINS» — огромная бутылка WHISKY и гроб с бочонками). Запасной вариант для A/B — `../thumbs/t2.png` («one letter WAR», улетающая буква e).
+- Обложка: `thumbnail_1280x720.jpg` («sold as MEDICINE» — огромная бутылка WHISKY с аптечной биркой Rx, в стиле рома/водки). Запасной вариант для A/B — `../thumbs/t4_rebellion_1280x720.jpg` («it started a REBELLION», вилы у бутылки).
 - Сборка: `../whi_timeline.py` → `../whi_motion.py` → `drinks/music/mix_music.py`.
 
 ## Название
-The Entire History of WHISKY (Smugglers, Coffins & One Letter E)
+The Entire History of WHISKY (Once Sold as Medicine)
 
 ## Описание
 You're a friar in Scotland, it's 1494, and the King has just ordered something strange for you: eight bolls of malt — about half a tonne of barley — "to make aqua vitae". You've just appeared in the oldest known written record of Scotch whisky.
