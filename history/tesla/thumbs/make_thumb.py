@@ -1,20 +1,26 @@
-# Rasputin-style title: heavy slab-serif (Alfa Slab One, squeezed horizontally) black with white outline,
+# Rasputin-style title: bracketed slab-serif like Rasputin's (Bitter Black by default; FONT/WGHT/SQ env) black with white outline,
 # years below, black circle emblem with a white arrow and a white ring.
 from PIL import Image, ImageDraw, ImageFont
 import sys
-F = "/home/user/lookme-viewer/history/fonts/AlfaSlabOne-Regular.ttf"
+import os
+FD = "/home/user/lookme-viewer/history/fonts/"
+F = FD + os.environ.get("FONT", "Bitter[wght].ttf")
+WT = int(os.environ.get("WGHT", "900"))
 src, out = sys.argv[1], sys.argv[2]
 im = Image.open(src).convert("RGB").resize((1920, 1080), Image.LANCZOS)
 W, H = im.size
-def layer(text, size, stroke, squeeze):
-    f = ImageFont.truetype(F, size); d = ImageDraw.Draw(Image.new("L", (1, 1)))
+def layer(text, size, stroke, squeeze, wt=WT):
+    f = ImageFont.truetype(F, size)
+    try: f.set_variation_by_axes([wt])
+    except Exception: pass
+    d = ImageDraw.Draw(Image.new("L", (1, 1)))
     b = d.textbbox((0, 0), text, font=f, stroke_width=stroke)
     L = Image.new("RGBA", (b[2] - b[0] + 4, b[3] - b[1] + 4), (0, 0, 0, 0))
     ImageDraw.Draw(L).text((2 - b[0], 2 - b[1]), text, font=f, fill="black", stroke_width=stroke, stroke_fill="white")
     return L.resize((int(L.width * squeeze), L.height), Image.LANCZOS)
-T = layer("TESLA", 300, 12, .78)
+T = layer("TESLA", 300, 12, float(os.environ.get("SQ", ".90")))
 T = T.resize((int(T.width * H * .17 / T.height), int(H * .17)), Image.LANCZOS)
-Y = layer("1856 – 1943", 200, 10, .80)
+Y = layer("1856 – 1943", 200, 10, .92, int(os.environ.get("YWGHT", "800")))
 Y = Y.resize((int(Y.width * T.height * .62 / Y.height), int(T.height * .62)), Image.LANCZOS)
 # Rasputin layout: big round emblem to the RIGHT of the name (as tall as the letters), years right-aligned under the name
 x1 = int(W * .985); ty = int(H * .24)
