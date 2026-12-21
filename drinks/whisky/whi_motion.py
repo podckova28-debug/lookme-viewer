@@ -38,8 +38,11 @@ NO_WRITE = set(json.load(open('/home/user/lookme-viewer/drinks/whisky/no_write.j
 DIAL_FRAME = 17
 DIALS = {}
 
+SEG_DUR = {}
 def effect(i, f):
     if f in DIALS: return "dial"
+    if f in CLIPS: return "clip"
+    if SEG_DUR.get(i, 9) < 1.1: return "pop"     # too short to watch a note being written: show it at once
     if f in CLIPS: return "clip"
     if f in NO_WRITE: return "pop"
     return "write" if has_text(f) else ("pop" if i % 2 else "push")
@@ -105,8 +108,9 @@ def still_frames(i, f0, n, kind):
         t = j / FPS
         z = 1 + 0.035 * (j / max(1, n) if direction > 0 else 1 - j / max(1, n))
         if kind == "pop": z *= 0.82 + 0.18 * ease_back(min(1, t / POP_T))
-        if kind == "write" and t < WRITE_START + WRITE_T:
-            q = max(0.0, (t - WRITE_START) / WRITE_T) * tot      # pen distance travelled
+        ws, wt = min(WRITE_START, 0.06 * n / FPS), min(WRITE_T, 0.35 * n / FPS)   # finished by ~40% of the shot
+        if kind == "write" and t < ws + wt:
+            q = max(0.0, (t - ws) / wt) * tot      # pen distance travelled
             fr = blank.copy()
             for (m, (x0, y0, x1, y1)), L in zip(notes, lens):
                 if q <= 0: break
@@ -154,6 +158,7 @@ p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt
                       "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", os.environ.get("OUTMP4", "whi_video/whi_motion.mp4")], stdin=subprocess.PIPE)
 held, written = [], 0                      # held = tail of previous shot (kept for a whip)
 cum = 0.0
+SEG_DUR.update({i: b - a for i, (a, b, f) in enumerate(segs)})
 for i, (a, b, f) in enumerate(segs):
     cum_target = round(b * FPS); n = max(1, cum_target - round(a * FPS))
     kind = effect(i, f)
