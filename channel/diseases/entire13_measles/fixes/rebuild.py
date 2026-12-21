@@ -142,7 +142,9 @@ def place(t, ax, ay, side):
     if side == 'b': return ax, ay + .11
     return ax, ay - .11
 for s in shots:
-    if s['img'] in LAB: s['labels'] = [{'x': max(x, .02 + len(a) * CW / 2), 'y': round(y - r - .052, 3), 't': a, 's': 42} for a, x, y, r in LAB[s['img']]]
+    if s['img'] in LAB:   # above the number; if that would leave the frame, beside it on the right
+        s['labels'] = [({'x': max(x, .02 + len(a) * CW / 2), 'y': round(y - r - .052, 3)} if y - r - .052 > .06 else
+                        {'x': round(x + r * .6 + .025 + len(a) * CW / 2, 3), 'y': y}) | {'t': a, 's': 42} for a, x, y, r in LAB[s['img']]]
 # ---- mosquitoes ----
 bugs = []
 for v in T['vo']:
