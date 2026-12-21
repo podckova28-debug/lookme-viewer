@@ -4,7 +4,7 @@ import glob, os, sys, subprocess, json, numpy as np, soundfile as sf
 D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
 from shots import SHOTS
 SR = 24000; WORK = sys.argv[1]; os.makedirs(WORK, exist_ok=True)
-GAP_LINE, GAP_PART, TAIL, SPEED = 0.22, 0.5, 1.5, 1.05
+GAP_LINE, GAP_PART, TAIL, SPEED = 0.22, 0.5, 1.5, 1.12   # user 21.12: faster pace
 PICK = {}
 if os.path.exists(f"{D}/vo/picks.txt"):
     for l in open(f"{D}/vo/picks.txt"):
