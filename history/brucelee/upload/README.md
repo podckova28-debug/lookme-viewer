@@ -9,7 +9,7 @@
 ## Название
 The Entire Life of BRUCE LEE (The Fastest Man Alive?)
 
-Запасные для A/B: `Bruce Lee: The ENTIRE Life in 6 Minutes` · `The Entire Life of BRUCE LEE (He Lost Plenty of Fights)`
+Запасные для A/B: `Bruce Lee: The ENTIRE Life in 5 Minutes` · `The Entire Life of BRUCE LEE (He Lost Plenty of Fights)`
 
 ## Описание
 ```
