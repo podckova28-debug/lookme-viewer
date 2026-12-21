@@ -19,7 +19,6 @@ SPLIT = {
  'd04a': [('d04a', None), ('a01a', 'as long as')],
  'd05a': [('d05a', None), ('c41b', 'modern sewers'), ('c49b', 'filtered drinking'), ('a02a', 'every time you')],
  'c18a': [('c14a', None), ('c18a', 'ancient texts')],
- 'c18b': [('c18b', None), ('c19a', 'but for centuries')],
  'c19a': [('c19a', None), ('c20c', 'and this time')],
  'c42a': [('c42a', None), ('c30a', 'it did what')],
  'c44a': [('c07a', None), ('c44a', 'in 1854'), ('c07b', 'saw comma'), ('c18a', 'hardly anyone')],
@@ -76,20 +75,27 @@ for s in shots[1:]:
 shots = m
 # ---- captions: rebuilt from scratch, one per picture, place/time first ----
 CAP = {'c01a': 'Broad Street, London, August 1854', 'c02a': '127 dead in three days', 'c04a': 'The water pump on the corner',
- 'c07a': 'Vibrio cholerae', 'c10b': 'Up to 20 litres a day', 'd01a': 'A few hours to 5 days', 'd02a': 'Rice-water diarrhoea',
- 'd03a': 'Cramps, sunken eyes, wrinkled skin', 'c12c': 'The blue death', 'c13a': 'Untreated: about half died', 'c14b': 'The Ganges delta',
+ 'c07a': 'Vibrio cholerae', 'd01a': 'A few hours to 5 days', 'd02a': 'Rice-water diarrhoea',
+ 'd03a': 'Cramps, sunken eyes, wrinkled skin', 'c13a': 'Untreated: about half died', 'c14b': 'The Ganges delta',
  'c14c': 'Copepods', 'd08a': 'Bacterium + virus = cholera toxin', 'c18b': 'Bengal', 'c19a': 'Jessore, Bengal, 1817', 'c20b': 'Along the routes of empire',
- 'c22a': 'Seven pandemics', 'c23a': 'Russia, 1830', 'c23b': 'Sunderland, October 1831', 'c23c': 'Quebec and New York, 1832', 'c24a': 'Paris, 1832',
+ 'c23a': 'Russia, then Europe', 'c23b': 'Sunderland, October 1831', 'c23c': 'Quebec and New York, 1832', 'c24a': 'Paris, 1832',
  'c25a': 'Cholera riots', 'c26b': 'James K. Polk, 1849', 'c26c': 'Tchaikovsky, St Petersburg, 1893', 'c27a': 'The miasma theory',
  'c28b': 'The Thames', 'c31a': 'Dr John Snow', 'c33b': 'The Broad Street map', 'd10a': 'Brewery, workhouse, the widow',
- 'c36b': '8 September 1854', 'c38b': "A baby's nappies, a leaking cesspit", 'c39a': 'John Snow died in 1858', 'c40a': 'The Great Stink, 1858',
+ 'c36b': '8 September 1854', 'c38b': "A baby's nappies, a leaking cesspit", 'c39a': 'John Snow died in 1858', 
  'c41a': 'Joseph Bazalgette', 'c41b': 'More than 1,000 miles of sewers', 'c44a': 'Florence, 1854: Filippo Pacini', 'c45a': 'Robert Koch, 1883',
  'c46a': 'Max von Pettenkofer, Munich, 1892', 'c49a': 'Hamburg, 1892', 'c49b': 'Altona filtered its water', 'c49c': 'Paris, 1851',
- 'd12a': 'Dhaka and Calcutta, 1960s', 'c51b': 'Oral rehydration solution', 'c52a': 'Bangladesh, 1971', 'c52b': 'Dr Dilip Mahalanabis',
- 'c52c': 'About 30% vs under 4%', 'c53a': 'The Lancet', 'c55a': 'Vaccines and antibiotics', 'c56a': 'Sulawesi, Indonesia, 1961',
+ 'd12a': 'Dhaka and Calcutta, 1960s', 'c51b': 'Oral rehydration solution', 'c52a': 'Bangladesh, 1971', 'c52b': 'Dr Dilip Mahalanabis', 'c53a': 'The Lancet', 'c55a': 'Vaccines and antibiotics', 'c56a': 'Sulawesi, Indonesia, 1961',
  'c57a': 'Haiti, 2010', 'c57b': 'Yemen, 2016 to 2021', 'c58a': 'Where there is no clean water'}
 CH = ('WHAT HE DOES TO YOU', 'WHAT HE LEAVES BEHIND')
-keep = [x for x in T['texts'] if x['text'] in ('CHOLERA', 'NEXT TIME', 'SUBSCRIBE', 'THE GREAT STINK') + CH]
+INFRAME = ('1817 – 2026', '20 L', 'THE BLUE', 'DEATH', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', '1830', 'THE PUMP', 'WATER', 'SALT', 'SUGAR', '30%', '<4%')
+keep = [x for x in T['texts'] if x['text'] in ('CHOLERA', 'NEXT TIME', 'SUBSCRIBE', 'THE GREAT STINK') + CH + INFRAME]   # titles + words drawn into the pictures
+for x in keep:   # in-picture words live only on their own picture
+    if x['text'] in INFRAME[1:]:
+        sh_ = next(s_ for s_ in shots if s_['t0'] <= (x['t0'] + x['t1']) / 2 < s_['t1'])
+        x['t0'] = max(x['t0'], sh_['t0'] + .1); x['t1'] = min(x['t1'], sh_['t1'] - .1)
+num = [x for x in keep if x['text'] in ('I', 'II', 'III', 'IV', 'V', 'VI', 'VII') and x['t0'] > 480]
+rc = next(s_ for s_ in shots if s_['img'] == 'c22a' and s_['t0'] > 520)   # recap 'seven pandemics' shows the numerals again
+keep += [dict(x, t0=round(rc['t0'] + .15 + .12 * k, 3), t1=round(rc['t1'] - .1, 3)) for k, x in enumerate(num)]
 for x in keep:
     if x['text'] in CH: x['text'] = x['text'].title().replace(' To ', ' to '); x['y'] = 985; x['size'] = 60; x.pop('style', None)
     if x['text'] == 'NEXT TIME': x['x'], x['y'] = 1480, 120
@@ -114,6 +120,8 @@ for i, s in enumerate(shots):
     a, b = MOV[i % 5]
     if SCHEME(s['img']): a, b = (.5, .5, 1.0), (.5, .5, 1.02)
     s['from'], s['to'] = list(a), list(b)
+for s in shots:   # pictures with words drawn on them stay still, so the words stay on their frames
+    if s['img'] in ('c22a', 'c12c', 'c51b', 'c52c', 'c10b', 'c23a', 'c33b'): s['from'], s['to'] = [.5, .5, 1.0], [.5, .5, 1.0]
 # ---- atmosphere ----
 NIGHT = 'c01a c01b c01c c02a c02b c03a c04a c04b c05a c06a c07a c07c c08a c09b c10b c11a s04a c12a c12b c12c c13a c13b c15a c17a c18a c18b c19a c20a c20c c21a c22a c23a c23b c23c c24a c24b c24c c25a c25b c26a c26b c26c c26d c27a c27b c28a c28b c29a c30a c30b c31a c31b c32a c32b c33a c34a c34b c35a c36a c36b c37a c38a c39a c40a c40b c41a c41b c41c c43a c44a c45a c45b c46a c47a c48a c49a c49c c49d c51a c51b c52b c53a c54a c55a a03a c59a c60a s01a s02a s02b a01a c56a c57a c57b'.split()
 ATMO = {
