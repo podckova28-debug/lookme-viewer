@@ -1,6 +1,6 @@
 # The Entire Life of LENIN: пакет для загрузки на YouTube (стиль «аппликация», как Джобс, Клеопатра и Брюс Ли)
 
-- Видео: `The_Entire_Life_of_Lenin_1080p.mp4`: 1080p, ~6:35, 1,8 Мбит/с, −15,0 LUFS, пик −1,6 dB. Пересобрано 18.12: имена (Vladimir, Ulyanov, Simbirsk, Krupskaya) и финал-анонс Клеопатры. 115 склеек, все сверены с кадрами.
+- Видео: `The_Entire_Life_of_Lenin_1080p.mp4`: 1080p, ~6:10, 1,8 Мбит/с, −15,0 LUFS, пик −1,6 dB. Пересобрано 18.12: имена (Vladimir, Ulyanov, Simbirsk, Krupskaya) и финал-анонс Клеопатры. 115 склеек, все сверены с кадрами. 21.12: 5 кадров с руками/ногами исправлены, речь ускорена до 1,12.
   - Стиль «аппликация» v2: сборка из кусков, наезд, подписи-стрелки (не на каждом кадре). Фон — терракота на весь ролик (выбор пользователя).
   - Все герои подписаны при первом появлении. Стрелок без подписи нет (проверено notes_audit).
   - Человечек-«ты» — молодой солдат-часовой у дверей Смольного в октябре 1917, который не пустил Ленина без пропуска. В финале он рассказывает это внукам, и ему никто не верит.
@@ -19,14 +19,14 @@ Lenin was a born revolutionary, a man of the people, who took over Russia by sto
 This is his whole life: a nobleman's son on the Volga, a top student, a brother arrested and executed, expulsion from university, prison and Siberia, years abroad under about a hundred and fifty names, the sealed train, the night he could not get into his own headquarters, the October revolution, the civil war, the bullet, the strokes, the letter about Stalin, and the mausoleum.
 
 0:00 The poster story
-0:44 A boy from Simbirsk
-1:27 Kazan and the law
-2:01 Prison and Siberia
-2:36 Years abroad
-3:18 The sealed train
-4:00 October 1917
-4:45 Running Russia
-5:29 The letter about Stalin
+0:41 A boy from Simbirsk
+1:21 Kazan and the law
+1:54 Prison and Siberia
+2:26 Years abroad
+3:05 The sealed train
+3:45 October 1917
+4:28 Running Russia
+5:08 The letter about Stalin
 
 Sources: Robert Service, Lenin: A Biography (2000); Victor Sebestyen, Lenin the Dictator (2017); Richard Pipes, The Russian Revolution (1990).
 Animated with AI-generated illustrations and an AI voice.
