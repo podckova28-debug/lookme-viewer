@@ -107,6 +107,6 @@ print("frames", n, "dur", round(TOTAL, 2))
 json.dump({"total": TOTAL, "plan": plan}, open(WORK + "/plan.json", "w"))
 MUSIC = os.path.join(HERE, "music", "chacha_kungfu.mp3")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", WORK + "/f/%05d.jpg", "-i", WORK + "/narr.wav", "-stream_loop", "-1", "-i", MUSIC,
-    "-filter_complex", f"[2:a]volume=-17dB,afade=t=out:st={TOTAL-1.2:.2f}:d=1.2[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000[a]",
+    "-filter_complex", f"[2:a]volume=-25dB,afade=t=out:st={TOTAL-1.2:.2f}:d=1.2[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000[a]",
     "-map", "0:v", "-map", "[a]", "-t", f"{TOTAL:.2f}", "-c:v", "libx264", "-crf", "20", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", WORK + "/short.mp4"], check=True)
 print("SHORT DONE")
