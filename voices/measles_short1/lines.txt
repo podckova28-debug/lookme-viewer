@@ -1,0 +1,11 @@
+s00|NARRATOR|This disease can make your body forget every other disease it ever beat.
+s01|NARRATOR|It's measles. The most contagious disease known to medicine.
+s02|NARRATOR|One sick kid coughs in a classroom. Two hours later, the room is empty, and the virus is still floating in the air.
+s03|NARRATOR|If you're not immune, your chance of catching it is nine in ten.
+s04|MEASLES|Nine out of ten. Every single time.
+s05|NARRATOR|But here's the creepy part.
+s06|NARRATOR|When measles leaves, it wipes out part of your immune memory. The defences you built against other germs, erased.
+s07|NARRATOR|For up to three years, survivors catch other infections more easily.
+s08|MEASLES|I don't just make you sick. I make you forget.
+s09|NARRATOR|Two small shots stop all of it.
+s10|NARRATOR|Skip them, and you're back at the start.

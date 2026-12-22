@@ -1,0 +1,72 @@
+# Measles Short #1 "It makes you forget": own script and VO, native 9:16 frames, hook in the first second, loop ending.
+import json, os, sys, subprocess, random, numpy as np, soundfile as sf
+from PIL import Image, ImageDraw, ImageFont
+HERE = os.path.dirname(os.path.abspath(__file__)); VO = '/home/user/lookme-viewer/voices/measles_short1'
+OUT = sys.argv[1]; WORK = OUT + '_work'; os.makedirs(WORK, exist_ok=True)
+W, H, FPS, GAP = 1080, 1920, 30, .22
+FONT = '/home/user/lookme-viewer/history/fonts/PatrickHand-Regular.ttf'
+MUSIC = sys.argv[2]
+LINES = [l.strip().split('|', 2) for l in open(f'{VO}/lines.txt') if l.strip()]
+WD = json.load(open(f'{VO}/fast/words.json'))
+# pictures per line; (frame, first spoken word that starts it)
+PICS = {'s00': [('v00', None)], 's01': [('v01', None)], 's02': [('v02', None), ('v03', 'Two')], 's03': [('v04', None)],
+        's04': [('v05', None)], 's05': [('v05', None)], 's06': [('v06', None), ('v00', 'the')], 's07': [('v07', None)],
+        's08': [('v08', None)], 's09': [('v09', None)], 's10': [('v11', None)]}
+SR = sf.info(f'{VO}/fast/s00.wav').samplerate; t = 0.0; parts = []; shots = []; cards = []
+for k, role, text in LINES:
+    x, _ = sf.read(f'{VO}/fast/{k}.wav'); x = x if x.ndim == 1 else x.mean(1); d = len(x) / SR; ws = WD[k]
+    for img, anchor in PICS[k]:
+        st = t if anchor is None else t + next(w[1] for w in ws if w[0].lower().strip(',.') == anchor.lower()) - .05
+        if shots and shots[-1][0] == img: continue
+        if shots: shots[-1][2] = st
+        shots.append([img, st, None, role])
+    toks = text.split()   # caption cards from the script, timed by the heard words (same order)
+    import re; nz = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
+    times = [(w[1], w[2]) for w in ws]
+    if len(times) != len(toks):                      # digits heard as one token: spread evenly
+        times = [(d * i / len(toks), d * (i + 1) / len(toks)) for i in range(len(toks))]
+    cur = []
+    for tok, (a, b) in zip(toks, times):
+        cur.append((tok, a, b))
+        if len(cur) == 3 or len(' '.join(c[0] for c in cur)) >= 13 or tok.endswith(('.', ',', '?', '!')):
+            cards.append((t + cur[0][1], t + cur[-1][2], ' '.join(c[0] for c in cur), role)); cur = []
+    if cur: cards.append((t + cur[0][1], t + cur[-1][2], ' '.join(c[0] for c in cur), role))
+    parts += [x, np.zeros(int(GAP * SR))]; t += d + GAP
+dur = t + .15; shots[-1][2] = dur; nar = np.concatenate(parts)[:int(dur * SR)]
+cards = [(a, cards[i + 1][0] if i + 1 < len(cards) and cards[i + 1][0] - b < .5 else b + .2, c, r) for i, (a, b, c, r) in enumerate(cards)]
+sf.write(f'{WORK}/nar.wav', nar, SR)
+ff = {}
+def font(s):
+    if s not in ff: ff[s] = ImageFont.truetype(FONT, s)
+    return ff[s]
+def caption(img, text, age, seed, villain):
+    d = ImageDraw.Draw(img); size = 128
+    while d.textlength(text, font=font(size)) > W * .86: size -= 6
+    k = 1 + .2 * max(0, 1 - age / .16); f = font(int(size * k)); tw = d.textlength(text, font=f); x = (W - tw) / 2; y = 330
+    pad = 34; d.rounded_rectangle((x - pad, y - size * k - 10, x + tw + pad, y + 46), 26, fill=(244, 234, 210))
+    d.text((x, y), text, font=f, fill=(150, 26, 22) if villain else (48, 32, 22), anchor='ls')
+    r = random.Random(seed); pts = [(x + i * tw / 8, y + 20 + r.uniform(-4, 4)) for i in range(9)]
+    d.line(pts, fill=(176, 38, 28), width=9, joint='curve')
+cache = {}
+def pic(name):
+    if name not in cache:
+        im = Image.open(f'{HERE}/vframes/{name}.jpg').convert('RGB'); s = max(W / im.width, H / im.height) * 1.08
+        cache[name] = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+    return cache[name]
+p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                      '-i', f'{WORK}/nar.wav', '-i', MUSIC,
+                      '-filter_complex', f'[2:a]volume=0.15,afade=t=in:d=0.5,afade=t=out:st={dur - 1:.2f}:d=1[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]',
+                      '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-t', f'{dur:.2f}', OUT], stdin=subprocess.PIPE)
+for n in range(int(dur * FPS)):
+    t = n / FPS; i, s = next((i, s) for i, s in enumerate(shots) if s[1] <= t < s[2] or i == len(shots) - 1)
+    u = min(1, (t - s[1]) / max(.1, s[2] - s[1])); im = pic(s[0])
+    z = 1 + .07 * (u if i % 2 == 0 else 1 - u)                     # push in / pull out, alternating
+    cw, ch = int(im.width / 1.08 / z * 1.0), int(im.height / 1.08 / z)
+    cx, cy = (im.width - cw) / 2, (im.height - ch) / 2 + (im.height - ch) * .15 * (u - .5)
+    frame = im.crop((int(cx), int(cy), int(cx) + cw, int(cy) + ch)).resize((W, H), Image.BILINEAR)
+    c = next((c for c in cards if c[0] <= t < c[1]), None)
+    if c: caption(frame, c[2], t - c[0], int(c[0] * 100), c[3] == 'MEASLES')
+    p.stdin.write(frame.tobytes())
+p.stdin.close(); p.wait()
+json.dump({'shots': shots, 'cards': cards, 'dur': dur}, open(f'{WORK}/plan.json', 'w'), indent=1)
+print('wrote', OUT, round(dur, 1), 's', len(shots), 'pictures', len(cards), 'cards')
