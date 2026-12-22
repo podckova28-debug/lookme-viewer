@@ -16,15 +16,17 @@ if os.path.exists(os.path.join(HERE, "vo", "picks.txt")):
         if l.strip(): a, b = l.split(); PICK[int(a)] = b
 # per line: list of pictures (split evenly over the line), caption (| = new row, *word* = red)
 SHOTS = [
-    (["n1"], "Bruce Lee's first title|wasn't for *fighting*"),
-    (["f031"], "It was for|*DANCING*"),
-    (["f032"], "1958: Hong Kong|*cha-cha* champion"),
+    (["n5"], "1958. Hong Kong.|The *best* in the city"),
+    (["n5z"], "He beat|*every one*"),
+    (["n1"], "Not in a fight...|in a *CHA-CHA* contest"),
+    (["n6"], "Hong Kong|*cha-cha* champion"),
     (["n2"], "*108* dance steps|in his wallet"),
     (["n3"], "Cha-cha teacher|on the ship to America"),
-    (["f026", "f029"], "Lost street fights...|trained *every day*"),
+    (["n7"], "On the street|he kept *losing*"),
     (["n4"], "Dance step = *fight* step", 0.485),
-    (["f092"], "Light feet.|Perfect timing."),
-    (["n1z"], "The fastest man|in movies started|as a *DANCER*"),
+    (["n4b"], "Rhythm. Timing.|*Distance.*"),
+    (["n8"], "One of the *fastest*|fighters ever filmed"),
+    (["n1z"], "His first title?|*DANCING*"),
 ]
 
 def paper():
@@ -39,8 +41,10 @@ def card(name):
     if name.startswith("n"):
         im = Image.open(os.path.join(HERE, "vframes", name[:2] + ".png")).convert("RGB")
         im = ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.5))
-        if name.endswith("z"):   # ending: tighter crop on the dancer, loops back to the opening shot
-            im = im.crop((90, 260, W - 90, H - 160)).resize((W, H), Image.LANCZOS)
+        if name.endswith("z"):   # tighter crop: the stand-off / the dancer (ending loops back)
+            im = im.crop((90, 300, W - 90, H - 120)).resize((W, H), Image.LANCZOS)
+        if name.endswith("b"):   # lower half of the split frame: the fighter
+            im = im.crop((240, 900, W - 240, H)).resize((W, H), Image.LANCZOS)   # fighter half; the torn line (y~980) hides under the caption
         return im
     im = Image.open(os.path.join(FR, name + ".png")).convert("RGB")
     g = ImageOps.invert(im.convert("L")).point(lambda v: 255 if v > 18 else 0)
@@ -101,8 +105,8 @@ for sh, (a, b) in zip(SHOTS, plan):
             fr.save(f"{WORK}/f/{n:05d}.jpg", quality=90); n += 1
 print("frames", n, "dur", round(TOTAL, 2))
 json.dump({"total": TOTAL, "plan": plan}, open(WORK + "/plan.json", "w"))
-MUSIC = "/home/user/lookme-viewer/drinks/music/tavern_bed_90s.mp3"
+MUSIC = os.path.join(HERE, "music", "chacha_kungfu.mp3")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", WORK + "/f/%05d.jpg", "-i", WORK + "/narr.wav", "-stream_loop", "-1", "-i", MUSIC,
-    "-filter_complex", f"[2:a]volume=-26dB,afade=t=out:st={TOTAL-1.2:.2f}:d=1.2[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000[a]",
+    "-filter_complex", f"[2:a]volume=-17dB,afade=t=out:st={TOTAL-1.2:.2f}:d=1.2[m];[1:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-2:LRA=11,aresample=48000[a]",
     "-map", "0:v", "-map", "[a]", "-t", f"{TOTAL:.2f}", "-c:v", "libx264", "-crf", "20", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", WORK + "/short.mp4"], check=True)
 print("SHORT DONE")

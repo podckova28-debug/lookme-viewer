@@ -1,12 +1,12 @@
 # Bruce Lee short — «Bruce Lee's first title wasn't for fighting»
 
-Файл: `bruce_lee_short_cha_cha.mp4` — 1080x1920, 28 с, −15,7 LUFS, пик −1,5 dB. Озвучка Chatterbox ×1,08, подписи от руки на рваной белой полоске, музыка тихо.
-Один факт: в 1958 году Брюс Ли стал чемпионом Гонконга по ча-ча-ча, носил в кошельке карточку со 108 шагами, давал уроки танцев на лайнере в Америку, а танцевальная работа ног ушла в его стиль боя. Финал зацикливается на первый кадр.
-4 новых вертикальных кадра (4 кредита) + 4 кадра из длинного ролика. Источник: Matthew Polly, Bruce Lee: A Life (2018).
-Обложка: `cover_short.jpg` (первый кадр с подписью).
+Файл: `bruce_lee_short_cha_cha.mp4` — 1080x1920, 32 с, −15,6 LUFS. Версия 2 (22.12): только полноэкранные кадры, своя музыка (ча-ча-ча с кунг-фу, ElevenLabs Music, `../music/chacha_kungfu.mp3`), новый крючок.
+Сюжет: «1958, Гонконг, он вышел против лучших и победил всех» → «не в драке, а в конкурсе ча-ча-ча» → 108 шагов в кошельке → уроки на лайнере → проигрывал на улице → тренировал ноги, как танцор → один из самых быстрых бойцов в кино → «Его первый титул? За танцы». Финал зацикливается на начало.
+8 новых вертикальных кадров (8 кредитов) + музыка 6,5 кредита. Источник: Matthew Polly, Bruce Lee: A Life (2018).
+Обложка: `cover_short.jpg` (первый кадр: противостояние в бальном зале).
 
 ## YouTube Shorts
-Название: Bruce Lee's First Title Wasn't for Fighting 💃
+Название: Bruce Lee Beat Hong Kong's Best… at Cha-Cha 💃
 Описание:
 In 1958, Bruce Lee won the Hong Kong cha-cha championship. He kept 108 dance steps on a card in his wallet, and that footwork went straight into his fighting.
 Full story on the channel: The Entire Life of Bruce Lee.
