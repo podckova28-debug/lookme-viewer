@@ -19,14 +19,14 @@ SHOTS = [
     (["n5"], "1958. Hong Kong.|The *best* in the city"),
     (["n5z"], "He beat|*every one*"),
     (["n1"], "Not in a fight...|in a *CHA-CHA* contest"),
-    (["n6"], "Hong Kong|*cha-cha* champion"),
+    (["n6"], "Hong Kong|*cha-cha* champion", 0.87),
     (["n2"], "*108* dance steps|in his wallet"),
     (["n3"], "Cha-cha teacher|on the ship to America"),
     (["n7"], "On the street|he kept *losing*"),
     (["n4"], "Dance step = *fight* step", 0.485),
-    (["n4b"], "Rhythm. Timing.|*Distance.*"),
+    (["n4b"], "Rhythm. Timing.|*Distance.*", "edge"),
     (["n8"], "One of the *fastest*|fighters ever filmed"),
-    (["n1z"], "His first title?|*DANCING*"),
+    (["n1z"], "His first title?|*DANCING*", 0.86),
 ]
 
 def paper():
@@ -44,7 +44,7 @@ def card(name):
         if name.endswith("z"):   # tighter crop: the stand-off / the dancer (ending loops back)
             im = im.crop((90, 300, W - 90, H - 120)).resize((W, H), Image.LANCZOS)
         if name.endswith("b"):   # lower half of the split frame: the fighter
-            im = im.crop((240, 900, W - 240, H)).resize((W, H), Image.LANCZOS)   # fighter half; the torn line (y~980) hides under the caption
+            im = im.crop((245, 780, W - 245, H)).resize((W, H), Image.LANCZOS)   # fighter half; the torn line (y~980) hides under the caption
         return im
     im = Image.open(os.path.join(FR, name + ".png")).convert("RGB")
     g = ImageOps.invert(im.convert("L")).point(lambda v: 255 if v > 18 else 0)
@@ -63,7 +63,7 @@ def caption(text):
     strip = Image.new("RGBA", (W, 130 + 128 * len(rows)), (0, 0, 0, 0)); d = ImageDraw.Draw(strip)
     rng = np.random.default_rng(len(text))
     pts = [(30 + i * (W - 60) / 20, 30 + rng.uniform(-8, 8)) for i in range(21)] + [(W - 30 - i * (W - 60) / 20, strip.height - 30 + rng.uniform(-8, 8)) for i in range(21)]
-    d.polygon(pts, fill=(252, 250, 244, 245))
+    d.polygon(pts, fill=(252, 250, 244, 255))
     y = 70
     for r in rows:
         parts = r.split("*"); widths = [d.textlength(p, font=f) for p in parts]; x = (W - sum(widths)) / 2
@@ -91,7 +91,7 @@ cache = {}
 n = 0
 for sh, (a, b) in zip(SHOTS, plan):
     pics, cap = sh[0], sh[1]; cy = sh[2] if len(sh) > 2 else None
-    capim = caption(cap); cap_y = 40 if cy is None else int(H * cy - capim.height / 2)
+    capim = caption(cap); cap_y = 40 if cy is None else (-34 if cy == "edge" else int(H * cy - capim.height / 2))
     seg = (b - a) / len(pics)
     for j, p in enumerate(pics):
         if p not in cache: cache[p] = card(p)
