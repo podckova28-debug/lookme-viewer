@@ -1,7 +1,7 @@
 # The Entire History of KETCHUP — пакет для загрузки на YouTube
 
 - Видео: `The_Entire_History_of_Ketchup_1080p.mp4` — 1080p, 5:21, 81 МБ, −15 LUFS, зум без обрезки краёв, мужской голос, фоновая музыка, кадр меняется каждые ~2,6 с (формула медовухи: юмор, гэги, сквозная шутка «а где помидоры?»).
-- Обложка: `thumbnail_1280x720.jpg` («ketchup was FISH», рыба в бутылке). Другие варианты — в `../thumbs/` («ketchup PILLS?!», крупное KETCHUP).
+- Обложка (25.12, в стиле серии рома/водки/виски): `thumbnail_1280x720.jpg` («it was FISH» — огромная бутылка с этикеткой KETCHUP, из горлышка торчит рыбий хвост, маленький матрос). Запасной для A/B — `../thumbs/thumb_series_fish_inside_1280x720.jpg` (рыба внутри бутылки). Прежняя обложка — `../thumbs/thumb_prev_fish_1280x720.jpg`.
 
 ## Название
 The Entire History of KETCHUP (It Was Fish First)
