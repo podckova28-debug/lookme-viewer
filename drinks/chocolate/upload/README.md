@@ -25,7 +25,7 @@ In this video:
 4:56 So… would you drink it?
 
 Next episode: tea — the drink that started a war.
-Also on the channel: Vodka, Rum, Mead, Gin, Coffee.
+Also on the channel: Ketchup, Rum, Vodka, Gin, Mead, Coffee.
 
 Sources: Bernal Díaz del Castillo, "The True History of the Conquest of New Spain"; Tlaxcala price list (1545); G. Benzoni, "Historia del Mondo Nuovo" (1565); S. & M. Coe, "The True History of Chocolate"; Zarrillo et al. 2018 (cacao in Ecuador, ~5,300 years ago); US Army D-ration specifications (1937).
 
@@ -43,4 +43,4 @@ Dark, milk or white? 🍫 And would you drink Moctezuma's cold, spicy version? T
 - Аудитория: «Нет, это видео не для детей».
 - Ограничение по возрасту (расширенные): «Нет».
 - Раскрытие ИИ (изменённый или синтетический контент): ДА — голос и картинки созданы ИИ.
-- Конечная заставка (последние 5–20 с): подписка + ролик про водку.
+- Конечная заставка (последние 5–20 с): подписка + ролик про кетчуп.
